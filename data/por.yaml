@@ -693,6 +693,30 @@ books:
       - História de Susana
       - Susana
       - Sus
+  - osis: 1Chr
+    texts: ["1 Crónicas"]
+  - osis: 2Chr
+    texts: ["2 Crónicas"]
+  - osis: Hos
+    texts: ["Oséas"]
+  - osis: Mic
+    texts: ["Miquéas"]
+  - osis: Nah
+    texts: ["Naúm"]
+  - osis: Song
+    texts: ["Cântico"]
+  - osis: Sir
+    texts: ["Ben Sira"]
+  - osis: GkEsth
+    texts: ["Ester Grego"]
+  - osis: 2Thess
+    texts: ["2 Tessalonicences"]
+  - osis: Acts
+    texts: ["Actos"]
+  - osis: Titus
+    texts: ["Titos"]
+  - osis: Phlm
+    texts: ["Filimone"]
 translations:
   - NVI
   - JFA

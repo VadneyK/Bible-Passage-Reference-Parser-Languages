@@ -516,6 +516,12 @@ var bcv_regexps = class {
             osis: ["DanGr"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}]))((?:დ(?:ანიელ\s*წინასწარმეტყველი|ბდ)|Daniel\s*Greek))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Ps"],
+            testament: "oa",
+            testament_books: { Ps: "oa" },
+            regexp: /(?:^|(?<=[^\p{L}]))(ფსალმუნ(?:ებ)?ი)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

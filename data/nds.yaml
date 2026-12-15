@@ -1,0 +1,170 @@
+books:
+  - osis: Lam
+    texts: ["Jeremia sien Klaagleder"]
+  - osis: Prov
+    texts: ["Salomo sien Spruchbook"]
+  - osis: 1Thess
+    texts: ["1. Thessalonicher"]
+  - osis: 2Thess
+    texts: ["2. Thessalonicher"]
+  - osis: Acts
+    texts: ["Apostelgeschicht"]
+  - osis: 1Tim
+    texts: ["1. Timotheus"]
+  - osis: 2Tim
+    texts: ["2. Timotheus"]
+  - osis: Sir
+    texts: ["Jesus Sirach"]
+  - osis: 1Cor
+    texts: ["1. Korinter"]
+  - osis: 2Cor
+    texts: ["2. Korinter"]
+  - osis: 1John
+    texts: ["1. Johannes"]
+  - osis: 2John
+    texts: ["2. Johannes"]
+  - osis: 3John
+    texts: ["3. Johannes"]
+  - osis: 1Sam
+    texts: ["1. Samuel"]
+  - osis: 2Sam
+    texts: ["2. Samuel"]
+  - osis: 1Kgs
+    texts: ["1. Könige"]
+  - osis: 2Kgs
+    texts: ["2. Könige"]
+  - osis: Phil
+    texts: ["Philipper"]
+  - osis: 1Pet
+    texts: ["1. Petrus"]
+  - osis: 2Pet
+    texts: ["2. Petrus"]
+  - osis: Rev
+    texts: ["Apenbaarn"]
+  - osis: Eccl
+    texts: ["Prediger"]
+  - osis: Ezek
+    texts: ["Hesekiel"]
+  - osis: Matt
+    texts: ["Matthäus"]
+  - osis: John
+    texts: ["Johannes"]
+  - osis: Col
+    texts: ["Kolosser"]
+  - osis: Phlm
+    texts: ["Philemon"]
+  - osis: Gen
+    texts: ["1. Mose"]
+  - osis: Exod
+    texts: ["2. Mose"]
+  - osis: Lev
+    texts: ["3. Mose"]
+  - osis: Num
+    texts: ["4. Mose"]
+  - osis: Deut
+    texts: ["5. Mose"]
+  - osis: Judg
+    texts: ["Richter"]
+  - osis: Neh
+    texts: ["Nehemia"]
+  - osis: Ps
+    texts: ["Psalm", "Psalmen"]
+  - osis: Jer
+    texts: ["Jeremia"]
+  - osis: Gal
+    texts: ["Galater"]
+  - osis: Eph
+    texts: ["Epheser"]
+  - osis: Heb
+    texts: ["Hebräer"]
+  - osis: Jas
+    texts: ["Jakobus"]
+  - osis: SgThree
+    texts: ["SgThree"]
+  - osis: Isa
+    texts: ["Jesaja"]
+  - osis: Dan
+    texts: ["Daniel"]
+  - osis: Obad
+    texts: ["Obadja"]
+  - osis: Mark
+    texts: ["Markus"]
+  - osis: GkEsth
+    texts: ["GkEsth"]
+  - osis: PrAzar
+    texts: ["PrAzar"]
+  - osis: Josh
+    texts: ["Josua"]
+  - osis: Hos
+    texts: ["Hosea"]
+  - osis: Nah
+    texts: ["Nahum"]
+  - osis: Luke
+    texts: ["Lukas"]
+  - osis: Rom
+    texts: ["Römer"]
+  - osis: Titus
+    texts: ["Titus"]
+  - osis: Jude
+    texts: ["Judas"]
+  - osis: EpJer
+    texts: ["EpJer"]
+  - osis: 1Macc
+    texts: ["1Macc"]
+  - osis: 2Macc
+    texts: ["2Macc"]
+  - osis: 3Macc
+    texts: ["3Macc"]
+  - osis: 4Macc
+    texts: ["4Macc"]
+  - osis: PrMan
+    texts: ["PrMan"]
+  - osis: Ruth
+    texts: ["Ruth"]
+  - osis: 1Chr
+    texts: ["1Chr"]
+  - osis: 2Chr
+    texts: ["2Chr"]
+  - osis: Ezra
+    texts: ["Ezra"]
+  - osis: Esth
+    texts: ["Esth"]
+  - osis: Job
+    texts: ["Hiob"]
+  - osis: Song
+    texts: ["Song"]
+  - osis: Joel
+    texts: ["Joel"]
+  - osis: Amos
+    texts: ["Amos"]
+  - osis: Jonah
+    texts: ["Jona"]
+  - osis: Zeph
+    texts: ["Zeph"]
+  - osis: Zech
+    texts: ["Zech"]
+  - osis: 1Esd
+    texts: ["1Esd"]
+  - osis: 2Esd
+    texts: ["2Esd"]
+  - osis: Mic
+    texts: ["Mic"]
+  - osis: Hab
+    texts: ["Hab"]
+  - osis: Hag
+    texts: ["Hag"]
+  - osis: Mal
+    texts: ["Mal"]
+  - osis: Tob
+    texts: ["Tob"]
+  - osis: Jdt
+    texts: ["Jdt"]
+  - osis: Wis
+    texts: ["Wis"]
+  - osis: Bar
+    texts: ["Bar"]
+  - osis: Sus
+    texts: ["Sus"]
+  - osis: Bel
+    texts: ["Bel"]
+translations: ["MOD", "REIMER"]

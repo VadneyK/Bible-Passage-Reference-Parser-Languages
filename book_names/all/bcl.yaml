@@ -334,7 +334,7 @@
     - 2 Mac.
     - 2. Maccabeo
     - 2. Mac.
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esther (An Griyegong Bersyon)
     - Est. Gr.
@@ -342,3 +342,6 @@
   texts:
     - Esther
     - Est.
+- osis: PrAzar
+  texts:
+    - An Pamibi ni Azarias

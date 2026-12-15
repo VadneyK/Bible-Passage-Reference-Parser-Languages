@@ -85,7 +85,7 @@ default:
     short: Eccl
     shorter: Ec
   Song:
-    long: Song of Songs
+    long: Song of Solomon
     short: Song
     shorter: Sg
   Isa:
@@ -365,6 +365,7 @@ translations:
     Eccl:
       shorter: Ecc
     Song:
+      long: Song of Songs
       shorter: SS
     Isa:
       shorter: Isa
@@ -448,6 +449,8 @@ translations:
   nlt:
     Ps:
       short_plural: Pss
+    Song:
+      long: Song of Songs
     1Thess:
       short: 1 Thes
     2Thess:

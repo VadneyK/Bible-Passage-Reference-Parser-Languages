@@ -2,14 +2,14 @@ import { parse as parseYaml } from "yaml";
 
 type TranslationAliases = Record<string, { system: string; osis?: string }>;
 
-type TranslationRow = string | { text?: string; osis?: string; system?: string };
+export type TranslationRow = string | { text?: string; osis?: string; system?: string };
 
 type ParsedTranslations = {
 	texts: string[];
 	aliases: TranslationAliases;
 };
 
-function parseRow(row: TranslationRow): { text: string; osis?: string; system?: string } | null {
+export function parseRow(row: TranslationRow): { text: string; osis?: string; system?: string } | null {
 	if (typeof row === "string") {
 		if (!row) return null;
 		const parts = row.split(",");

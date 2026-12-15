@@ -157,8 +157,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Nee(?:mia)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Est-K[iĩ]k)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

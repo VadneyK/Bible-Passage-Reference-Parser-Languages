@@ -383,15 +383,36 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2\.?\s*Maka)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["Bar"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Baruuku)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["GkEsth"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esiteeri\s*\(LXX\))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Jdt"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Yudita)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["SgThree"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(SgThree)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["Judg", "Bar"],
             testament: "ao",
             regexp: /(?:^|(?<=[^\p{L}]))(Bar)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu,
             testament_books: { Judg: "o", Bar: "a" }
           },
           {
-            osis: ["Esth", "EsthGr"],
-            testament: "o",
-            regexp: /(?:^|(?<=[^\p{L}]))(Esiteeri)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            osis: ["Esth", "GkEsth"],
+            testament: "ao",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esiteeri)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu,
+            testament_books: { Esth: "o", GkEsth: "a" }
           },
           {
             osis: ["Jude", "Jdt"],

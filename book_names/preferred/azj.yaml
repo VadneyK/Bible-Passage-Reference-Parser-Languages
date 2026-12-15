@@ -1,81 +1,81 @@
 default:
   1Chr:
-    long: Bi̇ri̇nci̇ Salnamələr
+    long: Birinci Salnamələr
     short: 1Saln.
   1Cor:
-    long: 1 Kori̇nfli̇lərə
+    long: 1 Korinflilərə
     short: 1Kor.
   1John:
     long: 1 Yəhya
     short: 1Yəh.
   1Kgs:
-    long: Bi̇ri̇nci̇ Padşahlar
+    long: Birinci Padşahlar
     short: 1Pad.
   1Pet:
     long: 1 Peter
     short: 1Pet.
   1Sam:
-    long: Bi̇ri̇nci̇ Şamuel
+    long: Birinci Şamuel
     short: 1Şam.
   1Thess:
-    long: 1 Saloni̇kli̇lərə
+    long: 1 Saloniklilərə
     short: 1Sal.
   1Tim:
-    long: 1 Ti̇moteyə
+    long: 1 Timoteyə
     short: 1Tim.
   2Chr:
-    long: İki̇nci̇ Salnamələr
+    long: İkinci Salnamələr
     short: 2Saln.
   2Cor:
-    long: 2 Kori̇nfli̇lərə
+    long: 2 Korinflilərə
     short: 2Kor.
   2John:
     long: 2 Yəhya
     short: 2Yəh.
   2Kgs:
-    long: İki̇nci̇ Padşahlar
+    long: İkinci Padşahlar
     short: 2Pad.
   2Pet:
     long: 2 Peter
     short: 2Pet.
   2Sam:
-    long: İki̇nci̇ Şamuel
+    long: İkinci Şamuel
     short: 2Şam.
   2Thess:
-    long: 2 Saloni̇kli̇lərə
+    long: 2 Saloniklilərə
     short: 2Sal.
   2Tim:
-    long: 2 Ti̇moteyə
+    long: 2 Timoteyə
     short: 2Tim.
   3John:
     long: 3 Yəhya
     short: 3Yəh.
   Acts:
-    long: Həvari̇ləri̇n İşləri̇
+    long: Həvarilərin İşləri
     short: Həv.
   Amos:
     long: Amos
     short: Amos
   Col:
-    long: Kolosseli̇lərə
+    long: Kolosselilərə
     short: Kol.
   Dan:
-    long: Dani̇el
+    long: Daniel
     short: Dan.
   Deut:
-    long: Qanunun Təkrari
+    long: Qanunun Təkrarı
     short: Qanun.
   Eccl:
-    long: Vai̇z
+    long: Vaiz
     short: Vaiz
   Eph:
-    long: Efesli̇lərə
+    long: Efeslilərə
     short: Ef.
   Esth:
     long: Ester
     short: Est.
   Exod:
-    long: Çixiş
+    long: Çıxış
     short: Çıx.
   Ezek:
     long: Yezekel
@@ -84,10 +84,10 @@ default:
     long: Ezra
     short: Ezr.
   Gal:
-    long: Qalati̇yalilara
+    long: Qalatiyalılara
     short: Qal.
   Gen:
-    long: Yaradiliş
+    long: Yaradılış
     short: Yar.
   Hab:
     long: Habaqquq
@@ -96,7 +96,7 @@ default:
     long: Haqqay
     short: Haq.
   Heb:
-    long: İbrani̇lərə
+    long: İbranilərə
     short: İbr.
   Hos:
     long: Huşə
@@ -129,19 +129,19 @@ default:
     long: Yəhuda
     short: Yəhd.
   Judg:
-    long: Haki̇mlər
+    long: Hakimlər
     short: Hak.
   Lam:
-    long: Mərsi̇yələr
+    long: Mərsiyələr
     short: Mərs.
   Lev:
-    long: Levi̇li̇lər
+    long: Levililər
     short: Lev.
   Luke:
     long: Luka
     short: Luka
   Mal:
-    long: Malaki̇
+    long: Malaki
     short: Mal.
   Mark:
     long: Mark
@@ -150,7 +150,7 @@ default:
     long: Matta
     short: Mat.
   Mic:
-    long: Mi̇keya
+    long: Mikeya
     short: Mik.
   Nah:
     long: Nahum
@@ -162,16 +162,16 @@ default:
     long: Saylar
     short: Say.
   Obad:
-    long: Avdi̇ya
+    long: Avdiya
     short: Avd.
   Phil:
-    long: Fi̇li̇pi̇li̇lərə
+    long: Filipililərə
     short: Flp.
   Phlm:
-    long: Fi̇li̇mona
+    long: Filimona
     short: Flm.
   Prov:
-    long: Süleymanin Məsəlləri̇
+    long: Süleymanın Məsəlləri
     short: Sül.
   Ps:
     long: Zəbur
@@ -180,19 +180,19 @@ default:
     long: Vəhy
     short: Vəhy
   Rom:
-    long: Romalilara
+    long: Romalılara
     short: Rom.
   Ruth:
     long: Rut
     short: Rut
   Song:
-    long: Nəğmələr Nəğməsi̇
+    long: Nəğmələr Nəğməsi
     short: Nəğ.
   Titus:
-    long: Ti̇tə
+    long: Titə
     short: Titə
   Zech:
-    long: Zəkəri̇yyə
+    long: Zəkəriyyə
     short: Zək.
   Zeph:
     long: Sefanya

@@ -150,6 +150,11 @@ var bcv_regexps = class {
             osis: ["Jude"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))(Yuda)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["2Pet"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2\s*Pɛtɛlo)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

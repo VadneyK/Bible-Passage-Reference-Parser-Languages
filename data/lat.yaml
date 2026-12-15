@@ -441,6 +441,7 @@ books:
       - In
   - osis: John
     texts:
+      - Joannes
       - Evangelium secundum Ioannem
       - Ioannes
       - Ioan
@@ -681,6 +682,50 @@ books:
       - I Macabaeorum
       - 1Macc
       - I Mac
+  - osis: Josh
+    texts: ["Josue"]
+  - osis: Judg
+    texts: ["Judicum"]
+  - osis: 1Kgs
+    texts: ["Regum III"]
+  - osis: 2Kgs
+    texts: ["Regum IV"]
+  - osis: Ezra
+    texts: ["Esdræ"]
+  - osis: Neh
+    texts: ["Nehemiæ"]
+  - osis: Tob
+    texts: ["Tobiæ"]
+  - osis: Jdt
+    texts: ["Judith"]
+  - osis: Jer
+    texts: ["Jeremias"]
+  - osis: Joel
+    texts: ["Joël"]
+  - osis: Jonah
+    texts: ["Jonas"]
+  - osis: Mic
+    texts: ["Michæa"]
+  - osis: Hag
+    texts: ["Aggæus"]
+  - osis: 1Macc
+    texts: ["Machabæorum I"]
+  - osis: 2Macc
+    texts: ["Machabæorum II"]
+  - osis: Matt
+    texts: ["Matthæus"]
+  - osis: Heb
+    texts: ["ad Hebræos"]
+  - osis: Jas
+    texts: ["Jacobi"]
+  - osis: 1John
+    texts: ["Joannis I"]
+  - osis: 2John
+    texts: ["Joannis II"]
+  - osis: 3John
+    texts: ["Joannis III"]
+  - osis: Jude
+    texts: ["Judæ"]
 translations:
   - VULG
   - VG

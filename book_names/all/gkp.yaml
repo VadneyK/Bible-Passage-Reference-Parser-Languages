@@ -451,7 +451,7 @@
 - osis: 2Macc
   texts:
     - 2Maka
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ɛstɛrə Grɛkə
     - ƐsGrɛ
@@ -460,3 +460,6 @@
     - Ɛstɛrə
     - Ɛstɛ
     - Ɛtɛ
+- osis: SgThree
+  texts:
+    - SgThree

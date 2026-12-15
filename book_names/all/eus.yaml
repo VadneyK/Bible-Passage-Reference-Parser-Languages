@@ -271,13 +271,17 @@
   texts:
     - Danielen Profecia
     - Daniel
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester Gr.
 - osis: Esth
   texts:
     - Esther
     - Ester
+- osis: Ps
+  texts:
+    - Salmoa
+    - Psalmoa
 - osis:
     - 1Sam
     - 1Kgs

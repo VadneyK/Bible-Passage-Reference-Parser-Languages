@@ -155,6 +155,16 @@ var bcv_regexps = class {
             osis: ["Jude"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))(Jʉt(?:,\s*ech[iî])?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Acts"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}]))(Et[uû]m\s*[aá]gb[aá]n\s*[ií]\s*jisos,\s*ech[iî])(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Rev"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}]))(Ndem\s*i\s*jon,\s*ech[iî])(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

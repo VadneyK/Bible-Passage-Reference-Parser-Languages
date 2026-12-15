@@ -323,6 +323,9 @@
 - osis: Tob
   texts:
     - Tobit
+- osis: Bar
+  texts:
+    - Baruc
 - osis: Sus
   texts:
     - Susana
@@ -347,13 +350,23 @@
   texts:
     - Daniel
     - Dn
-- osis:
-    - EpJer
-    - Bar
+- osis: Ps
   texts:
-    - Baruc
+    - Salmo
+- osis: EpJer
+  texts:
+    - Carta de Jeremías
+- osis: GkEsth
+  texts:
+    - Ester (texto griego)
+- osis: PrAzar
+  texts:
+    - Daniel (Dc) (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniel (Dc) (SgThree)
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Ester

@@ -667,7 +667,7 @@
     - Danieri
     - Dhan
     - Dha
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esita g
     - EsG
@@ -679,6 +679,12 @@
     - Esita
     - Esit
     - Este
+- osis: PrAzar
+  texts:
+    - Dhanierig (PrAzar)
+- osis: SgThree
+  texts:
+    - Dhanierig (SgThree)
 - osis:
     - 1Chr
     - 1Macc

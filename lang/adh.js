@@ -388,8 +388,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Dan(?:iel)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Es(?:ita\s*gi\s*Dho)?grik)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

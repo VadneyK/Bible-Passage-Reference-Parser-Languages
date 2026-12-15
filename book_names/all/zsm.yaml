@@ -342,9 +342,19 @@
     - Dan
 - osis: AddEsth
   texts:
-    - T. Ester
     - T. Est
 - osis: Esth
   texts:
     - Ester
     - Est
+- osis: PrAzar
+  texts:
+    - Doa Azarya
+- osis: SgThree
+  texts:
+    - Lagu Pujian Ketiga-tiga Orang Pemuda
+- osis:
+    - AddEsth
+    - GkEsth
+  texts:
+    - T. Ester

@@ -8,3 +8,132 @@ tests:
   - it: should accept a name that keeps its zero-width spaces
     text: က​မၻာ​ဦး 1:1
     osis: Gen.1.1
+books:
+  - osis: Gen
+    texts: ["က မ္ဘာ ဦး ကျမ်း။"]
+  - osis: Exod
+    texts: ["ထွက် လွတ် ရာ ကျမ်း။"]
+  - osis: Lev
+    texts: ["လေ ဝိ ၀တ် ထုံး ကျမ်း။"]
+  - osis: Num
+    texts: ["စာ ရင်း တော် ဝင် ကျမ်း။"]
+  - osis: Deut
+    texts: ["ဓ မ္မ ထပ် ဆင့် ကျမ်း။"]
+  - osis: Josh
+    texts: ["ယော ရှု။"]
+  - osis: Judg
+    texts: ["တ ရား မင်း။"]
+  - osis: Ruth
+    texts: ["ရု သ။"]
+  - osis: 1Sam
+    texts: ["၁ ရှ မွေ လ။"]
+  - osis: 2Sam
+    texts: ["၂ ရှ မွေ လ"]
+  - osis: 1Kgs
+    texts: ["၁ ဘု ရင် မင်း။"]
+  - osis: 2Kgs
+    texts: ["၂ ဘု ရင် မင်း။"]
+  - osis: 1Chr
+    texts: ["၁ ရာ ဇ ဝံ သ။"]
+  - osis: 2Chr
+    texts: ["ရာ ဇ ဝံ သ ကျမ်း ဒု တိ ယ တွဲ"]
+  - osis: Ezra
+    texts: ["ဧ ဇ ရ။"]
+  - osis: Neh
+    texts: ["နေ ဟ မိ။"]
+  - osis: Esth
+    texts: ["ဧ သ တာ။"]
+  - osis: Job
+    texts: ["ယော ဘ။"]
+  - osis: Prov
+    texts: ["န ယ ပုံ ပြင် ကျမ်း။"]
+  - osis: Eccl
+    texts: ["အာ စ ရိ ယော ဝါ ဒ ကျမ်း။"]
+  - osis: Song
+    texts: ["ဂီ တ မေ ဒ ဏီ"]
+  - osis: Isa
+    texts: ["ဟေ ရှာ ယ ကျမ်း။"]
+  - osis: Jer
+    texts: ["ယေ ရ မိ ကျမ်း။", "ေယ​ရ​မိ​"]
+  - osis: Lam
+    texts: ["ပ ရိ ဒေ ဝ ဂီ တ ကျမ်း။"]
+  - osis: Ezek
+    texts: ["ယေ ဇ ကျေ လ ကျမ်း။"]
+  - osis: Dan
+    texts: ["ဒံ ယေ လ ကျမ်း။"]
+  - osis: Hos
+    texts: ["ဟော ရှေ ကျမ်း။"]
+  - osis: Joel
+    texts: ["ယော လ ကျမ်း။"]
+  - osis: Amos
+    texts: ["အာ မုတ် ကျမ်း။"]
+  - osis: Obad
+    texts: ["ဩ ဗ ဒိ ကျမ်း။"]
+  - osis: Jonah
+    texts: ["ယော န ကျမ်း", "ေယာ​န​"]
+  - osis: Mic
+    texts: ["မိ က္ခာ ကျမ်း။", "မိ​ကၡာ​"]
+  - osis: Nah
+    texts: ["နာ ဟုံ ကျမ်း။"]
+  - osis: Hab
+    texts: ["ဟ ဗ က္ကုတ် ကျမ်း။"]
+  - osis: Zeph
+    texts: ["ဇေ ဖ နိ ကျမ်း။"]
+  - osis: Hag
+    texts: ["ဟ ဂ္ဂဲ ကျမ်း။"]
+  - osis: Zech
+    texts: ["ဇာ ခ ရိ ကျမ်း။"]
+  - osis: Mal
+    texts: ["မာ လ ခိ ကျမ်း။"]
+  - osis: Matt
+    texts: ["ရှင် မဿဲ။"]
+  - osis: Mark
+    texts: ["ရှင် မာ ကု"]
+  - osis: Luke
+    texts: ["ရှင် လု ကာ"]
+  - osis: Acts
+    texts: ["တ မန် တော် ဝ တ္ထု။", "တ​မန္​ေတာ္​"]
+  - osis: Rom
+    texts: ["ရော မ ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: 1Cor
+    texts: ["၁ ကော ရိ န္သု ဩ ဝါ ဒ ကျမ်း", "၁ ေကာ​ရိ​ႏ္သဳ​"]
+  - osis: 2Cor
+    texts: ["၂ ကော ရိ န္သု ဩ ဝါ ဒ ကျမ်း။", "၂ ေကာ​ရိ​ႏ္သဳ​"]
+  - osis: Gal
+    texts: ["ဂ လာ တိ ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: Eph
+    texts: ["ဧ ဖက် ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: Phil
+    texts: ["ဖိ လိ ပ္ပိ ဩ ဝါ ဒ ကျမ်း။", "ဖိ​လိ​ပၸိ​"]
+  - osis: Col
+    texts: ["ကော လော သဲ ဩ ဝါ ဒ ကျမ်း။", "ေကာ​ေလာ​သဲ​"]
+  - osis: 1Thess
+    texts: ["သက် သာ လော နိတ် ဩ ဝါ ဒ ကျမ်း ပ ဌ မ စောင်။", "၁ သက္​သာ​ေလာ​နိတ္​"]
+  - osis: 2Thess
+    texts: ["သက် သာ လော နိတ် ဩ ဝါ ဒ ကျမ်း ဒု တိ ယ စောင်။", "၂ သက္​သာ​ေလာ​နိတ္​"]
+  - osis: 1Tim
+    texts: ["၁ တိ မော သေ။"]
+  - osis: 2Tim
+    texts: ["တိ မော သေ ဩ ဝါ ဒကျမ်း ဒု တိ ယ စောင်။"]
+  - osis: Titus
+    texts: ["တိ တု ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: Phlm
+    texts: ["ဖိ လေ မုန် ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: Heb
+    texts: ["ဟေ ဗြဲ ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: Jas
+    texts: ["ယာ ကုပ် ဩ ဝါ ဒ ကျမ်း။"]
+  - osis: 1Pet
+    texts: ["ပေ တ ရု ဩ ဝါ ဒ ကျမ်း ပ ဌ မ စောင်။"]
+  - osis: 2Pet
+    texts: ["၂ ပေ တ ရု။"]
+  - osis: 1John
+    texts: ["ယော ဟန်၏ ဩ ဝါ ဒ ကျမ်း ပ ဌ မ စောင်။"]
+  - osis: 2John
+    texts: ["၂ ယော ဟန်။"]
+  - osis: 3John
+    texts: ["၃ ယော ဟန်။"]
+  - osis: Jude
+    texts: ["ယု ဒ ဩ ဝါ ဒ ကျမ်း။", "ရွင္​ယု​ဒ​"]
+  - osis: Rev
+    texts: ["ဗျာ ဒိတ် တော် ကျမ်း။"]

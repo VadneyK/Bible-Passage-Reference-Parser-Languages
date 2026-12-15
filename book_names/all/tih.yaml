@@ -337,9 +337,19 @@
     - Dan.
 - osis: AddEsth
   texts:
-    - Pinaruang Ra Kitab Ester
     - Pnr.
 - osis: Esth
   texts:
     - Ester
     - Est.
+- osis: PrAzar
+  texts:
+    - Pakiasian ri Ajaria
+- osis: SgThree
+  texts:
+    - Rimbai Pangamparan ru Katalu-talu Ngaulun Ungkuyon Mamulok
+- osis:
+    - AddEsth
+    - GkEsth
+  texts:
+    - Pinaruang Ra Kitab Ester

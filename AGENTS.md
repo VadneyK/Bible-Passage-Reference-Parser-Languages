@@ -1,35 +1,42 @@
-# AGENTS.md
+# Using Bible Passage Reference Parser Languages
 
-Guidance for working in this repo.
+## Load one language
 
-## Purpose
-This repo builds language-specific Bible reference parsing data from YAML language files for Bible-Passage-Reference-Parser. Language codes are ISO 639-3 (e.g., `eng`, `zho`).
+Install `bible-passage-reference-parser` 4.1.0 or later and `bible-passage-reference-parser-languages`. The loader takes a lowercase ISO 639-3 code such as `spa` for Spanish and returns a language module for the parser.
 
-## Quick Commands
-- Install deps: `npm install`
-- Build bundle: `bin/compile.sh`
-- Build language data: `node bin/build_lang.js eng` (writes `lang/eng.js` and `book_names/all/eng.yaml`)
-- Build specs from `book_names/all/`: `node bin/build_spec.js` (all) or `node bin/build_spec.js eng` (single)
-- Build all languages + specs + run tests: `node bin/build_all_langs.js` (use `-j <n>` to control workers)
+```js
+import { bcv_parser } from "bible-passage-reference-parser/esm/bcv_parser.js";
+import loadLanguage from "bible-passage-reference-parser-languages";
 
-## Key Inputs
-- `data/_defaults.yaml`: required defaults for `variables` and `options`.
-- `data/*.yaml`: language-specific variables/books/ordinals/options.
-- `translation_systems/*.yaml`: versification systems and translation aliases.
+const parser = new bcv_parser(await loadLanguage("spa"));
+parser.parse("Juan 3:16").osis(); // "John.3.16"
+```
 
-## Core Files
-- `src/yaml_files.ts`: loads defaults + language YAML and merges them.
-- `src/books.ts`: merges book entries and expands before/after/join patterns.
-- `src/regexps.ts`: builds regex patterns with grex + normalization handling.
-- `src/book_regexps.ts`: builds per-book regexes using options.
-- `src/build_lang.ts`: orchestrates data loading and prints JS classes.
+The parser expects NFC. If you normalize text before parsing, use that same string when slicing matches with `.osis_and_indices()`.
 
-## Output
-- `lang/*.js`: generated language outputs (commit optional; regenerate as needed).
-- `book_names/all/*.yaml`: generated book-name lists (used to generate specs).
-- `test/*.spec.js`: generated localized-book specs from `book_names/all/`.
-- `book_names/preferred/*.yaml`: preferred display names (default + optional translation overrides).
+## Combine languages
 
-## Notes
-- `git status` may be slow in large worktrees; use scoped status like `git status --porcelain=v1 -- <paths>` when needed.
-- `bin/build_all_langs.js` builds each language, generates specs, and runs `npx jasmine test/<lang>.spec.js --random=false`.
+From a checkout, run `npm install`, then `node bin/build_lang.js spa eng`. The resulting module includes the parser and both languages.
+
+```js
+import Parser from "./dist/spa_eng.mjs";
+
+const parser = new Parser();
+parser.parse("Juan 3:16, John 3:18").osis(); // "John.3.16,John.3.18"
+```
+
+List languages in priority order. The default keeps alternative book readings and selects the first valid one. Use `--conflicts first` to keep only readings from the first language that recognizes a spelling. See [custom parsers](README.md#build-a-custom-parser) for examples and [build options](README.md#build-options) for choosing a parser core.
+
+## Change language data
+
+- Edit [hand-maintained languages](README.md#hand-maintained-languages) directly in `data/`. For generated languages, use `data/overrides/<code>.yaml` so corrections survive regeneration.
+- Keep spellings in NFC. Put regression cases in the YAML [`tests` list](README.md#tests). The builder generates `lang/`, `book_names/all/`, and `test/*.spec.js`.
+- After changing TypeScript in `src/`, run `sh bin/compile.sh`, `npm run typecheck`, and `npm run test:src`.
+
+Rebuild and test the affected language from the repository root.
+
+```sh
+node bin/build_lang.js spa
+node bin/build_spec.js spa
+node --test test/spa.spec.js
+```

@@ -393,6 +393,16 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{M}\p{N}])(?<!\d:(?=\d)))(2(?:\.\s*Mak(?:abee)?|\s*Mak(?:abee)?))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["PrAzar"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Daniɛl\s*\(Grɛk\)\s*\(PrAzar\))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["SgThree"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Daniɛl\s*\(Grɛk\)\s*\(SgThree\))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["DanGr"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Dan(?:iɛl\s*\(Grɛk\)|\s*Gr))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
@@ -403,8 +413,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Dan(?:iɛl)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Ɛst(?:ɛr)?\s*gr)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

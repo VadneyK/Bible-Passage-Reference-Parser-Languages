@@ -463,6 +463,8 @@ books:
       - Ml
   - osis: Matt
     texts:
+      - Saint Matthieu
+      - Saint Maitthieu
       - Matthieu
       - Matth
       - Matt
@@ -739,6 +741,26 @@ books:
     texts:
       - Phl
       - Ph
+  - osis: Tob
+    texts: ["Tobit"]
+  - osis: Bar
+    texts: ["Baruc"]
+  - osis: Ezek
+    texts: ["Ézékiel"]
+  - osis: Eccl
+    texts: ["Écclésiaste"]
+  - osis: 1Macc
+    texts: ["Premier livre des Maccabées", "1 Machabées"]
+  - osis: 2Macc
+    texts: ["Deuxième livre des Maccabées", "2 Machabées"]
+  - osis: EpJer
+    texts: ["Lettre de Jérémie"]
+  - osis: Zech
+    texts: ["Zakarie"]
+  - osis: Sir
+    texts: ["Le Siracide"]
+  - osis: Hag
+    texts: ["Agée"]
 translations:
   - LSG
   - NEG1979

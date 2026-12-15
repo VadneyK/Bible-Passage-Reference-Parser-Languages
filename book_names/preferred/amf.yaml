@@ -1,0 +1,85 @@
+default:
+  Gen: {"long": "Pijadhi", "short": "Pija"}
+  Exod: {"long": "Utinta", "short": "Uti"}
+  Lev: {"long": "Lewi Eenasa Yiggino", "short": "Lewi"}
+  Num: {"long": "Eenaam Paydadhoono", "short": "Payda"}
+  Deut: {"long": "Lansin Thaapadhoono Yiggino", "short": "Yiggi"}
+  Josh: {"long": "Iyaaso", "short": "Iya"}
+  Judg: {"long": "Pirdayna Eena", "short": "Pirda"}
+  Ruth: {"long": "Urute", "short": "Uru"}
+  1Sam: {"long": "Bira Saameel", "short": "1 Saam"}
+  2Sam: {"long": "Lansoa Saameel", "short": "2 Saam"}
+  1Kgs: {"long": "Bira Binna", "short": "1 Binna"}
+  2Kgs: {"long": "Lansoa Binna", "short": "2 Binna"}
+  1Chr: {"long": "Bira Haydhon Giyea", "short": "1 Haydhon"}
+  2Chr: {"long": "Lansoa Haydhon Giyea", "short": "2 Haydhon"}
+  Ezra: {"long": "Izra", "short": "Izra"}
+  Neh: {"long": "Neemia", "short": "Neem"}
+  Esth: {"long": "Astire", "short": "Asti"}
+  Job: {"long": "Iyoob", "short": "Iyoob"}
+  Ps: {"long": "Mazmur", "short": "Maz"}
+  Prov: {"long": "Kamsi", "short": "Kam"}
+  Eccl: {"long": "Ecclesiastes Makibib", "short": "Mak"}
+  Song: {"long": "Nashimmakkon Saadimeno", "short": "Nashi Saad"}
+  Isa: {"long": "Isias", "short": "Isi"}
+  Jer: {"long": "Ermeas", "short": "Erme"}
+  Lam: {"long": "Ermeassa Qaytino", "short": "Erme Qay"}
+  Ezek: {"long": "Yizqeel", "short": "Yiz"}
+  Dan: {"long": "Daaneel", "short": "Daan"}
+  Hos: {"long": "Hosev", "short": "Hosev"}
+  Joel: {"long": "Yuveel", "short": "Yuveel"}
+  Amos: {"long": "Amoth", "short": "Amo"}
+  Obad: {"long": "Abdiyo", "short": "Abdi"}
+  Jonah: {"long": "Yoonaas", "short": "Yoon"}
+  Mic: {"long": "Mikias", "short": "Miki"}
+  Nah: {"long": "Nahoom", "short": "Nahoom"}
+  Hab: {"long": "Imbaqom", "short": "Imbaqom"}
+  Zeph: {"long": "Sopanias", "short": "Sopa"}
+  Hag: {"long": "Hagge", "short": "Hagge"}
+  Zech: {"long": "Zakkarias", "short": "Zakka"}
+  Mal: {"long": "Milkias", "short": "Milki"}
+  Matt: {"long": "Maatoos", "short": "Maat"}
+  Mark: {"long": "Marqoos", "short": "Marq"}
+  Luke: {"long": "Luqaas", "short": "Luq"}
+  John: {"long": "Wannis", "short": "Wannis"}
+  Acts: {"long": "Yittsadhaanasa Waadimano", "short": "Yi Waa"}
+  Rom: {"long": "Roome", "short": "Roome"}
+  1Cor: {"long": "Bira Qorontoos", "short": "1 Qoro"}
+  2Cor: {"long": "Lansoa Qorontoos", "short": "2 Qoro"}
+  Gal: {"long": "Galatia", "short": "Gala"}
+  Eph: {"long": "Epsoon", "short": "Epso"}
+  Phil: {"long": "Pilbhisoos", "short": "Pilbhi"}
+  Col: {"long": "Qolasias", "short": "Qola"}
+  1Thess: {"long": "Bira Teselonqe", "short": "1 Tese"}
+  2Thess: {"long": "Lansoa Teselonqe", "short": "2 Tese"}
+  1Tim: {"long": "Bira Thimaatoos", "short": "1 Thima"}
+  2Tim: {"long": "Lansoa Thimaatoos", "short": "2 Thima"}
+  Titus: {"long": "Tiito", "short": "Tiito"}
+  Phlm: {"long": "Pilmona", "short": "Pilmo"}
+  Heb: {"long": "Ibra", "short": "Ibra"}
+  Jas: {"long": "Yayqoob", "short": "Yayqoob"}
+  1Pet: {"long": "Bira Bhethiroos", "short": "1 Bhethi"}
+  2Pet: {"long": "Lansoa Bhethiroos", "short": "2 Bhethi"}
+  1John: {"long": "Bira Wannis", "short": "1 Wannis"}
+  2John: {"long": "Lansoa Wannis", "short": "2 Wannis"}
+  3John: {"long": "Makkansoa Wannis", "short": "3 Wannis"}
+  Jude: {"long": "Yiwda", "short": "Yiwda"}
+  Rev: {"long": "Wannissa Shedintono", "short": "Wa Shedi"}
+  Tob: {"long": "Tob", "short": "Tob"}
+  Jdt: {"long": "Jdt", "short": "Jdt"}
+  GkEsth: {"long": "GkEsth", "short": "GkEsth"}
+  Wis: {"long": "Wis", "short": "Wis"}
+  Sir: {"long": "Sir", "short": "Sir"}
+  Bar: {"long": "Bar", "short": "Bar"}
+  PrAzar: {"long": "PrAzar", "short": "PrAzar"}
+  Sus: {"long": "Sus", "short": "Sus"}
+  Bel: {"long": "Bel", "short": "Bel"}
+  SgThree: {"long": "SgThree", "short": "SgThree"}
+  EpJer: {"long": "EpJer", "short": "EpJer"}
+  1Macc: {"long": "1Macc", "short": "1Macc"}
+  2Macc: {"long": "2Macc", "short": "2Macc"}
+  3Macc: {"long": "3Macc", "short": "3Macc"}
+  4Macc: {"long": "4Macc", "short": "4Macc"}
+  1Esd: {"long": "1Esd", "short": "1Esd"}
+  2Esd: {"long": "2Esd", "short": "2Esd"}
+  PrMan: {"long": "PrMan", "short": "PrMan"}

@@ -203,6 +203,7 @@ books:
       - Јов
   - osis: Ps
     texts:
+      - Псалм
       - Псалми
       - Ps
   - osis: PrAzar
@@ -527,5 +528,65 @@ books:
   - osis: 1Macc
     texts:
       - 1Macc
+  - osis: 1Sam
+    texts: ["1 Самоил", "1 Царства"]
+  - osis: 2Sam
+    texts: ["2 Самоил", "2 Царства"]
+  - osis: Song
+    texts: ["Песна Над Песни"]
+  - osis: Lam
+    texts: ["Плач", "Плачот", "Плач Јеремиин"]
+  - osis: Jude
+    texts: ["Јудино"]
+  - osis: 1Tim
+    texts: ["1 Тимотеја", "1. Тимотеја"]
+  - osis: 2Tim
+    texts: ["2 Тимотеја", "2. Тимотеја"]
+  - osis: Exod
+    texts: ["Исход"]
+  - osis: 1Kgs
+    texts: ["3 Царства"]
+  - osis: 2Kgs
+    texts: ["4 Царства"]
+  - osis: Ezra
+    texts: ["1 Ездра"]
+  - osis: 1Esd
+    texts: ["2 Ездра", "2. Ездра"]
+  - osis: Tob
+    texts: ["Товит"]
+  - osis: Jdt
+    texts: ["Јудита"]
+  - osis: Wis
+    texts: ["Мудрост Соломонова"]
+  - osis: Sir
+    texts: ["Сирахова", "Мудрост Сирахова"]
+  - osis: EpJer
+    texts: ["Послание на Еремија", "Послание Јеремиино"]
+  - osis: Bar
+    texts: ["Варух"]
+  - osis: Ezek
+    texts: ["Езекил", "Ппророк Језекиил"]
+  - osis: Hab
+    texts: ["Авакум"]
+  - osis: 1Macc
+    texts: ["1 Макавејска", "1. Макавејска"]
+  - osis: 2Macc
+    texts: ["2 Макавејска", "2. Макавејска"]
+  - osis: 3Macc
+    texts: ["3 Макавејска", "3. Макавејска"]
+  - osis: 2Esd
+    texts: ["3 Ездра", "3. Ездра"]
+  - osis: 1Thess
+    texts: ["1 Солуњаните"]
+  - osis: 2Thess
+    texts: ["2 Солуњаните"]
+  - osis: Gen
+    texts: ["Создавање"]
+  - osis: Prov
+    texts: ["Мудри Соломонови Изреки"]
+  - osis: Jer
+    texts: ["Јеремија"]
+  - osis: GkEsth
+    texts: ["Книга Естир"]
 translations:
   - ERV

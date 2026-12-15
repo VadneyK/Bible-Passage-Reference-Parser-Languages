@@ -12,16 +12,6 @@
     - Luk
 - osis: 1John
   texts:
-    - Jon 1
-- osis: 2John
-  texts:
-    - Jon 2
-- osis: 3John
-  texts:
-    - 3 Jon
-    - Jon 3
-- osis: 1John
-  texts:
     - 1 Jon
     - 1. Jon
 - osis: 2John
@@ -113,3 +103,15 @@
 - osis: Jude
   texts:
     - Jut
+- osis: 3John
+  texts:
+    - 3 Jon
+- osis: 1John
+  texts:
+    - Jon 1
+- osis: 2John
+  texts:
+    - Jon 2
+- osis: 3John
+  texts:
+    - Jon 3

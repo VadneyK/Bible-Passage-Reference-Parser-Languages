@@ -3,7 +3,7 @@ repo_root="$(cd "$script_dir/.." && pwd)"
 
 npx esbuild "$repo_root/src/build_lang.ts" \
   --bundle --target=es2022 --platform=node --charset=utf8 --format=esm \
-  --external:yaml \
+  --external:yaml --external:esbuild \
   --outfile="$script_dir/build_lang.js"
 
 npx esbuild "$repo_root/src/build_spec.ts" \

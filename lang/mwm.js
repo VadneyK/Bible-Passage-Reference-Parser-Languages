@@ -184,12 +184,17 @@ var bcv_regexps = class {
           {
             osis: ["SgThree"],
             testament: "a",
-            regexp: /(?:^|(?<=[^\p{L}\p{M}]))(P[aā]\s*Y[aā]\s*Bals[aá][aá]\s*Kə(?:́\s*Mət[aá]\s*Gə̄?\s*3|\s*Mət[aá]\s*Gə̄?\s*3))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            regexp: /(?:^|(?<=[^\p{L}\p{M}]))((?:P[aā]\s*Y[aā]\s*Bals[aá][aá]\s*Kə(?:́\s*Mət[aá]\s*Gə̄?\s*3|\s*Mət[aá]\s*Gə̄?\s*3)(?![\s*]*[:.][\s*]*\d)))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
             osis: ["Song"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(P[aā]\s*kə(?:́\s*majə(?:\s*tɔ[yȳ]\s*p[aā]\s*gə̄?)?|\s*majə(?:\s*tɔ[yȳ]\s*p[aā]\s*gə̄?)?))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["SgThree"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}\p{M}]))(P[aā]\s*y[aā]\s*bals[aá][aá]\s*kə(?:́\s*mət[aá]\s*gə̄?|\s*mət[aá]\s*gə̄?))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
             osis: ["Ps"],
@@ -499,8 +504,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{M}\p{N}])(?<!\d:(?=\d)))(2Mak)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Ester\s*kə\s*ta\s*Gərek)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

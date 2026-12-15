@@ -396,22 +396,6 @@
     - Luke
 - osis: 1John
   texts:
-    - KaYohane 1
-    - Kayohane I
-- osis: 2John
-  texts:
-    - Kayohane II
-    - KaYohane 2
-- osis: 3John
-  texts:
-    - Eyesitatu incwadi ka‐Johane
-    - Kayohane III
-    - III. Johane
-    - 3 Kayohane
-    - KaYohane 3
-    - 3 Yoh
-- osis: 1John
-  texts:
     - 1 incwadi ka‐Johane
     - 1 Kayohane
     - 1 Johane
@@ -736,3 +720,28 @@
     - EkaYuda
     - Juda
     - Jude
+- osis: Ps
+  texts:
+    - INdumiso
+- osis: 1John
+  texts:
+    - Kayohane I
+- osis: 2John
+  texts:
+    - Kayohane II
+- osis: 3John
+  texts:
+    - Eyesitatu incwadi ka‐Johane
+    - Kayohane III
+    - III. Johane
+    - 3 Kayohane
+    - 3 Yoh
+- osis: 1John
+  texts:
+    - KaYohane 1
+- osis: 2John
+  texts:
+    - KaYohane 2
+- osis: 3John
+  texts:
+    - KaYohane 3

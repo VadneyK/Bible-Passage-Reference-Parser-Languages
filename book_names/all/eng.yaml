@@ -1,5 +1,406 @@
 - osis: Gen
   texts:
+    - Bereshis
+    - Berĕshith (Genesis)
+    - B'resheet (Gen)
+- osis: SgThree
+  texts:
+    - Hymn of the Three Young Men
+    - Song of the Three Hebrews
+    - The Three Holy Children
+    - Song of Three
+    - Song of the Three
+- osis: Josh
+  texts:
+    - Josue
+    - Yehoshua
+    - Yehoshua (Joshua)
+    - Y'hoshua (Jos)
+- osis: 1Kgs
+  texts:
+    - 3 Kings
+    - Melachim Alef
+    - Melaḵim Aleph (1 Kings)
+    - M'lakhim Alef (1 Ki)
+- osis: 2Kgs
+  texts:
+    - 4 Kings
+    - Melachim Bais
+    - Melaḵim Bĕt (2 Kings)
+    - M'lakhim Bet (2 Ki)
+- osis: Ezra
+  texts:
+    - 1 Esdras (Ezra)
+    - "'Ezra (Ezr)"
+- osis: Neh
+  texts:
+    - 2 Esdras (Nehemias)
+    - Nechemyah
+    - Neḥemyah (Nehemiah)
+    - Nechemyah (Neh)
+- osis: Tob
+  texts:
+    - Tobias (Tobit)
+- osis: Song
+  texts:
+    - Canticle of Canticles
+    - Canticle of Canticles (Song of Solomon)
+    - Shir-HaShirim
+    - Shir Hashirim
+    - Shir haShirim (Song of Songs)
+    - Shir-HaShirim (Sng)
+- osis: Sir
+  texts:
+    - Ecclesiasticus (Sirach)
+- osis: Isa
+  texts:
+    - Isaias (Isaiah)
+    - Yeshayah
+    - Yeshayah (Isaiah)
+    - Yesha 'yahu (Isa)
+- osis: Jer
+  texts:
+    - Jeremias (Jeremiah)
+    - Yirmeyah
+    - Yirmeyahu (Jeremiah)
+    - Yirmeyahu (Jer)
+- osis: Ezek
+  texts:
+    - Ezechiel (Ezekiel)
+    - Yechezkel
+    - Yehezqĕl (Ezekiel)
+    - Yechezk'el (Ezk)
+- osis: Hos
+  texts:
+    - Osee (Hosea)
+    - Hoshea
+    - Hoshĕa (Hosea)
+    - Hoshea (Hos)
+- osis: Obad
+  texts:
+    - Abdias (Obadiah)
+    - Ovadyah
+    - Oḇaḏyah (Obadiah)
+    - "'Ovadyah (Oba)"
+- osis: Jonah
+  texts:
+    - Jonas (Jonah)
+    - Yonah
+    - Yonah (Jonah)
+    - Yonah (Jon)
+- osis: Mic
+  texts:
+    - Micheas (Micah)
+    - Michoh
+    - Miḵah (Micah)
+    - Mikhah (Mic)
+- osis: Hab
+  texts:
+    - Habacuc (Habakkuk)
+    - Chabakuk
+    - Ḥaḇaqquq (Habakkuk)
+    - Havakuk (Hab)
+- osis: Zeph
+  texts:
+    - Sophonias (Zephaniah)
+    - Tzefanyah
+    - Tsephanyah (Zephaniah)
+    - Tz'fanyah (Zep)
+- osis: Hag
+  texts:
+    - Aggeus (Haggai)
+    - Chaggai
+    - Ḥaggai
+    - Hagai (Hag)
+- osis: Zech
+  texts:
+    - Zacharias (Zechariah)
+    - Zecharyah
+    - Zeḵaryah (Zechariah)
+    - Z'kharyah (Zec)
+- osis: Mal
+  texts:
+    - Malachias (Malachi)
+    - Mal’aḵi (Malachi)
+    - Mal'akhi (Mal)
+- osis: 1Macc
+  texts:
+    - 1 Machabees (Maccabees)
+- osis: 2Macc
+  texts:
+    - 2 Machabees (Maccabees)
+- osis: Acts
+  texts:
+    - Gevurot Meyruach Hakodesh
+    - Ma`asei (Acts)
+    - Acts of Emissaries of Yeshua (Act)
+    - Deeds (Act) of Apostles
+    - (Acts) The Good Story Continues
+    - the Shlichim history
+- osis: Jas
+  texts:
+    - St James
+    - Ya'akov
+    - Jacob (James)
+    - Ya‛aqoḇ (James)
+    - Ya'akov (Jas)
+    - (James) He Leads the Way to the Scattered Tribes
+    - Yaakov letter
+- osis: 1John
+  texts:
+    - 1 St John
+    - 1 Yochanan
+    - Yoḥanan Aleph (1 John)
+    - 1 Yochanan (1 Jo)
+    - (1 John) First Letter from He Shows Goodwill
+    - 1 John letter
+- osis: 2John
+  texts:
+    - 2 St John
+    - 2 Yochanan
+    - Yoḥanan Bĕt (2 John)
+    - 2 Yochanan (2 Jo)
+    - (2 John) Second Letter from He Shows Goodwill
+    - 2 John letter
+- osis: 3John
+  texts:
+    - 3 St John
+    - 3 Yochanan
+    - Yoḥanan Gimel (3 John)
+    - 3 Yochanan (3 Jo)
+    - (3 John) Third Letter from He Shows Goodwill
+    - 3 John letter
+- osis: Jude
+  texts:
+    - St Jude
+    - Yehuda
+    - Judah (Jude)
+    - Yehuḏah (Jude)
+    - Y'hudah (Jud)
+    - (Jude) Strong of Heart
+    - Yehudah's letter
+- osis: Rev
+  texts:
+    - Apocalypse
+    - Hisgalus
+    - The Revelation
+    - Ḥazon (Revelation)
+    - Revelation of Yeshua to Yochanan (Rev)
+    - Apocalypse (Revelations) of John
+    - (Revelation) Book of the Great Revealing
+- osis: Exod
+  texts:
+    - Shemot
+    - Shemoth (Exodus)
+    - Sh'mot (Exo)
+- osis: Lev
+  texts:
+    - Vayikra
+    - Wayyiqra (Leviticus)
+    - Vayikra (Lev)
+- osis: Num
+  texts:
+    - Bamidbar
+    - Bemiḏbar (Numbers)
+    - B'midbar (Num)
+- osis: Deut
+  texts:
+    - Devarim
+    - Deḇarim (Deuteronomy)
+    - D'varim (Deu)
+- osis: Judg
+  texts:
+    - Shofetim
+    - Shophetim (Judges)
+    - Shof'tim (Jdg)
+- osis: 1Sam
+  texts:
+    - Shmuel Alef
+    - Shemu’ĕl Aleph (1 Samuel)
+    - Sh'mu'el Alef (1 Sa)
+- osis: 2Sam
+  texts:
+    - Shmuel Bais
+    - Shemu’ĕl Bĕt (2 Samuel)
+    - Sh'mu'el Bet (2 Sa)
+- osis: Joel
+  texts:
+    - Yoel
+    - Yo’ĕl (Joel)
+    - Yo'el(Jol)
+- osis: Nah
+  texts:
+    - Nachum
+    - Naḥum (Nahum)
+    - Nachum (Nam)
+- osis: Prov
+  texts:
+    - Mishle
+    - Mishlĕ (Proverbs)
+    - Mishlei (Pro)
+- osis: Job
+  texts:
+    - Iyov
+    - Iyoḇ (Job)
+    - Iyov (Job)
+- osis: Lam
+  texts:
+    - Ekhah
+    - Ěḵah (Lamentations)
+    - Eikhah (Lam)
+- osis: Eccl
+  texts:
+    - Kohelet
+    - Qoheleth (Ecclesiastes)
+    - Kohelet (Ecc)
+- osis: 1Chr
+  texts:
+    - Divrey Hayamim Alef
+    - Diḇre haYamim Aleph (1 Chronicles)
+    - Divrei-HamYamim Alef (1 Ch)
+- osis: 2Chr
+  texts:
+    - Divrey Hayamim Bais
+    - Diḇre haYamim Bĕt (2 Chronicles)
+    - Divrei-HamYamim Bet (2 Ch)
+- osis: Matt
+  texts:
+    - Mattityahu
+    - Mattithyahu (Matthew)
+    - Mattityahu (Mat)
+    - S. Matthew
+    - (Matthew) Gift from Creator Tells the Good Story
+- osis: Mark
+  texts:
+    - Markos
+    - Marqos (Mark)
+    - S. Mark
+    - (Mark) War Club Tells the Good Story
+- osis: Luke
+  texts:
+    - Lukas
+    - Luqas (Luke)
+    - S. Luke
+    - (Luke) Shining Light Tells the Good Story
+- osis: 1Tim
+  texts:
+    - 1 Timotiyos
+    - Timotiyos Aleph (1 Timothy)
+    - (1 Timothy) First Letter from Small Man to He Gives Honor
+    - 1 Timothy letter
+- osis: 2Tim
+  texts:
+    - 2 Timotiyos
+    - Timotiyos Bĕt (2 Timothy)
+    - (2 Timothy) Second Letter from Small Man to He Gives Honor
+    - 2 Timothy letter
+- osis: Titus
+  texts:
+    - Titos
+    - Titos (Titus)
+    - (Titus) Small Man to Big Man
+    - Titus letter
+- osis: 1Pet
+  texts:
+    - 1 Kefa
+    - Kĕpha Aleph (1 Peter)
+    - 1 Kefa (1 Pe)
+    - (1 Peter) First Letter from Stands on the Rock
+    - 1 Peter letter
+- osis: 2Pet
+  texts:
+    - 2 Kefa
+    - Kĕpha Bĕt (2 Peter)
+    - 2 Kefa (2 Pe)
+    - (2 Peter) Second Letter from Stands on the Rock
+    - 2 Peter letter
+- osis: PrMan
+  texts:
+    - Prayer of Manasses
+- osis: Dan
+  texts:
+    - Dani’ĕl (Daniel)
+    - Dani'el (Dan)
+- osis: Esth
+  texts:
+    - Estĕr (Esther)
+    - Ester (Est)
+- osis: Rom
+  texts:
+    - Romiyim (Romans)
+    - (Romans) Small Man to the Sacred Family in Village of Iron
+    - Romans letter
+- osis: 1Cor
+  texts:
+    - Qorintiyim Aleph (1 Corinthians)
+    - (1 Corinthians) First Letter from Small Man to the Sacred Family in Village of Pleasure
+    - 1 Corinthians letter
+- osis: 2Cor
+  texts:
+    - Qorintiyim Bĕt (2 Corinthians)
+    - (2 Corinthians) Second Letter from Small Man to the Sacred Family in Village of Pleasure
+    - 2 Corinthians letter
+- osis: Gal
+  texts:
+    - Galatiyim (Galatians)
+    - (Galatians) Small Man to the Sacred Families in Land of Pale Skins
+- osis: Eph
+  texts:
+    - Eph`siyim (Ephesians)
+    - (Ephesians) Small Man to the Sacred Family in Village of Desire
+- osis: Phil
+  texts:
+    - Pilipiyim (Philippians)
+    - (Philippians) Small Man to the Sacred Family in Village of Horses
+- osis: Col
+  texts:
+    - Qolasim (Colossians)
+    - (Colossians) Small Man to the Sacred Family in Village of Giants
+    - Colossians letter
+- osis: 1Thess
+  texts:
+    - Tas`loniqim Aleph (1 Thessalonians)
+    - (1 Thessalonians) First Letter from Small Man to the Sacred Family in Village of False Victory
+    - 1 Thessalonians letter
+- osis: 2Thess
+  texts:
+    - Tas`loniqim Bĕt (2 Thessalonians)
+    - (2 Thessalonians) Second Letter from Small Man to the Sacred Family in Village of False Victory
+    - 2 Thessalonians letter
+- osis: Phlm
+  texts:
+    - Pileymon (Philemon)
+    - (Philemon) Small Man to He Shows Kindness
+    - Philemon letter
+- osis: Heb
+  texts:
+    - Iḇ`rim (Hebrews)
+    - Messianic Jews (Heb)
+    - (Hebrews) To the People of the Tribes of Wrestles with Creator
+    - letter to the Jews
+- osis: GkEsth
+  texts:
+    - Esther (Additions)
+    - The Rest of Esther
+    - Additions to Esther
+    - The Additions to Esther
+- osis: Amos
+  texts:
+    - "'Amos (Amo)"
+- osis: Ruth
+  texts:
+    - Rut (Rut)
+- osis: 1Esd
+  texts:
+    - 3rd Ezra
+- osis: Sus
+  texts:
+    - Daniel and Susana
+- osis: Bel
+  texts:
+    - Daniel, Bel, and the Snake
+- osis: Gen
+  texts:
     - Genneeses
     - Genneesis
     - Genneesus
@@ -106,6 +507,7 @@
     - Wisdom of Jesus ben Sirach
     - Ecclesiasticus
     - Ecclusiasticus
+    - Wisdom of Ben Sira
     - Ben Sira
     - Ecclus
     - Sirach
@@ -1359,6 +1761,9 @@
     - Jb
 - osis: Ps
   texts:
+    - Tehillim (Psalms)
+    - Tehillim (Psa)
+    - Tehillim
     - Plasmas
     - Plsssss
     - Psaalms
@@ -3094,6 +3499,13 @@
     - 3 Jn
 - osis: John
   texts:
+    - Yochanan
+    - Yoḥanan (John)
+    - Yochanan (Jhn)
+    - S. John
+    - (John) He Shows Goodwill Tells the Good Story
+- osis: John
+  texts:
     - The Gospel of Saint Jophn
     - The Gospel of Saint Jhhn
     - The Gospel of Saint Jhon
@@ -3741,6 +4153,7 @@
 - osis: Acts
   texts:
     - The Acts of the Apostles
+    - The Acts
     - Acts of the Apostles
     - Actsss
     - Actss

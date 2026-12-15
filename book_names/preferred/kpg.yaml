@@ -197,3 +197,100 @@ default:
   Zeph:
     long: Zephaniah
     short: Zep
+translations:
+  kpg:
+    1Chr:
+      short: 1 Kr
+    Jas:
+      short: Jas
+    Lam:
+      long: Taahili Manawa gee
+    Mark:
+      short: Mk
+    Phil:
+      short: Php
+    Phlm:
+      short: Phm
+  kpg-beebaa-dabu:
+    1Cor:
+      short: 1 Corinthians
+    1John:
+      short: 1 John
+    1Kgs:
+      short: 1 Kings
+    1Pet:
+      short: 1 Peter
+    1Sam:
+      short: 1 Samuel
+    1Thess:
+      short: 1 Thessalonians
+    1Tim:
+      short: 1 Timothy
+    2Chr:
+      short: 2-Kronikel
+    2Cor:
+      short: 2 Corinthians
+    2John:
+      short: 2 John
+    2Kgs:
+      short: 2 Kings
+    2Pet:
+      short: 2 Peter
+    2Sam:
+      short: 2 Samuel
+    2Thess:
+      short: 2 Thessalonians
+    2Tim:
+      short: 2 Timothy
+    3John:
+      short: 3 John
+    Col:
+      short: Colossians
+    Eccl:
+      short: Ecclesiastes
+    Eph:
+      short: Ephesians
+    Gal:
+      short: Galatians
+    Hab:
+      short: Habakkuk
+    Hag:
+      short: Haggai
+    Isa:
+      short: Isaiah
+    Jer:
+      short: Jeremiah
+    John:
+      short: John
+    Jonah:
+      short: Jonah
+    Josh:
+      short: Joshua
+    Jude:
+      short: Jude
+    Judg:
+      short: Gabunga
+    Luke:
+      short: Luke
+    Mal:
+      short: Malachi
+    Mic:
+      short: Micah
+    Nah:
+      short: Nahum
+    Num:
+      short: Numbers
+    Obad:
+      short: Obadiah
+    Prov:
+      short: Proverbs
+    Ps:
+      short: Pisalem
+    Song:
+      short: Song of Songs
+    Titus:
+      short: Titus
+    Zech:
+      short: Zechariah
+    Zeph:
+      short: Zephaniah

@@ -388,9 +388,15 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2\.?\s*Bam\.)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Esl\.)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Ps"],
+            testament: "oa",
+            testament_books: { Ps: "oa" },
+            regexp: /(?:^|(?<=[^\p{L}]))(Chinyimbo)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

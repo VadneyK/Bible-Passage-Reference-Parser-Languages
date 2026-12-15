@@ -739,6 +739,20 @@ books:
       - 1 Mach
       - 1 Mak
       - 1Macc
+  - osis: Wis
+    texts: ["Kniha múdrosti"]
+  - osis: Jas
+    texts: ["Jakuba"]
+  - osis: 1Pet
+    texts: ["1 Petra"]
+  - osis: 2Pet
+    texts: ["2 Petra"]
+  - osis: 1John
+    texts: ["1 Jána"]
+  - osis: 2John
+    texts: ["2 Jána"]
+  - osis: 3John
+    texts: ["3 Jána"]
 translations:
   - SEB
 tests:

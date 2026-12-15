@@ -1,0 +1,5 @@
+books:
+  - osis: Ps
+    texts: ["Salmo"]
+  - osis: 3John
+    texts: ["3 Juan"]

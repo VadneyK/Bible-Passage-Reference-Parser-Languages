@@ -420,7 +420,7 @@
     - Daniel
     - Dan.
     - Dn
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester (Griego)
     - Est (gr)
@@ -432,3 +432,7 @@
     - Ester
     - Est.
     - Est
+- osis: PrAzar
+  texts:
+    - Daniel Gr (PrAzar)
+    - PrAzar

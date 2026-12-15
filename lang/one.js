@@ -81,6 +81,12 @@ var bcv_regexps = class {
             osis: ["2Cor"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2\s*Cor(?:inthians|\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Ps"],
+            testament: "oa",
+            testament_books: { Ps: "oa" },
+            regexp: /(?:^|(?<=[^\p{L}]))(Psalm)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

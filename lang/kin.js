@@ -483,6 +483,16 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(Icya\s*kabiri\s*cy['’]Abamakabe)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["PrAzar"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Ibyongewe\s*ku\s*gitabo\s*cya\s*Daniyeli\s*\(PrAzar\))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["SgThree"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Ibyongewe\s*ku\s*gitabo\s*cya\s*Daniyeli\s*\(SgThree\))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["AddDan"],
             testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))((?:Ibyongewe\s*ku\s*gitabo\s*cya\s*Daniyeli|lbYon))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
@@ -493,8 +503,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Dan(?:iyeli)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Es(?:iter(?:i\s*mu\s*Kigereki|a)|G))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

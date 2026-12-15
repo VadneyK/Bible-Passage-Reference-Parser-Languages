@@ -43,6 +43,8 @@ variables:
     - вірші
     - вірш
 books:
+  - osis: John
+    texts: ["Вiд Iвана"]
   - osis:
       - osis: Gen
         before: *first
@@ -321,6 +323,7 @@ books:
       - Йов
   - osis: Ps
     texts:
+      - Псалом
       - Книга Псалмів
       - Псалти́р
       - Псалмів
@@ -334,6 +337,8 @@ books:
       - PrAzar
   - osis: Prov
     texts:
+      - Приповiстi
+      - Книга Приказок
       - Книга Приповістей Соломонових
       - Книга Приказок Соломонових
       - Приповістей соломонових
@@ -623,7 +628,6 @@ books:
   - osis: 2John
     texts:
       - Druhe poslannja apostola Ivana
-      - Послання до Тита
       - 2 Івана
       - 2John
       - 2 Ів
@@ -739,6 +743,7 @@ books:
       - Послання св апостола Павла до филип'ян
       - Poslannja apostola Pavla do fylyp'jan
       - Послання апостола Павла до филип'ян
+      - Послання до Филипійців
       - Послання до Філіп'ян
       - Послання до филип'ян
       - До филип'ян
@@ -750,6 +755,7 @@ books:
       - Флп
   - osis: Col
     texts:
+      - До Колосян
       - Послання св. апостола Павла до колосян
       - Послання св апостола Павла до колосян
       - Poslannja apostola Pavla do kolosjan
@@ -822,6 +828,7 @@ books:
       - Послання св апостола Павла до Тита
       - Poslannja apostola Pavla do Tyta
       - Послання апостола Павла до Тита
+      - Послання до Тита
       - Послан ня до Тита
       - До Тита
       - Titus
@@ -833,7 +840,6 @@ books:
       - Послання св апостола Павла до Филимона
       - Poslannja apostola Pavla do Fylymona
       - Послання апостола Павла до Филимона
-      - Послання до Филипійців
       - Послання до Филимона
       - До Филимона
       - Филимона
@@ -927,6 +933,96 @@ books:
       - Сусанна
       - Sus
       - Сус
+  - osis: Josh
+    texts: ["Iсус Навин", "І.Навина"]
+  - osis: Judg
+    texts: ["Книга Суддiв"]
+  - osis: 1Kgs
+    texts: ["1-а царiв"]
+  - osis: 2Kgs
+    texts: ["2-а царiв"]
+  - osis: 1Chr
+    texts: ["1-а хронiки"]
+  - osis: 2Chr
+    texts: ["2-а хронiки"]
+  - osis: Eccl
+    texts: ["Екклезiяст", "Екклезіаста", "Еклезіаста"]
+  - osis: Song
+    texts: ["Пiсня над пiснями", "П. Пісень", "Пісня Пісень"]
+  - osis: Isa
+    texts: ["Iсая"]
+  - osis: Jer
+    texts: ["Єремiя"]
+  - osis: Lam
+    texts: ["Плач Єремiї"]
+  - osis: Ezek
+    texts: ["Єзекiїль"]
+  - osis: Hos
+    texts: ["Осiя"]
+  - osis: Obad
+    texts: ["Овдiй"]
+  - osis: Zeph
+    texts: ["Софонiя"]
+  - osis: Hag
+    texts: ["Огiй"]
+  - osis: Zech
+    texts: ["Захарiя"]
+  - osis: Mal
+    texts: ["Малахiї"]
+  - osis: Matt
+    texts: ["Вiд Матвiя"]
+  - osis: Mark
+    texts: ["Вiд Марка"]
+  - osis: Luke
+    texts: ["Вiд Луки"]
+  - osis: Acts
+    texts: ["Дiї", "Діяння Апостолів"]
+  - osis: Gal
+    texts: ["До галатiв"]
+  - osis: 1Tim
+    texts: ["1-е Тимофiю"]
+  - osis: 2Tim
+    texts: ["2-е Тимофiю"]
+  - osis: 1John
+    texts: ["1-е Iвана"]
+  - osis: 2John
+    texts: ["2-е Iвана"]
+  - osis: 3John
+    texts: ["3-е Iвана"]
+  - osis: Rev
+    texts: ["Одкровення Апостола Іоана", "Одкровення", "Обʼявлення"]
+  - osis: Deut
+    texts: ["Повторення"]
+  - osis: 1Sam
+    texts: ["1 Самуїла"]
+  - osis: 2Sam
+    texts: ["2 Самуїла"]
+  - osis: 2Esd
+    texts: ["3 Ездри"]
+  - osis: Wis
+    texts: ["Мудр. Соломона"]
+  - osis: Sir
+    texts: ["Мудр. Іс. Сираха"]
+  - osis: EpJer
+    texts: ["Л. Єремії"]
+  - osis: Hab
+    texts: ["Аввакума"]
+  - osis: 1Macc
+    texts: ["1 Маккавеїв"]
+  - osis: 2Macc
+    texts: ["2 Маккавеїв"]
+  - osis: 3Macc
+    texts: ["3 Маккавеїв"]
+  - osis: 1Thess
+    texts: ["Солунян"]
+  - osis: GkEsth
+    texts: ["Естери"]
+  - osis: Jude
+    texts: ["Іуди"]
+  - osis: Phil
+    texts: ["Филипʼян"]
+  - osis: Lev
+    texts: ["Левіти"]
 translations:
   - ERV
 tests:

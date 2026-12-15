@@ -331,9 +331,18 @@
   texts:
     - Daniyel
     - Dan
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Est G
+- osis: Jas
+  texts:
+    - Ɗerewol Zak
+- osis: PrAzar
+  texts:
+    - Dan G (PrAzar)
+- osis: SgThree
+  texts:
+    - Dan G (SgThree)
 - osis:
     - Zech
     - Jas

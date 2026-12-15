@@ -1,0 +1,5 @@
+books:
+  - osis: 1Tim
+    texts: ["1 Timoti"]
+  - osis: 3John
+    texts: ["3 Jon"]

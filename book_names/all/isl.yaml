@@ -243,6 +243,7 @@
     - Job
 - osis: Ps
   texts:
+    - Sálmur
     - Sálmarnir
     - Slm
     - Ps
@@ -627,3 +628,6 @@
     - Fyrsta Makkabeabók
     - 1 Makk
     - 1Macc
+- osis: GkEsth
+  texts:
+    - Esterarbók (með viðaukum)

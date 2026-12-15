@@ -2,3 +2,7 @@ default:
   Luke:
     long: Luk
     short: Lk
+translations:
+  olulumo-ikom-2024:
+    Luke:
+      short: Luk

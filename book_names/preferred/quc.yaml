@@ -286,7 +286,12 @@ translations:
       long: Aj Romab
     Titus:
       long: Ri Tit
-  quc:
+  quct:
+    Phil:
+      short: Flp
+    Rom:
+      short: Rom
+  qucn:
     Phil:
       short: Flp
     Rom:

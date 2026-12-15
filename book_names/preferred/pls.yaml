@@ -83,3 +83,14 @@ default:
   Titus:
     long: Tito
     short: Tit.
+translations:
+  plsnt:
+    Acts:
+      long: Los Hechos
+  plsnt-gen:
+    2Pet:
+      short: 2 Pedro
+    Acts:
+      short: Hechos
+    Jude:
+      short: Judas

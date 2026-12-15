@@ -335,6 +335,142 @@ translations:
       long: ဇာခရိအနာဂတ္တိကျမ်း
     Zeph:
       long: ဇေဖနိအနာဂတ္တိကျမ်း
+  bcl:
+    1Chr:
+      long: ၁ ရာ​ချုပ်
+    1Cor:
+      long: ၁ ကော
+    1John:
+      long: ၁ ယော
+    1Kgs:
+      long: ၃ ရာ
+    1Pet:
+      long: ၁ ပေ
+    1Sam:
+      long: ၁ ရာ
+    1Thess:
+      long: ၁ သက်
+    1Tim:
+      long: ၁ တိ
+    2Chr:
+      long: ၂ ရာ​ချုပ်
+    2Cor:
+      long: ၂ ကော
+    2John:
+      long: ၂ ယော
+    2Kgs:
+      long: ၄ ရာ
+    2Pet:
+      long: ၂ ပေ
+    2Sam:
+      long: ၂ ရာ
+    2Thess:
+      long: ၂ သက်
+    2Tim:
+      long: ၂ တိ
+    3John:
+      long: ၃ ယော
+    Acts:
+      long: တမန်တော်ဝတ္ထု
+    Amos:
+      long: အာ​မုတ်
+    Col:
+      long: ကော​လော​သဲ
+    Dan:
+      long: ဒံ​ယေ​လ
+    Deut:
+      long: တ​ရား​ဟော
+    Eccl:
+      long: ဒေသနာကျမ်း။
+    Eph:
+      long: ဧ​ဖက်
+    Esth:
+      long: ဧ​သ​တာ
+    Exod:
+      long: ထွက်​မြောက်
+    Ezek:
+      long: ယေ​ဇ​ကျေ​လ
+    Ezra:
+      long: ဧ​ဇ​ရ
+    Gal:
+      long: ဂ​လာ​တိ
+    Gen:
+      long: ကမ္ဘာ​ဦး
+    Hab:
+      long: ဟ​ဗက္ကုတ်
+    Hag:
+      long: ဟ္ဂဲ
+    Heb:
+      long: ဟေ​ဗြဲ
+    Hos:
+      long: ဟော​ရှေ
+    Isa:
+      long: ဟေ​ရှာ​ယ
+    Jas:
+      long: ယာ​ကုပ်
+    Jer:
+      long: ယေ​ရ​မိ
+    Job:
+      long: ယောဘဝတ္တု။
+    Joel:
+      long: ယော​လ
+    Jonah:
+      long: ယော​န
+    Josh:
+      long: ယော​ရှု
+    Jude:
+      long: ယု​ဒ
+    Judg:
+      long: သူ​ကြီး
+    Lev:
+      long: ဝတ်​ပြု
+    Luke:
+      long: လုကာ
+    Mal:
+      long: မာ​လ​ခိ
+    Nah:
+      long: နာ​ဟုံ
+    Neh:
+      long: နေ​ဟ​မိ
+    Num:
+      long: တော​လည်
+    Phil:
+      long: ဖိ​လိပ္ပိ
+    Phlm:
+      long: ဖိ​လေ​မုန်
+    Prov:
+      long: သုတ္တံကျမ်း။
+    Ps:
+      long: ဆာ​လံ
+    Rev:
+      long: ဗျာ​ဒိတ်
+    Rom:
+      long: ရော​မ
+    Song:
+      long: ရှောလမုန်သီချင်း။
+    Titus:
+      long: တိ​တု
+    Zech:
+      long: ဇာ​ခ​ရိ
+  bcb:
+    1John:
+      long: ၁ ယောဟန်
+    1Pet:
+      long: ၁ ပေတရု
+    2John:
+      long: ၂ ယောဟန်
+    2Pet:
+      long: ၂ ပေတရု
+    3John:
+      long: ၃ ယောဟန်
+    Gal:
+      short: ဂလာ
+    John:
+      long: ယောဟန်
+    Luke:
+      long: လုကာ
+    Mark:
+      long: မာကု
   jbmle:
     1Chr:
       long: ၁ ရာဇဝင်ချုပ်
@@ -479,139 +615,13 @@ translations:
       short: ဇာ၊
     Zeph:
       short: ဇေ၊
-  bcl:
-    1Chr:
-      long: ၁ ရာ​ချုပ်
-    1Cor:
-      long: ၁ ကော
-    1John:
-      long: ၁ ယော
-    1Kgs:
-      long: ၃ ရာ
-    1Pet:
-      long: ၁ ပေ
-    1Sam:
-      long: ၁ ရာ
-    1Thess:
-      long: ၁ သက်
-    1Tim:
-      long: ၁ တိ
-    2Chr:
-      long: ၂ ရာ​ချုပ်
-    2Cor:
-      long: ၂ ကော
-    2John:
-      long: ၂ ယော
-    2Kgs:
-      long: ၄ ရာ
-    2Pet:
-      long: ၂ ပေ
-    2Sam:
-      long: ၂ ရာ
-    2Thess:
-      long: ၂ သက်
-    2Tim:
-      long: ၂ တိ
-    3John:
-      long: ၃ ယော
-    Acts:
-      long: တမန်တော်ဝတ္ထု
-    Amos:
-      long: အာ​မုတ်
-    Col:
-      long: ကော​လော​သဲ
-    Dan:
-      long: ဒံ​ယေ​လ
-    Deut:
-      long: တ​ရား​ဟော
-    Eccl:
-      long: ဒေသနာကျမ်း။
-    Eph:
-      long: ဧ​ဖက်
-    Esth:
-      long: ဧ​သ​တာ
-    Exod:
-      long: ထွက်​မြောက်
-    Ezek:
-      long: ယေ​ဇ​ကျေ​လ
-    Ezra:
-      long: ဧ​ဇ​ရ
-    Gal:
-      long: ဂ​လာ​တိ
-    Gen:
-      long: ကမ္ဘာ​ဦး
-    Hab:
-      long: ဟ​ဗက္ကုတ်
-    Hag:
-      long: ဟ္ဂဲ
-    Heb:
-      long: ဟေ​ဗြဲ
-    Hos:
-      long: ဟော​ရှေ
-    Isa:
-      long: ဟေ​ရှာ​ယ
-    Jas:
-      long: ယာ​ကုပ်
-    Jer:
-      long: ယေ​ရ​မိ
-    Job:
-      long: ယောဘဝတ္တု။
-    Joel:
-      long: ယော​လ
-    Jonah:
-      long: ယော​န
-    Josh:
-      long: ယော​ရှု
-    Jude:
-      long: ယု​ဒ
-    Judg:
-      long: သူ​ကြီး
-    Lev:
-      long: ဝတ်​ပြု
-    Luke:
-      long: လုကာ
-    Mal:
-      long: မာ​လ​ခိ
-    Nah:
-      long: နာ​ဟုံ
-    Neh:
-      long: နေ​ဟ​မိ
-    Num:
-      long: တော​လည်
-    Phil:
-      long: ဖိ​လိပ္ပိ
-    Phlm:
-      long: ဖိ​လေ​မုန်
-    Prov:
-      long: သုတ္တံကျမ်း။
-    Ps:
-      long: ဆာ​လံ
-    Rev:
-      long: ဗျာ​ဒိတ်
-    Rom:
-      long: ရော​မ
-    Song:
-      long: ရှောလမုန်သီချင်း။
-    Titus:
-      long: တိ​တု
-    Zech:
-      long: ဇာ​ခ​ရိ
-  bcb:
-    1John:
-      long: ၁ ယောဟန်
-    1Pet:
-      long: ၁ ပေတရု
-    2John:
-      long: ၂ ယောဟန်
-    2Pet:
-      long: ၂ ပေတရု
-    3John:
-      long: ၃ ယောဟန်
-    Gal:
-      short: ဂလာ
+  jbmle-gospels:
     John:
-      long: ယောဟန်
+      short: ယော၊
     Luke:
-      long: လုကာ
+      short: လု၊
     Mark:
-      long: မာကု
+      short: မာ၊
+    Matt:
+      long: ရှင်မဿဲ
+      short: မ၊

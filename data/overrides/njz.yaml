@@ -1,0 +1,12 @@
+# Jon is the full name of John and an abbreviation of Jonah.
+# Put Jonah after John so the full name wins when both readings are valid.
+remove_books: [Jonah]
+books:
+  - osis: Jonah
+    texts: [Jona, Jon]
+tests:
+  - text: "Jon 1:2"
+    osis: John.1.2
+    indices: [[0, 7]]
+  - text: "Jona 1:2"
+    osis: Jonah.1.2

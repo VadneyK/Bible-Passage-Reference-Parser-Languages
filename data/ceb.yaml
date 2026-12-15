@@ -475,6 +475,8 @@ books:
       - Phlm
   - osis: Heb
     texts:
+      - Mga Hebreohanon
+      - Hebreo
       - Mga Hebrohanon
       - Hebreohanon
       - Mga Hebreo
@@ -556,5 +558,25 @@ books:
       - 1 Macabeo
       - 1 Mac
       - 1Macc
+  - osis: Obad
+    texts: ["Obadias"]
+  - osis: Mic
+    texts: ["Mikeas", "Micas"]
+  - osis: Hag
+    texts: ["Haggai"]
+  - osis: 1Chr
+    texts: ["1 Mga Cronicas"]
+  - osis: 2Chr
+    texts: ["2 Mga Cronicas"]
+  - osis: Lam
+    texts: ["Mga Pagbangutan"]
+  - osis: Zeph
+    texts: ["Zefanias"]
+  - osis: Rev
+    texts: ["Pinadayag"]
+  - osis: PrAzar
+    texts: ["Ang Pag-ampo ni Asarias"]
+  - osis: Judg
+    texts: ["Hukom"]
 translations:
   - APSD

@@ -330,6 +330,18 @@
   texts:
     - 2 Maka
     - 2. Maka
+- osis: Bar
+  texts:
+    - Baruuku
+- osis: GkEsth
+  texts:
+    - Esiteeri (LXX)
+- osis: Jdt
+  texts:
+    - Yudita
+- osis: SgThree
+  texts:
+    - SgThree
 - osis:
     - Judg
     - Bar
@@ -337,7 +349,7 @@
     - Bar
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Esiteeri
 - osis:

@@ -452,7 +452,7 @@
 - osis: 2Macc
   texts:
     - 2M
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Gk Esiteri
     - Gk Est
@@ -461,3 +461,9 @@
     - Ai Vola Kei Esiteri
     - Esiteri
     - Esi
+- osis: Sus
+  texts:
+    - 2. Na Ivola I Susana
+- osis: Bel
+  texts:
+    - 3. O Bele Kei Na Drakoni Daukata

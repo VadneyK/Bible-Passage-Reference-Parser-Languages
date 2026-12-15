@@ -916,10 +916,21 @@
   texts:
     - دانيال يوناني
     - دا (يو)
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - أستير يوناني
     - أس (يو)
+- osis: Ps
+  texts:
+    - مَزْمُور
+    - الزبور
+    - المزمور
+- osis: 2Sam
+  texts:
+    - من قصّة النبيّ داود (2 صموئيل)
+- osis: 1Chr
+  texts:
+    - من قصّة النبيّ داود (1 أخبار)
 - osis:
     - 2Sam
     - 1Chr
@@ -927,7 +938,7 @@
     - من قصّة النبيّ داود
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - أستير
 - osis:

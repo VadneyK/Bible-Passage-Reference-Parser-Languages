@@ -463,14 +463,20 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2Mak)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Esit)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["Esth", "EsthGr"],
-            testament: "o",
-            regexp: /(?:^|(?<=[^\p{L}]))(Esita)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            osis: ["GkEsth"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Ekitabo\s*Kya\s*Esita)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Esth", "GkEsth"],
+            testament: "ao",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esita)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu,
+            testament_books: { Esth: "o", GkEsth: "a" }
           }
         ];
   }

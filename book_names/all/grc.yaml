@@ -1,3 +1,6 @@
+- osis: Rev
+  texts:
+    - Αποκάλυψις
 - osis: Gen
   texts:
     - Γένεσις
@@ -444,6 +447,7 @@
     - 3John
 - osis: John
   texts:
+    - ΕΥΑΓΓΕΛΙΟΝ ΚΑΤΑ ΙΩΑΝΝΗΝ
     - Κατά Ιωάννην
     - Ιωάννης
     - John
@@ -720,3 +724,90 @@
     - Μακκαβαίων Αʹ
     - Αʹ Μακκ
     - 1Macc
+- osis: 1Tim
+  texts:
+    - Α΄ Προς Τιμοθεον
+- osis: 2Tim
+  texts:
+    - Β΄ Προς Τιμοθεον
+- osis: 1John
+  texts:
+    - Α΄ Ιωαννου
+- osis: 2John
+  texts:
+    - Β΄ Ιωαννου
+- osis: 3John
+  texts:
+    - Γ΄ Ιωαννου
+- osis: Rev
+  texts:
+    - Αποκαλυψη Ιωαννου
+- osis: Mark
+  texts:
+    - Ευαγγελιον Κατα Μαρκον
+- osis: Luke
+  texts:
+    - Ευαγγελιον Κατα Λουκαν
+- osis: Josh
+  texts:
+    - Ιησους
+- osis: 1Sam
+  texts:
+    - Βασιλειων Α
+- osis: 2Sam
+  texts:
+    - Βασιλειων Β
+- osis: 1Kgs
+  texts:
+    - Βασιλειων Γ
+- osis: 2Kgs
+  texts:
+    - Βασιλειων Δ
+- osis: 1Chr
+  texts:
+    - Παραλειπομενων Α
+- osis: 2Chr
+  texts:
+    - Παραλειπομενων Β
+- osis: 1Esd
+  texts:
+    - Εσδρας. Αʹ
+- osis: Song
+  texts:
+    - Ασμα
+- osis: Hos
+  texts:
+    - Ωσηε. Αʹ
+- osis: Amos
+  texts:
+    - Αμως. Βʹ
+- osis: Mic
+  texts:
+    - Μιχαιας. Γʹ
+- osis: Joel
+  texts:
+    - Ιωηλ. Δʹ
+- osis: Obad
+  texts:
+    - Οβδειου. Εʹ
+- osis: Jonah
+  texts:
+    - Ιωνας. ϛʹ
+- osis: Nah
+  texts:
+    - Ναουμ. Ζʹ
+- osis: Hab
+  texts:
+    - Αμβακουμ. Ηʹ
+- osis: Zeph
+  texts:
+    - Σοφονιας. Θʹ
+- osis: Hag
+  texts:
+    - Αγγαιος. Ιʹ
+- osis: Zech
+  texts:
+    - Ζαχαριας. Ιαʹ
+- osis: Mal
+  texts:
+    - Μαλαχιας. Ιβʹ

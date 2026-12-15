@@ -245,9 +245,12 @@
   texts:
     - 2 Makabi
     - 2. Makabi
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esta Long Grik
 - osis: Esth
   texts:
     - Esta
+- osis: PrAzar
+  texts:
+    - Prea blong Asaraea

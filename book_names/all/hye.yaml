@@ -334,9 +334,15 @@
     - Գ Մկբ.
     - Գ. Մակաբայեցիներ
     - Գ. Մկբ.
+- osis: Ps
+  texts:
+    - Սաղմոս
+- osis: GkEsth
+  texts:
+    - Եսթերի գիրքը
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Եսթեր
     - Եսթ.

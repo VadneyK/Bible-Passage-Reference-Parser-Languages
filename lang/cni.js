@@ -198,6 +198,12 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Jor(?:ashi|\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["Ps"],
+            testament: "oa",
+            testament_books: { Ps: "oa" },
+            regexp: /(?:^|(?<=[^\p{L}]))(Salmo)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["Rev", "Heb"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))(Ij\.)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu

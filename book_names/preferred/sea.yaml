@@ -89,3 +89,12 @@ default:
   Titus:
     long: Titus
     short: Tit
+translations:
+  sea:
+    Acts:
+      long: Kisah Rasul-rasul
+      short: Kis.
+    Gen:
+      short: Kej.
+    Luke:
+      short: Luk.

@@ -590,35 +590,6 @@ translations:
       long: Nziyo
     Titus:
       long: Titosi
-  sclbd:
-    1Chr:
-      long: 1 Nhoroondo
-    2Chr:
-      long: 2 Nhoroondo
-    Deut:
-      long: Kutsinhira Mutemo
-    Exod:
-      long: Kubuda
-    Gen:
-      long: Mavambo
-    Jas:
-      long: Jemusi
-    Job:
-      long: Jobhu
-    Joel:
-      long: Joeri
-    Josh:
-      long: Joshuwa
-    Mark:
-      long: Mariko
-    Nah:
-      long: Nahumu
-    Num:
-      long: Kuverengwa
-    Ps:
-      long: Nziyo
-    Titus:
-      long: Titosi
   sub1949:
     1Chr:
       long: I Makoronike
@@ -718,3 +689,65 @@ translations:
       long: Zekaria
     Zeph:
       long: Zefania
+  sclbc:
+    1Chr:
+      long: 1 Nhoroondo
+    2Chr:
+      long: 2 Nhoroondo
+    DanGr:
+      short: Dhang
+    Deut:
+      long: Kutsinhira Mutemo
+    Exod:
+      long: Kubuda
+    Gen:
+      long: Mavambo
+    Jas:
+      long: Jemusi
+    Job:
+      long: Jobhu
+    Joel:
+      long: Joeri
+    Josh:
+      long: Joshuwa
+    Mark:
+      long: Mariko
+    Nah:
+      long: Nahumu
+    Num:
+      long: Kuverengwa
+    Ps:
+      long: Nziyo
+    Titus:
+      long: Titosi
+  sclbd:
+    1Chr:
+      long: 1 Nhoroondo
+    2Chr:
+      long: 2 Nhoroondo
+    DanGr:
+      long: Dhanierig
+    Deut:
+      long: Kutsinhira Mutemo
+    Exod:
+      long: Kubuda
+    Gen:
+      long: Mavambo
+    Jas:
+      long: Jemusi
+    Job:
+      long: Jobhu
+    Joel:
+      long: Joeri
+    Josh:
+      long: Joshuwa
+    Mark:
+      long: Mariko
+    Nah:
+      long: Nahumu
+    Num:
+      long: Kuverengwa
+    Ps:
+      long: Nziyo
+    Titus:
+      long: Titosi

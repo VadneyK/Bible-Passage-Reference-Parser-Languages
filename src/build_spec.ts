@@ -9,7 +9,6 @@ import { applyLanguageOverridesFile } from "./overrides";
 
 type UnknownRecord = Record<string, unknown>;
 type Lines = string[];
-type ShouldIncludeSample = (sample: string, osisList: string[]) => boolean;
 type ParserSetup = Record<string, unknown>;
 type ParserLangModule = ConstructorParameters<typeof bcv_parser>[0];
 
@@ -102,11 +101,11 @@ function addParserBoilerplate(lines: Lines): void {
 }
 
 function addExpectation(lines: Lines, sample: string, expected: string): void {
-  lines.push(`\t\texpect(p.parse(${JSON.stringify(sample)}).osis()).toEqual(${JSON.stringify(expected)});`);
+  lines.push(`\t\tassert.equal(p.parse(${JSON.stringify(sample)}).osis(), ${JSON.stringify(expected)});`);
 }
 
 function addExpectationMethod(lines: Lines, sample: string, method: string, expectedLiteral: string): void {
-  lines.push(`\t\texpect(p.parse(${JSON.stringify(sample)}).${method}()).toEqual(${expectedLiteral});`);
+  lines.push(`\t\tassert.deepEqual(p.parse(${JSON.stringify(sample)}).${method}(), ${expectedLiteral});`);
 }
 
 // A name matched short (say, without its leading article or closing mark) still gives the right OSIS, so only a position check catches it: the reported range has to cover the whole reference.
@@ -118,7 +117,7 @@ function addPositionSpec(lines: Lines, title: string, samples: string[]): void {
   }
   lines.push("\t\t];");
   lines.push("\t\tfor (const text of samples) {");
-  lines.push("\t\t\texpect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);");
+  lines.push("\t\t\tassert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);");
   lines.push("\t\t}");
   lines.push("\t});");
 }
@@ -126,8 +125,7 @@ function addPositionSpec(lines: Lines, title: string, samples: string[]): void {
 function buildBookBlock(
   langCode: string,
   osisList: string[],
-  texts: unknown[],
-  shouldIncludeSample: ShouldIncludeSample | null = null
+  texts: unknown[]
 ): Lines {
   const label = osisList.join(",");
   const expected = `${osisList[0]}.1.1`;
@@ -145,9 +143,6 @@ function buildBookBlock(
     const variants = [text];
     for (const variant of variants) {
       const sample = `${variant} 1:1`;
-      if (shouldIncludeSample && !shouldIncludeSample(sample, osisList)) {
-        continue;
-      }
       const key = `${sample}\u0000${expected}`;
       if (seen.has(key)) continue;
       seen.add(key);
@@ -189,7 +184,7 @@ function toCustomTests(value: unknown): CustomTest[] {
 
 function addCustomTests(lines: Lines, langCode: string, customTests: CustomTest[]): void {
   if (!customTests || customTests.length === 0) return;
-  // One suite for all custom tests, with one spec per distinct `it` name (Jasmine rejects duplicate suite and spec names).
+  // One suite for all custom tests, with one spec per distinct `it` name.
   const testsByName = new Map<string, CustomTest[]>();
   for (const test of customTests) {
     const name = test.it && typeof test.it === "string" ? test.it : "should handle custom tests";
@@ -207,7 +202,7 @@ function addCustomTests(lines: Lines, langCode: string, customTests: CustomTest[
     for (const test of tests) {
       addExpectation(lines, test.text, test.osis);
       if (test.indices) {
-        lines.push(`\t\texpect(p.parse(${JSON.stringify(test.text)}).osis_and_indices().map((found) => found.indices)).toEqual(${JSON.stringify(test.indices)});`);
+        lines.push(`\t\tassert.deepEqual(p.parse(${JSON.stringify(test.text)}).osis_and_indices().map((found) => found.indices), ${JSON.stringify(test.indices)});`);
       }
     }
     lines.push("\t});");
@@ -545,24 +540,6 @@ function makeSupportCheck(langModule: ParserLangModule): SupportsCandidate {
   };
 }
 
-function makeCrossSampleFilter(langModule: ParserLangModule): ShouldIncludeSample | null {
-  try {
-    const probe = new bcv_parser(langModule);
-    probe.set_options(BASE_PARSER_OPTIONS);
-    return (sample: string, osisList: string[]): boolean => {
-      try {
-        const parsed = probe.parse(sample).osis();
-        if (!parsed) return false;
-        return osisList.some((osis) => parsed === `${osis}.1.1`);
-      } catch {
-        return false;
-      }
-    };
-  } catch {
-    return null;
-  }
-}
-
 async function main(): Promise<void> {
   const translationsRaw = await fs.readFile(translationsPath, "utf8");
   const translations = YAML.parse(translationsRaw) as unknown;
@@ -604,16 +581,16 @@ async function main(): Promise<void> {
     const langModule = await loadLangModule(fileBase);
 
     const isCrossLike = langCode.length !== 3 || !dataFileExists;
-    const shouldIncludeSample = isCrossLike && langModule ? makeCrossSampleFilter(langModule) : null;
 
     const lines: Lines = [];
-    lines.push("\"use strict\";");
+    lines.push('import assert from "node:assert/strict";');
+    lines.push('import { beforeEach, describe, it } from "node:test";');
     lines.push("import { bcv_parser } from \"bible-passage-reference-parser/esm/bcv_parser.js\";");
     lines.push(`import * as lang from "../lang/${fileBase}.js";`);
     lines.push("");
 
     if (Array.isArray(data)) {
-      // The same OSIS list can appear in several entries; merge them so each book gets one suite (Jasmine rejects duplicate suite names).
+      // The same OSIS list can appear in several entries; merge them so each book gets one suite.
       const textsByLabel = new Map<string, { osisList: string[]; texts: unknown[] }>();
       for (const entry of data) {
         if (!isBookNameEntry(entry)) continue;
@@ -631,7 +608,7 @@ async function main(): Promise<void> {
         }
       }
       for (const { osisList, texts } of textsByLabel.values()) {
-        const block = buildBookBlock(langCode, osisList, texts, shouldIncludeSample);
+        const block = buildBookBlock(langCode, osisList, texts);
         lines.push(...block);
       }
     }

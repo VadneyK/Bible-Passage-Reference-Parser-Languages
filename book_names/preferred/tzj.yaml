@@ -80,3 +80,15 @@ default:
   Titus:
     long: Tito
     short: Tit
+translations:
+  tzje:
+    John:
+      long: San Juan
+    Luke:
+      long: San Lucas
+    Mark:
+      long: San Marcos
+    Matt:
+      long: San Mateo
+    Phil:
+      short: Flp

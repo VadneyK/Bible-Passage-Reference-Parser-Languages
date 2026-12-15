@@ -497,7 +497,7 @@
     - Andre Makk
     - Andre. Makkabeerbok
     - Andre. Makk
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Greske Ester
     - Gr Est
@@ -506,3 +506,6 @@
     - Esters bok
     - Ester
     - Est
+- osis: Ps
+  texts:
+    - Salme

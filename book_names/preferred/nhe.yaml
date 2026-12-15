@@ -197,3 +197,13 @@ default:
   Zeph:
     long: Sofonías
     short: Sof.
+translations:
+  nhe:
+    1Pet:
+      short: 1 Pedro
+    2Pet:
+      short: 2 Pedro
+    Heb:
+      short: Heb.
+    Jude:
+      short: Judas

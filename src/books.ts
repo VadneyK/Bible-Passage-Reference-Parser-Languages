@@ -103,6 +103,11 @@ function normalizeBookEntry(raw: unknown): BookEntry | null {
 	};
 }
 
+// The imported ESG book is EsthGr. The parser chapter table calls it GkEsth.
+function parserBookCode(osis: string): string {
+	return osis === "EsthGr" ? "GkEsth" : osis;
+}
+
 export function expandBookNames(
 	book: BookEntry,
 	sourceId: number,
@@ -115,7 +120,7 @@ export function expandBookNames(
 	// Handle different osis types
 	if (typeof book.osis === 'string') {
 		expandedBooks.push({
-			osis: book.osis,
+			osis: parserBookCode(book.osis),
 			texts,
 			combine,
 			groupKey: "",
@@ -125,7 +130,7 @@ export function expandBookNames(
 	} else if (Array.isArray(book.osis)) {
 		if (book.osis.length > 0 && typeof book.osis[0] === 'string') {
 			expandedBooks.push({
-				osis: book.osis as string[],
+				osis: (book.osis as string[]).map(parserBookCode),
 				texts,
 				combine,
 				groupKey: "",
@@ -171,13 +176,13 @@ export function expandBookNames(
 				const key = `${osisObj.before ?? ""}|${osisObj.after ?? ""}|${osisObj.join ?? ""}`;
 				const existing = groupMap.get(key);
 				if (!existing) {
-					const entry = { osis: [osisObj.osis], texts: new Map<string, TextSpec>(), groupKey: key, hasBefore };
+					const entry = { osis: [parserBookCode(osisObj.osis)], texts: new Map<string, TextSpec>(), groupKey: key, hasBefore };
 					for (const spec of finalNames) addTextSpec(entry.texts, spec);
 					groupMap.set(key, entry);
 					orderedGroups.push(entry);
 				} else {
-					if (!existing.osis.includes(osisObj.osis)) {
-						existing.osis.push(osisObj.osis);
+					if (!existing.osis.includes(parserBookCode(osisObj.osis))) {
+						existing.osis.push(parserBookCode(osisObj.osis));
 					}
 					for (const spec of finalNames) addTextSpec(existing.texts, spec);
 				}

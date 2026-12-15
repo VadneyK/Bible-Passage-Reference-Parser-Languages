@@ -1,0 +1,14 @@
+ordinals:
+  - after: ["."]
+    range: true
+    texts: [salmoa, psalmoa]
+books:
+  - osis: Ps
+    texts: ["Salmoa", "Psalmoa"]
+tests:
+  - text: "23. salmoa"
+    osis: Ps.23
+    indices: [[0, 10]]
+  - text: "23. psalmoa"
+    osis: Ps.23
+    indices: [[0, 11]]

@@ -340,7 +340,7 @@
     - 2 Makab
     - 2. Makabi
     - 2. Makab
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esita (gurik)
     - Esit-G
@@ -348,3 +348,6 @@
   texts:
     - Esita
     - Esit
+- osis: PrAzar
+  texts:
+    - Ilega Ka Asaria

@@ -1,14 +1,17 @@
+import { combinedPrefixes, excludedSpellings, preferredNames, spacedNames, includeName } from "./combined";
+import { crossTokens, tokenKey, type TokenConflict } from "./cross_tokens";
 import { getLanguageArgs } from "./args";
 import { getYamlData } from "./yaml_files";
 import { combineAmbiguousNames, mergeBooks } from "./books";
-import { buildBookRegexps } from "./book_regexps";
-import { buildRecursive, buildTranslationPattern, buildVariablePattern, buildVariablePatternsForRegexp } from "./regexps";
+import { BookPrefixIndex, buildBookRegexps, findMarkSensitiveNames } from "./book_regexps";
+import { expandNormalizedStrings, buildRecursive, buildTranslationPattern, buildVariablePattern, buildVariablePatternsForRegexp } from "./regexps";
 import { parseTranslationRows, parseTranslationSystemsLiteral, parseTranslationSystemsYaml } from "./translations";
 import { langCodeToFileBase } from "./lang_code_utils";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import YAML from "yaml";
+import { build } from "esbuild";
 
 // Get the directory containing this script file
 const __filename = fileURLToPath(import.meta.url);
@@ -22,7 +25,12 @@ const langOutputDir = resolve(__dirname, "../lang");
 
 const buildArgs = await getLanguageArgs(langDir);
 const langs = buildArgs.langs;
-const yamlData = await getYamlData(langs, langDir, { cross: buildArgs.cross });
+const { profile } = buildArgs;
+const yamlData = await getYamlData(langs, langDir, !!profile);
+// Full uses the selected languages with English first. ASCII uses only
+// English passage vocabulary, punctuation and translation codes.
+const grammarSources = profile === "ascii" ? yamlData.sources.slice(0, 1) : yamlData.sources;
+const grammarData = profile === "ascii" ? structuredClone(yamlData.sources[0]) : yamlData;
 type NormalizeMode = "none" | "combining_characters";
 type VariableInput = string[] | VariableItem[];
 type TranslationInputRow = string | { text?: string; osis?: string; system?: string };
@@ -32,20 +40,24 @@ function isRecord(value: unknown): value is Record<string, unknown> {
 	return Boolean(value) && typeof value === "object";
 }
 
-const rawOptions = isRecord(yamlData.options) ? yamlData.options : {};
+const rawOptions = grammarData.options;
 // Languages can allow extra chapter-verse separators (e.g., the full-width colon in CJK text). They have to be valid both in the grammar and in the characters allowed after a book, so add them to the latter here, before anything reads it.
+const numberPrefix = (typeof rawOptions.number_prefix === "string" ? rawOptions.number_prefix : "")
+	.replace(/[\\\]\[^-]/g, "\\$&");
 const extraCvSeparatorsClass = (typeof rawOptions.extra_chapter_verse_separators === "string" ? rawOptions.extra_chapter_verse_separators : "")
 	.replace(/[\\\]\[^-]/g, "\\$&");
-if (extraCvSeparatorsClass) {
+// An ordinal prefix may follow a book directly, but is not a chapter/verse separator.
+const afterBookExtras = extraCvSeparatorsClass + numberPrefix;
+if (afterBookExtras) {
 	const afterBook = rawOptions.after_book_allowed_characters;
 	if (!isRecord(afterBook) || typeof afterBook.regexp !== "string" || !/^\[(?!\^)/.test(afterBook.regexp)) {
-		throw new Error("extra_chapter_verse_separators requires after_book_allowed_characters to be a non-negated character class");
+		throw new Error("number_prefix and extra_chapter_verse_separators require after_book_allowed_characters to be a non-negated character class");
 	}
-	afterBook.regexp = `[${extraCvSeparatorsClass}${afterBook.regexp.slice(1)}`;
+	afterBook.regexp = `[${afterBookExtras}${afterBook.regexp.slice(1)}`;
 }
-const rawVariables = isRecord(yamlData.variables) ? yamlData.variables : {};
-const translationRows: TranslationInputRow[] = Array.isArray(yamlData.translations)
-	? (yamlData.translations as TranslationInputRow[])
+const rawVariables = isRecord(grammarData.variables) ? grammarData.variables : {};
+let translationRows: TranslationInputRow[] = Array.isArray(grammarData.translations)
+	? (grammarData.translations as TranslationInputRow[])
 	: [];
 const normalizeMode = (rawOptions.normalize ?? "combining_characters") as NormalizeMode;
 const trailingDotsMode = (rawOptions.trailing_dots_in_variables ?? "as_is") as "optional" | "as_is";
@@ -111,57 +123,6 @@ function buildPostBook(afterChars: string): RegExp {
 	return new RegExp(`(?:(?=${afterChars})|$)`, "gu");
 }
 
-// Removing marks from a decomposed string, or from one character of a sequence, can leave a decomposed result (Hangul jamo; "o" + combining tilde from "ọ" + combining tilde). The parser only matches NFC text, so put such a result back into NFC. A string containing a character that NFC itself replaces (the Greek numeral sign, which language data lists on purpose as a look-alike) is left as written.
-function recompose(str: string): string {
-	for (const ch of str) {
-		if (ch.normalize("NFC") !== ch) return str;
-	}
-	return str.normalize("NFC");
-}
-
-function expandAccentVariants(str: string, maxVariants = 256): string[] {
-	const choices: string[][] = [];
-	for (const ch of str) {
-		const nfd = ch.normalize("NFD");
-		const base = recompose(nfd.replace(/\p{M}+/gu, ""));
-		if (base !== ch) {
-			choices.push([ch, base]);
-		} else {
-			choices.push([ch]);
-		}
-	}
-	let variants: string[] = [""];
-	for (const opts of choices) {
-		const next: string[] = [];
-		for (const v of variants) {
-			for (const opt of opts) {
-				next.push(v + opt);
-				if (next.length >= maxVariants) break;
-			}
-			if (next.length >= maxVariants) break;
-		}
-		variants = next;
-		if (variants.length >= maxVariants) break;
-	}
-	return variants;
-}
-
-function expandNormalizedStringsForYaml(strings: string[], normalize: NormalizeMode): string[] {
-	if (normalize === "none") return strings;
-	const out = new Set<string>();
-	for (const str of strings) {
-		out.add(str);
-		const nfd = str.normalize("NFD");
-		const stripped = nfd.replace(/\p{M}+/gu, "");
-		out.add(recompose(stripped));
-		out.add(nfd.normalize("NFC"));
-		for (const variant of expandAccentVariants(str)) {
-			out.add(recompose(variant));
-		}
-	}
-	return [...out];
-}
-
 type ExpandCharacters = Record<string, string[]>;
 
 function normalizeExpandCharacters(options: Record<string, unknown> | undefined): ExpandCharacters {
@@ -224,10 +185,9 @@ function expandTextVariantsForYaml(
 					}
 				}
 			}
-			if (next.length >= maxVariants) break;
+			if (next.length > maxVariants) return [text];
 		}
 		variants = next;
-		if (variants.length >= maxVariants) break;
 	}
 	return variants;
 }
@@ -252,171 +212,168 @@ function expandVariableCharacters(variable: string[] | VariableItem[]) {
 			out.push({ ...item, text });
 		}
 	}
+	// A shorter token from one language (vers) must not truncate another
+	// language's token (versículo) during candidate matching.
+	if (buildArgs.cross) out.sort((a, b) => (b.text?.length ?? 0) - (a.text?.length ?? 0));
 	return out;
 }
-type ProcessedBook = {
-	osis: string | string[];
-	texts: Array<{ text: string; normalize?: "none" }>;
-	groupKey: string;
-	sourceId: number;
-	hasBefore: boolean;
-};
 
-function canonicalOsisOrder(): string[] {
-	return [
-		"Gen", "Exod", "Lev", "Num", "Deut", "Josh", "Judg", "Ruth", "1Sam", "2Sam",
-		"1Kgs", "2Kgs", "1Chr", "2Chr", "Ezra", "Neh", "Esth", "Job", "Ps", "Prov",
-		"Eccl", "Song", "Isa", "Jer", "Lam", "Ezek", "Dan", "Hos", "Joel", "Amos",
-		"Obad", "Jonah", "Mic", "Nah", "Hab", "Zeph", "Hag", "Zech", "Mal",
-		"Matt", "Mark", "Luke", "John", "Acts", "Rom", "1Cor", "2Cor", "Gal", "Eph",
-		"Phil", "Col", "1Thess", "2Thess", "1Tim", "2Tim", "Titus", "Phlm", "Heb", "Jas",
-		"1Pet", "2Pet", "1John", "2John", "3John", "Jude", "Rev",
-		"Tob", "Jdt", "GkEsth", "Wis", "Sir", "Bar", "PrAzar", "Sus", "Bel", "SgThree",
-		"EpJer", "1Macc", "2Macc", "3Macc", "4Macc", "1Esd", "2Esd", "PrMan", "AddEsth", "AddDan"
-	];
-}
+const defaultSystem = parseTranslationSystemsYaml(await readFile(resolve(translationsDir, "default.yaml"), "utf8")).default;
 
-function collapseCrossLanguageBooks(books: ProcessedBook[]): ProcessedBook[] {
-	const osisOrder = canonicalOsisOrder();
-	const osisRank = new Map<string, number>();
-	for (let i = 0; i < osisOrder.length; i += 1) {
-		osisRank.set(osisOrder[i], i);
-	}
-
-	type TokenOwner = {
-		osis: string[];
-		sourceId: number;
-		hasBefore: boolean;
-		spec: { text: string; normalize?: "none" };
-	};
-	const tokenOwners = new Map<string, TokenOwner[]>();
-
-	for (const book of books) {
-		const osisList = Array.isArray(book.osis) ? book.osis : [book.osis];
-		for (const spec of book.texts) {
-			const key = `${spec.text}\u0000${spec.normalize ?? ""}`;
-			const row = tokenOwners.get(key) ?? [];
-			row.push({
-				osis: osisList,
-				sourceId: book.sourceId,
-				hasBefore: book.hasBefore,
-				spec
-			});
-			tokenOwners.set(key, row);
-		}
-	}
-
-	type Bucket = {
-		osis: string[];
-		texts: Array<{ text: string; normalize?: "none" }>;
-		sourceId: number;
+// Resolve conflicts while we still know which language supplied each name.
+// Group by the whole ordered candidate list, never just its first member.
+let tokenConflicts: TokenConflict[] = [];
+function crossLanguageBooks() {
+	type Name = {
+		language: number;
+		osis: Set<string>;
+		spellings: Set<string>;
+		boundaries: Set<string>;
+		requireSpaces?: boolean;
 		hasBefore: boolean;
 	};
-	const buckets = new Map<string, Bucket>();
-
-	for (const owners of tokenOwners.values()) {
-		const osisSource = new Map<string, number>();
-		let hasBefore = false;
-		let firstSource = Number.MAX_SAFE_INTEGER;
-		const spec = owners[0].spec;
-		for (const owner of owners) {
-			hasBefore = hasBefore || owner.hasBefore;
-			firstSource = Math.min(firstSource, owner.sourceId);
-			for (const osis of owner.osis) {
-				const current = osisSource.get(osis);
-				if (current == null || owner.sourceId < current) {
-					osisSource.set(osis, owner.sourceId);
+	const excludedNames = new Set(excludedSpellings.map(tokenKey));
+	const names = new Map<string, Name>();
+	const boundaries = new Map<string, Record<string, unknown>>([["{}", {}]]);
+	for (const [language, source] of yamlData.sources.entries()) {
+		const expansions = normalizeExpandCharacters(source.options);
+		// The old combined parser also accepted the unnormalized Greek numeral sign.
+		if (profile === "full" && langs[language] === "grc") (expansions["ʹ"] ??= []).push("ʹ");
+		const books = mergeBooks(source);
+		const sensitive = findMarkSensitiveNames(books);
+		protectWordBoundaries(source.options.before_book_allowed_characters, books);
+		const { before_book_allowed_characters, before_every_book, after_every_book } = source.options;
+		const rules = { before_book_allowed_characters, before_every_book, after_every_book };
+		const boundary = JSON.stringify(rules);
+		boundaries.set(boundary, rules);
+		// Preserve title marks on Latin titles such as 《Bel》, but never
+		// use a script's no-space word boundary for a Latin abbreviation.
+		const latinRules = { before_book_allowed_characters: { regexp: "[^\\p{L}\\p{M}]" }, before_every_book, after_every_book };
+		const latinBoundary = JSON.stringify(latinRules);
+		boundaries.set(latinBoundary, latinRules);
+		for (const book of books) {
+			// Only advertise readings the distributed parser can validate.
+			const candidates = [book.osis].flat().filter(osis => !profile || defaultSystem.chapters[osis]);
+			if (!candidates.length) continue;
+			for (const spec of book.texts) {
+				const mode = sensitive.has(spec.text) || spec.normalize === "none" || source.options.normalize === "none" ? "none" : "combining_characters";
+				const variants = expandTextVariantsForYaml(spec.text, false, false, expansions);
+				for (const text of expandNormalizedStrings(variants, mode)) {
+					const key = tokenKey(text);
+					if (!key || (profile && (!includeName(profile, text) || excludedNames.has(key) || Object.hasOwn(spacedNames, text.toLowerCase())))) continue;
+					let name = names.get(key);
+					if (!name) {
+						name = { language, osis: new Set(), spellings: new Set(), boundaries: new Set(), hasBefore: false };
+						names.set(key, name);
+					}
+					name.spellings.add(text);
+					if (profile === "ascii") {
+						name.boundaries.add("{}");
+					} else if (/^[\x00-\x7f]+$/u.test(text)) {
+						name.boundaries.add(latinBoundary);
+					} else {
+						name.boundaries.add(profile && !/\p{Script=Han}/u.test(text) ? "{}" : boundary);
+					}
+					if (buildArgs.conflicts === "first" && name.language !== language) continue;
+					for (const osis of candidates) name.osis.add(osis);
+					name.hasBefore ||= book.hasBefore;
 				}
 			}
 		}
-		const sortedOsis = [...osisSource.keys()].sort((a, b) => {
-			const sourceA = osisSource.get(a) ?? Number.MAX_SAFE_INTEGER;
-			const sourceB = osisSource.get(b) ?? Number.MAX_SAFE_INTEGER;
-			if (sourceA !== sourceB) return sourceA - sourceB;
-			const rankA = osisRank.get(a) ?? Number.MAX_SAFE_INTEGER;
-			const rankB = osisRank.get(b) ?? Number.MAX_SAFE_INTEGER;
-			if (rankA !== rankB) return rankA - rankB;
-			return a.localeCompare(b);
-		});
-		const bucketKey = `${sortedOsis.join("|")}\u0000${spec.normalize ?? ""}`;
-		const bucket = buckets.get(bucketKey);
-		if (!bucket) {
-			buckets.set(bucketKey, {
-				osis: sortedOsis,
-				texts: [spec],
-				sourceId: firstSource,
-				hasBefore
-			});
-		} else {
-			bucket.sourceId = Math.min(bucket.sourceId, firstSource);
-			bucket.hasBefore = bucket.hasBefore || hasBefore;
-			bucket.texts.push(spec);
-		}
 	}
 
-	const out: ProcessedBook[] = [...buckets.values()].map((bucket) => {
-		const unique = new Map<string, { text: string; normalize?: "none" }>();
-		for (const spec of bucket.texts) {
-			unique.set(`${spec.text}\u0000${spec.normalize ?? ""}`, spec);
+	if (profile) {
+		for (const [text, osis] of Object.entries(spacedNames)) {
+			names.set(text, { language: 0, osis: new Set([osis]), spellings: new Set([text]), boundaries: new Set(["{}"]), hasBefore: false, requireSpaces: true });
 		}
-		return {
-			osis: bucket.osis,
-			texts: [...unique.values()],
-			groupKey: "",
-			sourceId: bucket.sourceId,
-			hasBefore: bucket.hasBefore
-		};
-	});
-	return out;
+		for (const [osis, texts] of Object.entries(preferredNames)) {
+			for (const text of texts) {
+				if (!includeName(profile, text)) continue;
+				const key = tokenKey(text);
+				const spellings = names.get(key)?.spellings ?? new Set<string>();
+				spellings.add(text);
+				const rules = names.get(key)?.boundaries ?? new Set(["{}"]);
+				names.set(key, { language: 0, osis: new Set([osis]), spellings, boundaries: rules, hasBefore: false });
+			}
+		}
+	}
+	const tokens = crossTokens(grammarSources, langs, names);
+	tokenConflicts = tokens.conflicts;
+	Object.assign(rawVariables, tokens.variables);
+	translationRows = tokens.translations;
+
+	// Try longer names before names embedded in them, including across languages.
+	// Only separate names into different tiers if a shorter name could match inside.
+	type Bucket = ReturnType<typeof mergeBooks>[number] & { tier: number; requireSpaces?: boolean; boundaries: Record<string, unknown> };
+	const buckets = new Map<string, Bucket>();
+	const tiers = new Map<string, number>();
+	// A required space distinguishes "I Sa" from "Isa", but both must
+	// come after longer spellings like "I Sa-mu-ên". Rank all spellings
+	// by their compact key, with the spaced reading winning a tie.
+	const ranked = [...names].map(([key, name]) => ({ key: tokenKey(key), name }));
+	for (const { key, name } of ranked.sort((a, b) => a.key.length - b.key.length)) {
+		let tier = 0;
+		for (let i = 0; i < key.length; i++) {
+			for (let j = i + 1; j <= key.length; j++) {
+				const shorter = tiers.get(key.slice(i, j));
+				if (shorter != null) tier = Math.max(tier, shorter + 1);
+			}
+		}
+		tiers.set(key, tier);
+		const osis = [...name.osis];
+		// A shared spelling can have different word boundaries or title marks.
+		// All of those ways to match it get the same ordered OSIS candidates.
+		for (const boundary of name.boundaries) {
+			const id = JSON.stringify([tier, osis, boundary, name.requireSpaces]);
+			let bucket = buckets.get(id);
+			if (!bucket) {
+				bucket = { osis, texts: [], tier, requireSpaces: name.requireSpaces, boundaries: boundaries.get(boundary)!, groupKey: "", sourceId: buckets.size, hasBefore: false };
+				buckets.set(id, bucket);
+			}
+			bucket.hasBefore ||= name.hasBefore;
+			for (const text of name.spellings) bucket.texts.push({ text });
+		}
+	}
+	return [...buckets.values()].sort((a, b) => b.tier - a.tier);
 }
 
-const mergedBooks = mergeBooks(yamlData) as ProcessedBook[];
-const processedBooks = buildArgs.cross && buildArgs.mergeMode === "smart"
-	? collapseCrossLanguageBooks(mergedBooks)
-	: buildArgs.cross ? mergedBooks : (combineAmbiguousNames(mergedBooks as any) as ProcessedBook[]);
-// Some scripts have combining marks that never compose away under NFC (Indic vowel signs, Arabic vowel points, Thai tone marks, some Latin-script tone marks). There a mark belongs to the word before it, so a book name can't start right after one. Only languages whose own book names contain such marks get this, so every other language's output stays the same.
-const beforeBookOption = rawOptions.before_book_allowed_characters;
-if (
-	!buildArgs.cross
-	&& isRecord(beforeBookOption)
-	&& typeof beforeBookOption.regexp === "string"
-	&& /^\[\^[^\]]*\\p\{L\}[^\]]*\]$/.test(beforeBookOption.regexp)
-	&& !beforeBookOption.regexp.includes("\\p{M}")
-	&& processedBooks.some((book) => book.texts.some((spec) => /\p{M}/u.test(spec.text.normalize("NFC"))))
-) {
-	beforeBookOption.regexp = `${beforeBookOption.regexp.slice(0, -1)}\\p{M}]`;
+const processedBooks = buildArgs.cross
+	? crossLanguageBooks()
+	: combineAmbiguousNames(mergeBooks(yamlData.sources[0]));
+// Combining marks and joiners are part of a word in scripts that use them.
+function protectWordBoundaries(option: unknown, books: ReturnType<typeof mergeBooks>) {
+	if (!isRecord(option) || typeof option.regexp !== "string" || !/^\[\^[^\]]*\\p\{L\}[^\]]*\]$/.test(option.regexp)) return;
+	let pattern = option.regexp;
+	if (!pattern.includes("\\p{M}") && books.some(book => book.texts.some(spec => /\p{M}/u.test(spec.text.normalize("NFC"))))) {
+		pattern = `${pattern.slice(0, -1)}\\p{M}]`;
+	}
+	if (!pattern.includes("\\u200c") && books.some(book => book.texts.some(spec => /[\u200c\u200d]/u.test(spec.text)))) {
+		pattern = `${pattern.slice(0, -1)}\\u200c\\u200d]`;
+	}
+	option.regexp = pattern;
 }
-// Zero-width joiners and non-joiners (U+200D, U+200C) sit inside a word in scripts like Persian, Sinhala, and Devanagari, so a book name can't start right after one either. Again, only languages whose book names use them are affected.
-if (
-	!buildArgs.cross
-	&& isRecord(beforeBookOption)
-	&& typeof beforeBookOption.regexp === "string"
-	&& /^\[\^[^\]]*\\p\{L\}[^\]]*\]$/.test(beforeBookOption.regexp)
-	&& !beforeBookOption.regexp.includes("\\u200c")
-	&& processedBooks.some((book) => book.texts.some((spec) => /[\u200c\u200d]/u.test(spec.text)))
-) {
-	beforeBookOption.regexp = `${beforeBookOption.regexp.slice(0, -1)}\\u200c\\u200d]`;
-}
+if (!buildArgs.cross || profile) protectWordBoundaries(rawOptions.before_book_allowed_characters, processedBooks);
+const prefixIndex = buildArgs.bookPrefixes ? new BookPrefixIndex() : undefined;
 const bookRegexps = buildBookRegexps(
 	processedBooks,
 	rawOptions,
 	normalizeMode,
 	replaceSpacesWith,
-	buildArgs.cross
+	buildArgs.cross,
+	prefixIndex
 );
 
-const { texts: translationTexts } = parseTranslationRows(translationRows);
+const { texts: translationTexts, aliases: translationAliases } = parseTranslationRows(translationRows);
 const translationPattern = buildTranslationPattern(translationTexts, normalizeMode, replaceSpacesWith);
-const translationsRegexps = translationPattern ? [unicodeAwareRegExp(`${translationPattern}\\b`, "gi")] : [];
+// A short translation code must not replace part of a longer word.
+const translationMatch = buildArgs.cross
+	? `(?<![\\p{L}\\p{M}])(?:${translationPattern})(?![\\p{L}\\p{M}\\p{N}_])`
+	: `${translationPattern}\\b`;
+const translationsRegexps = translationPattern ? [unicodeAwareRegExp(translationMatch, "gi")] : [];
 
 async function loadTranslationSystems(): Promise<Record<string, any>> {
 	const systems: Record<string, any> = {};
-	const defaultPath = resolve(translationsDir, "default.yaml");
-	const defaultSource = await readFile(defaultPath, "utf8");
-	const defaultObj = parseTranslationSystemsYaml(defaultSource);
-	if (defaultObj?.default) {
-		systems.default = defaultObj.default;
-	}
+	systems.default = defaultSystem;
 
 	const neededSystems = new Set<string>();
 	for (const row of translationRows) {
@@ -436,7 +393,8 @@ async function loadTranslationSystems(): Promise<Record<string, any>> {
 	// Optional per-language systems: generated ones first, then hand-curated ones, which win.
 	const languageSystems: Record<string, any> = {};
 	const languageSystemsDir = resolve(__dirname, "../translations");
-	for (const lang of langs) {
+	// Load lower-priority systems first so earlier languages win a key collision.
+	for (const lang of profile ? [] : [...langs].reverse()) {
 		for (const path of [resolve(languageSystemsDir, "gen", `${lang}.js`), resolve(languageSystemsDir, `${lang}.js`)]) {
 			try {
 				Object.assign(languageSystems, parseTranslationSystemsLiteral(await readFile(path, "utf8")));
@@ -469,7 +427,7 @@ async function loadTranslationSystems(): Promise<Record<string, any>> {
 }
 
 const translationSystems = await loadTranslationSystems();
-const translationAliases = parseTranslationRows(translationRows).aliases;
+
 const translationsClass = {
 	aliases: {
 		...translationAliases,
@@ -483,6 +441,10 @@ const translationsClass = {
 	}
 };
 
+// An empty field after conflict resolution must not reintroduce its
+// single-language default through a grammar fallback.
+const disabledToken = "\\x1f\\x1f\\x1f";
+const fallback = (token: string) => buildArgs.cross ? disabledToken : token;
 const nextVariable = getVariable("next");
 const nextPattern = nextVariable.length > 0
 	? buildVariablePatternsForRegexp(
@@ -492,6 +454,34 @@ const nextPattern = nextVariable.length > 0
 		trailingDotsMode
 	)
 	: "";
+
+// Counters are suffixes, without the optional punctuation or trailing
+// spaces of standalone chapter and verse words. Keep the match end exact.
+function counterPattern(key: string): string {
+	const names = getVariable(key);
+	if (!names.length) return "";
+	return buildVariablePatternsForRegexp(expandVariableCharacters(names), normalizeMode, replaceSpacesWith, "as_is");
+}
+
+const chapterSuffix = counterPattern("chapter_suffix");
+const psalmSuffix = counterPattern("psalm_suffix");
+const verseSuffix = counterPattern("verse_suffix");
+const counterSuffix = [chapterSuffix, psalmSuffix, verseSuffix].filter(Boolean).join("|");
+
+const grammarSpaces = { regexp: " ", replacement: "\\s+" };
+
+const abPatternRaw = decodeAsciiHex(
+	buildVariablePatternsForRegexp(
+		expandVariableCharacters(stripRegexpAfter(getVariable("ab"))),
+		normalizeMode,
+		grammarSpaces,
+		"as_is"
+	) || fallback("[a-e]")
+);
+
+// A verse marker can follow a verse part directly, as in "16a절".
+// Keep the normal word boundary everywhere else.
+const markedPart = verseSuffix ? `(?:${abPatternRaw})[\\s*]*(?:${verseSuffix})` : "";
 
 function buildMatchEndSplitPattern() {
 	const matchEndMode: "as_is" | "optional" = "as_is";
@@ -525,18 +515,22 @@ function buildMatchEndSplitPattern() {
 		replaceSpacesWith,
 		matchEndMode
 	);
-	const parts = [
-		`\\d\\W*(?:${title})`,
-	];
+	const parts: string[] = [];
+	if (counterSuffix) {
+		// Keep a following ff or next token in the same match. Once the
+		// counter consumes the digit, a later digit-led branch can't match it.
+		const counters = [counterSuffix, markedPart].filter(Boolean).join("|");
+		const following = [nextPattern, ff].filter(Boolean).join("|");
+		const tail = following ? `(?:[\\s*]*(?:${following})(?:[\\s*]*\\.)?)?` : "";
+		parts.push(`\\d[\\s*]*(?:${counters})${tail}`);
+	}
+	if (title) parts.push(`\\d\\W*(?:${title})`);
 	if (nextPattern) {
 		parts.push(`\\d\\W*(?:${nextPattern})(?:[\\s*]*\\.)?`);
 	}
-	parts.push(
-		`\\d\\W*(?:${ff})(?:[\\s*]*\\.)?`,
-		`\\d[\\s*]*(?:${ab})`,
-		control,
-		final
-	);
+	if (ff) parts.push(`\\d\\W*(?:${ff})(?:[\\s*]*\\.)?`);
+	if (ab) parts.push(`\\d[\\s*]*(?:${ab})`);
+	parts.push(control, final);
 	return parts.join("|");
 }
 
@@ -549,15 +543,16 @@ function buildBookRegexpFromPattern(patternString: string): RegExp {
 	return new RegExp(regexPattern, "giu");
 }
 
-function buildOrdinalPsalmsRegexp(): RegExp | null {
-	const ordinals = Array.isArray(yamlData.ordinals) ? yamlData.ordinals : [];
+function buildOrdinalPsalmsRegexp(ordinals: unknown[]): RegExp | null {
 	let texts: string[] = [];
 	let betweenRegexp = "\\s+";
 	const ordinalSpecs: Array<{ numbers: number[]; after: string[] }> = [];
 	let defaultAfter: string[] = [];
+	let allowRange = false;
 
 	for (const item of ordinals) {
 		if (!isRecord(item)) continue;
+		if (item.range === true) allowRange = true;
 		const textsRaw = item.texts;
 		if (Array.isArray(textsRaw)) {
 			texts = textsRaw.map((text) => String(text));
@@ -619,7 +614,9 @@ function buildOrdinalPsalmsRegexp(): RegExp | null {
 
 	const ordinalPattern = buildRecursive(ordinalStrings, 1, normalizeMode, replaceSpacesWith);
 	const textPattern = buildRecursive(texts, 1, normalizeMode, replaceSpacesWith);
-	const patternString = `${ordinalPattern}${betweenRegexp}${textPattern}`;
+	// A single ordinal suffix can apply to both endpoints, as in "22–23. zsoltár".
+	const start = allowRange ? "(?<!\\d)(?:\\d{1,3}\\s*[-–—]\\s*)?" : "";
+	const patternString = `${start}${ordinalPattern}${betweenRegexp}${textPattern}`;
 	return buildBookRegexpFromPattern(patternString);
 }
 
@@ -646,6 +643,8 @@ function buildPassageComponentsPattern() {
 		replaceSpacesWith,
 		trailingDotsMode
 	));
+	add(counterSuffix);
+	add(markedPart);
 	if (nextPattern) {
 		add(nextPattern);
 	}
@@ -709,7 +708,8 @@ function buildEscapedPassagePattern() {
 	return decodeAsciiHex(pattern);
 }
 
-const psOrdinalRegexp = buildOrdinalPsalmsRegexp();
+const ordinalPatterns = grammarSources.map(source => buildOrdinalPsalmsRegexp(source.ordinals))
+	.filter((pattern): pattern is RegExp => pattern !== null);
 
 const firstPattern = decodeAsciiHex(buildVariablePattern(
 	expandVariableCharacters(getVariable("first")),
@@ -743,16 +743,16 @@ const toPatternRegexp = decodeAsciiHex(buildVariablePattern(
 ));
 
 const regexClass = {
-	languages: langs,
+	languages: profile ? combinedPrefixes : langs,
 	translations: translationsRegexps,
 	first: unicodeAwareRegExp(`${firstPattern}`),
 	second: unicodeAwareRegExp(`${secondPattern}`),
 	third: unicodeAwareRegExp(`${thirdPattern}`),
 	range_and: unicodeAwareRegExp(
-		`(?:[&\\u2013\\u2014-]|${andPattern}|${toPatternRegexp})`
+		`(?:[&\\u2013\\u2014-]|${andPattern || disabledToken}|${toPatternRegexp || disabledToken})`
 	),
 	range_only: unicodeAwareRegExp(
-		`(?:[\\u2013\\u2014-]|${toPatternRegexp})`
+		`(?:[\\u2013\\u2014-]|${toPatternRegexp || disabledToken})`
 	),
 	match_end_split: unicodeAwareRegExp(decodeAsciiHex(buildMatchEndSplitPattern()), 'gi'),
 	control: /[\x1e\x1f]/g,
@@ -769,10 +769,11 @@ const regexClass = {
 		},
 		...(() => {
 			const ordered: any[] = [];
+			let addedOrdinals = false;
 			for (const book of bookRegexps) {
 				const osis = Array.isArray(book.osis) ? book.osis : [book.osis];
-				if (osis.includes("Ps")) {
-					if (psOrdinalRegexp) {
+				if (osis.length === 1 && osis[0] === "Ps") {
+					for (const psOrdinalRegexp of addedOrdinals ? [] : ordinalPatterns) {
 						ordered.push({
 							osis: ["Ps"],
 							testament: "oa",
@@ -781,10 +782,12 @@ const regexClass = {
 							regexp: psOrdinalRegexp
 						});
 					}
+					addedOrdinals = true;
 					ordered.push({
 						osis: ["Ps"],
 						testament: "oa",
 						testament_books: { Ps: "oa" },
+						...(book.prefix_group !== undefined && { prefix_group: book.prefix_group }),
 						regexp: book.regexp
 					});
 					continue;
@@ -827,8 +830,6 @@ function stripRegexpAfter(variable: string[] | VariableItem[]) {
 	});
 }
 
-const grammarSpaces = { regexp: " ", replacement: "\\s+" };
-
 function buildGrammarPattern(
 	variable: string[] | VariableItem[],
 	includeTrailingDotVariants = false,
@@ -866,25 +867,21 @@ const andPatternBase = decodeAsciiHex(buildGrammarPattern(getVariable("and"), tr
 const andPatternWithAmp = andPatternBase
 	? `(?:${andPatternBase}|&)`
 	: "&";
-const chapterPattern = decodeAsciiHex(buildGrammarPattern(getVariable("chapter"), true) || "chapter");
-const versePattern = decodeAsciiHex(buildGrammarPattern(getVariable("verse"), true) || "verse");
-const ffPattern = decodeAsciiHex(buildGrammarPattern(getVariable("ff")) || "ff");
-const titlePattern = decodeAsciiHex(buildGrammarPattern(getVariable("title")) || "title");
-const toPattern = decodeAsciiHex(buildGrammarPattern(getVariable("to")) || "-");
+const chapterPattern = decodeAsciiHex(buildGrammarPattern(getVariable("chapter"), true) || fallback("chapter"));
+const versePattern = decodeAsciiHex(buildGrammarPattern(getVariable("verse"), true) || fallback("verse"));
+const ffPattern = decodeAsciiHex(buildGrammarPattern(getVariable("ff")) || fallback("ff"));
+const titlePattern = decodeAsciiHex(buildGrammarPattern(getVariable("title")) || fallback("title"));
+const toPattern = decodeAsciiHex(buildGrammarPattern(getVariable("to")) || fallback("-"));
 const nextPatternGrammar = nextVariable.length > 0
 	? decodeAsciiHex(buildGrammarPattern(nextVariable))
-	: "\\x1f\\x1f\\x1f";
-const abPatternRaw = decodeAsciiHex(
-	buildVariablePatternsForRegexp(
-		expandVariableCharacters(stripRegexpAfter(getVariable("ab"))),
-		normalizeMode,
-		grammarSpaces,
-		"as_is"
-	) || "[a-e]"
-);
-
+	: disabledToken;
+const partBoundary = verseSuffix ? `(?:(?=${verseSuffix})|(?!\\p{L}))` : "(?!\\p{L})";
 const grammarOptions = {
-	ab: unicodeAwareRegExp(`^(?:${abPatternRaw})(?!\\p{L})`, "iu"),
+	...(numberPrefix ? { number_prefix: unicodeAwareRegExp(`^[${numberPrefix}](?=[\\s*]*\\d)[\\s*]*`, "u") } : {}),
+	...(chapterSuffix ? { chapter_suffix: unicodeAwareRegExp(`^[\\s*]*(?:${chapterSuffix})`, "iu") } : {}),
+	...(psalmSuffix ? { psalm_suffix: unicodeAwareRegExp(`^(?:${psalmSuffix})`, "iu") } : {}),
+	...(verseSuffix ? { verse_suffix: unicodeAwareRegExp(`^[\\s*]*(?:${verseSuffix})`, "iu") } : {}),
+	ab: unicodeAwareRegExp(`^(?:${abPatternRaw})${partBoundary}`, "iu"),
 	and: unicodeAwareRegExp(`^(?:${andPatternWithAmp})`, "i"),
 	c_explicit: unicodeAwareRegExp(`^[\\s*]*(?:${chapterPattern})[\\s*]*`, "i"),
 	c_sep_eu: /^\x1f\x1f\x1f/i,
@@ -930,6 +927,10 @@ function formatValue(value: any, indentLevel = 0): string {
 		return `[\n${nextIndent}${items.join(`,\n${nextIndent}`)}\n${indent}]`;
 	}
 	if (typeof value === "object" && value !== null) {
+		if (value.prefix_group !== undefined && value.regexp instanceof RegExp) {
+			const { regexp, ...book } = value;
+			return `lazyBook(${formatValue(book, indentLevel)}, ${JSON.stringify(regexp.source)}, "${regexp.flags}")`;
+		}
 		const entries = Object.entries(value);
 		if (entries.length === 0) return "{}";
 		const lines = entries.map(([key, val]) => {
@@ -948,7 +949,7 @@ function formatValue(value: any, indentLevel = 0): string {
 	return String(value);
 }
 
-function formatClass(className: string, props: Record<string, any>, postInitLines: string[] = []): string {
+function formatClass(className: string, props: Record<string, any>, postInitLines: string[] = [], methods = ""): string {
 	const lines: string[] = [];
 	lines.push(`var ${className} = class {`);
 	lines.push("  constructor() {");
@@ -969,14 +970,52 @@ function formatClass(className: string, props: Record<string, any>, postInitLine
 		lines.push(`    ${line}`);
 	}
 	lines.push("  }");
+	if (methods) lines.push(methods);
 	lines.push("};");
 	return lines.join("\n");
 }
 
-const regexpsClassOutput = formatClass("bcv_regexps", {
+// RegExp literals are expensive to load even if the input will never
+// select them. Compile each candidate on demand, preserving the RegExp
+// property expected by older cores and by structuredClone.
+const indexed = prefixIndex && bookRegexps.some(book => book.prefix_group !== undefined);
+const lazyBookOutput = indexed ? `const bookPrefixes = ${JSON.stringify(prefixIndex.lookup)};
+
+function lazyBook(book, source, flags) {
+  return Object.defineProperty(book, "regexp", {
+    enumerable: true, configurable: true,
+    get() {
+      const value = new RegExp(source, flags);
+      Object.defineProperty(this, "regexp", { value, writable: true });
+      return value;
+    }
+  });
+}
+` : "";
+// match_books calls book_candidates once before replacing book names.
+// The module shares the lookup across parser instances. Only the set of
+// candidate groups belongs to a particular input. An empty set still allows
+// patterns without a prefix_group, such as ordinal Psalms and custom books.
+const candidateMethod = indexed ? String.raw`  // Scan every offset for prefixes, including short names like "Jn".
+  // Fold case and remove spaces just as the builder does ("1 John" -> "1JOH").
+  // A hit only selects patterns to try. The original regexps still decide
+  // case, spacing, boundaries and precedence on the unmodified input.
+  book_candidates(text) {
+    const found = new Set();
+    const compact = text.replace(/\s+/gu, "").toLowerCase().toUpperCase();
+    for (let i = 0; i < compact.length; i++) {
+      for (let n = 1; n <= ${BookPrefixIndex.width} && i + n <= compact.length; n++) {
+        const groups = bookPrefixes[compact.slice(i, i + n)];
+        if (typeof groups === "number") found.add(groups);
+        else if (Array.isArray(groups)) for (const group of groups) found.add(group);
+      }
+    }
+    return found;
+  }` : "";
+const regexpsClassOutput = lazyBookOutput + formatClass("bcv_regexps", {
 	books: [],
 	...regexClass
-});
+}, [], candidateMethod);
 const translationsClassOutput = formatClass("bcv_translations", translationsClass, [
 	"this.systems.current = structuredClone(this.systems.default);"
 ]);
@@ -990,11 +1029,12 @@ export {
   translations
 };`;
 
-const allowOptionalSpaces = Boolean(replaceSpacesWith?.replacement?.includes("\\s*"));
+
 const outputNormalizeWhitespace = (value: string) => value.replace(/\s+/gu, " ").trim();
 const normalizeComposed = (value: string) => value.normalize("NFC");
+const crossNames = new Set<string>();
 const bookVariants = processedBooks.map((book) => {
-	const seen = new Set<string>();
+	const seen = buildArgs.cross ? crossNames : new Set<string>();
 	const texts: string[] = [];
 	for (const item of book.texts as Array<{ text: string; normalize?: "none" }>) {
 		const base = outputNormalizeWhitespace(normalizeComposed(String(item.text)));
@@ -1006,11 +1046,30 @@ const bookVariants = processedBooks.map((book) => {
 		osis: book.osis,
 		texts
 	};
-});
+}).filter(book => book.texts.length > 0);
 const yamlOutput = YAML.stringify(bookVariants, { lineWidth: 0 });
 const outputLang = buildArgs.outputLang;
 const outputFileBase = langCodeToFileBase(outputLang);
-const jsOutput = `${regexpsClassOutput}\n\n${translationsClassOutput}\n\n${grammarOptionsOutput}${bundleOutput}`;
+const conflictOutput = buildArgs.cross && !profile ? `\nexport const token_conflicts = ${JSON.stringify(tokenConflicts)};` : "";
+const jsOutput = `${regexpsClassOutput}\n\n${translationsClassOutput}\n\n${grammarOptionsOutput}${bundleOutput}${conflictOutput}`;
+
+// Keep the usual data module usable with any compatible core. A custom build
+// also produces a portable ESM parser with the selected languages built in.
+if (buildArgs.cross || buildArgs.core) {
+	const core = buildArgs.core ? resolve(buildArgs.core) : "bible-passage-reference-parser/esm/bcv_parser.js";
+	const parser = `
+import { bcv_parser as BaseParser } from ${JSON.stringify(core)};
+class bcv_parser extends BaseParser {
+	constructor() { super({ regexps, translations, grammar_options }); }
+}
+export { bcv_parser, bcv_parser as default };`;
+	await build({
+		stdin: { contents: jsOutput + parser, resolveDir: __dirname, sourcefile: outputFileBase + ".js" },
+		bundle: true, format: "esm", target: "es2022", charset: "utf8", minifyWhitespace: true,
+		outfile: resolve(__dirname, "../dist", outputFileBase + ".mjs")
+	});
+	console.log(`Built dist/${outputFileBase}.mjs (${langs.join(", ")}, conflicts: ${buildArgs.conflicts})`);
+}
 
 await mkdir(namesDir, { recursive: true });
 await mkdir(langOutputDir, { recursive: true });

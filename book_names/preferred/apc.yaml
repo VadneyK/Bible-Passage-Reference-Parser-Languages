@@ -5,3 +5,9 @@ default:
   Ps:
     long: مقتطفات من الزبور
     short: من الزبور
+translations:
+  lrt-punctuated:
+    Jonah:
+      short: قصّة النبي يونس.
+    Ps:
+      short: من الزبور.

@@ -3,3 +3,17 @@
 remove_books:
   # The parser has no separate Psalm 151 book (it reads Psalm 151 as a chapter of Psalms), so this entry can't work. Its names were: Psalm 151, 151Ps
   - Ps151
+ordinals:
+  - after: ["."]
+    range: true
+    texts: [psalms]
+books:
+  - osis: Ps
+    texts: ["Psalms", "Dāvida dziesma"]
+tests:
+  - text: "23. psalms"
+    osis: Ps.23
+    indices: [[0, 10]]
+  - text: "Dāvida dziesma 23"
+    osis: Ps.23
+    indices: [[0, 17]]

@@ -32,6 +32,11 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(M(?:arako|k\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["1John"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(Dagba\s*waraga\s*['’]ba\s*Yowani)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["John"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))(Y(?:owani|n\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu

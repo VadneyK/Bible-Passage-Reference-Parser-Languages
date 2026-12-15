@@ -337,59 +337,6 @@ translations:
     Titus:
       long: Tịtị
       short: Tịtị
-  nyy:
-    1Cor:
-      long: 1 Abakolinti
-      short: 1 Kor.
-    1John:
-      long: 1 Johani
-      short: 1 Yoh.
-    1Pet:
-      long: 1 Peeteli
-      short: 1 Pet.
-    1Tim:
-      short: 1 Tim.
-    2Cor:
-      short: 2 Kor.
-    2John:
-      long: 2 Johani
-      short: 2 Yoh.
-    2Pet:
-      long: 2 Peeteli
-      short: 2 Pet.
-    2Tim:
-      short: 2 Tim.
-    3John:
-      long: 3 Johani
-      short: 3 Yoh.
-    Col:
-      long: Abakolosi
-    Eph:
-      long: Abaefesi
-      short: Efes.
-    Gal:
-      long: Abagalatija
-    Jas:
-      long: Jaakobo
-      short: Jas
-    John:
-      long: Johani
-    Jude:
-      long: Juuta
-      short: Jud
-    Mark:
-      long: Maalɨka
-      short: Mar.
-    Phil:
-      long: Abafilipi
-      short: Php
-    Rev:
-      short: Rev
-    Rom:
-      long: Abalooma
-    Titus:
-      long: Tiiti
-      short: Tit
   ngd:
     1Kgs:
       long: 1 Banyafyale
@@ -474,3 +421,109 @@ translations:
     Zeph:
       long: Zefaniya
       short: Zefa
+  nyak:
+    1Cor:
+      long: 1 Abakolinti
+      short: 1Cor
+    1John:
+      long: 1 Johani
+      short: 1Jn
+    1Pet:
+      long: 1 Peeteli
+      short: 1Pe
+    1Thess:
+      short: 1Th
+    1Tim:
+      short: 1Ti
+    2Cor:
+      short: 2Cor
+    2John:
+      long: 2 Johani
+      short: 2Jn
+    2Pet:
+      long: 2 Peeteli
+      short: 2Pe
+    2Thess:
+      short: 2Th
+    2Tim:
+      short: 2Ti
+    3John:
+      long: 3 Johani
+      short: 3Jn
+    Acts:
+      long: Ɨmbombo sya Batʉmigwa
+    Col:
+      long: Abakolosi
+    Eph:
+      long: Abaefesi
+      short: Eph
+    Gal:
+      long: Abagalatija
+    Heb:
+      long: Abahibʉli
+      short: Heb
+    Jas:
+      long: Jaakobo
+      short: Jas
+    John:
+      long: Johani
+    Jude:
+      long: Juuta
+      short: Jud
+    Luke:
+      long: Lʉʉka
+    Mark:
+      long: Maalɨka
+      short: Mrk
+    Phil:
+      long: Abafilipi
+      short: Php
+    Phlm:
+      long: Filimoni
+      short: Phm
+    Rev:
+      long: Ʉbʉsetʉli
+      short: Rev
+    Rom:
+      long: Abalooma
+    Titus:
+      long: Tiiti
+      short: Tit
+  nyy-1966:
+    1Cor:
+      short: 1 Kor.
+    1John:
+      short: 1 Yoh.
+    1Pet:
+      short: 1 Pet.
+    1Thess:
+      long: 1 Kubatesalonike
+    1Tim:
+      short: 1 Tim.
+    2Cor:
+      long: 2 KubaKorinti
+      short: 2 Kor.
+    2John:
+      short: 2 Yoh.
+    2Pet:
+      short: 2 Pet.
+    2Thess:
+      long: 2 Kubatesalonike
+    2Tim:
+      short: 2 Tim.
+    3John:
+      short: 3 Yoh.
+    Acts:
+      short: Bat.
+    Col:
+      short: Kol.
+    Eph:
+      short: Efes.
+    John:
+      short: Yoh.
+    Luke:
+      short: Luk.
+    Mark:
+      short: Mar.
+    Matt:
+      short: Mat.

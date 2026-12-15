@@ -239,57 +239,57 @@
   texts:
     - Filipi
     - Fil
-- osis: 2Thess
-  texts:
-    - 2 Thesalonika toc2 2 Thesalonika
-    - 2 Thes
-    - 2. Thesalonika toc2 2 Thesalonika
-    - 2. Thes
 - osis: 1Thess
   texts:
     - 1 Thesalonika
     - 1 Thes
     - 1. Thesalonika
     - 1. Thes
+- osis: 2Thess
+  texts:
+    - 2 Thesalonika
+    - 2 Thes
+    - 2. Thesalonika
+    - 2. Thes
 - osis: 1Tim
   texts:
-    - 1 Timothea toc2 1 Timothea
+    - 1 Timothea
     - 1 Tim
-    - 1. Timothea toc2 1 Timothea
+    - 1. Timothea
     - 1. Tim
 - osis: 2Tim
   texts:
-    - 2 Timothea toc2 2 Timothea
+    - 2 Timothea
     - 2 Tim
-    - 2. Timothea toc2 2 Timothea
+    - 2. Timothea
     - 2. Tim
 - osis: Titus
   texts:
-    - Tita toc2 Tita
+    - Tita
     - Tit
 - osis: Phlm
   texts:
-    - Filemona toc2 Filemona
+    - Filemona
     - Film
 - osis: Heb
   texts:
-    - Hebrai toc2 Hebrai
+    - Hebrai
     - Heb
 - osis: Jas
   texts:
-    - Jakoba toc2 Jakoba
+    - Jakoba
     - Jak
 - osis: 1Pet
   texts:
-    - 1 Petera toc2 1 Petera
+    - 1 Petera
     - 1 Pet
-    - 1. Petera toc2 1 Petera
+    - 1. Petera
     - 1. Pet
 - osis: 2Pet
   texts:
-    - 2 Petera toc2 2 Petera
+    - 2 Petera
     - 2 Pet
-    - 2. Petera toc2 2 Petera
+    - 2. Petera
     - 2. Pet
 - osis: Jude
   texts:

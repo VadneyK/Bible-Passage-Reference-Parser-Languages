@@ -536,6 +536,8 @@
     - Јов
 - osis: Ps
   texts:
+    - Psalam
+    - Psalmi
     - Псалми Давидови
     - Псалам
     - Псалми
@@ -885,6 +887,8 @@
     - Јн
 - osis: John
   texts:
+    - Jovan
+    - Jovanu
     - Јеванђеље по Јовану
     - Еванђеље по Јовану
     - Јован
@@ -1205,3 +1209,260 @@
   texts:
     - Додаци Јестири
     - AddEsth
+- osis: 1Sam
+  texts:
+    - 1. Самуило
+    - 1. Knjiga Samuilova
+    - 1. Samuelova
+- osis: 2Sam
+  texts:
+    - 2. Самуило
+    - 2. Knjiga Samuilova
+    - 2. Samuelova
+- osis: 1Kgs
+  texts:
+    - 1. Цареви
+    - 1. Knjiga o carevima
+    - 1. Kraljevima
+- osis: 2Kgs
+  texts:
+    - 2. Цареви
+    - 2. Knjiga o carevima
+    - 2. Kraljevima
+- osis: 1Chr
+  texts:
+    - 1. Летописи
+    - 1. Knjiga dnevnika
+    - 1. Dnevnika
+- osis: 2Chr
+  texts:
+    - 2. Летописи
+    - 2. Knjiga dnevnika
+    - 2. Dnevnika
+- osis: Ezra
+  texts:
+    - Езра
+    - Jezdrina
+- osis: Prov
+  texts:
+    - Пословице
+    - Priče Solomonove
+    - Poslovice
+- osis: Lam
+  texts:
+    - Тужбалице
+    - Plač Jeremijin
+    - Tužbalice
+- osis: Gen
+  texts:
+    - 1. Mojsijeva
+    - Postanak
+- osis: Exod
+  texts:
+    - 2. Mojsijeva
+    - Izlazak
+- osis: Lev
+  texts:
+    - 3. Mojsijeva
+    - Levitski Zakonik
+- osis: Num
+  texts:
+    - 4. Mojsijeva
+    - Brojevi
+- osis: Deut
+  texts:
+    - 5. Mojsijeva
+    - Ponovljeni Zakon
+- osis: Josh
+  texts:
+    - Knjiga Isusa Navina
+    - Isus Navin
+- osis: Judg
+  texts:
+    - Knjiga o sudijama
+    - Sudije
+- osis: Ruth
+  texts:
+    - Knjiga o Ruti
+    - Ruta
+- osis: Neh
+  texts:
+    - Knjiga Nemijina
+    - Nehemija
+- osis: Esth
+  texts:
+    - Knjiga o Jestiri
+    - Jestira
+- osis: Job
+  texts:
+    - Knjiga o Jovu
+    - Jov
+- osis: Eccl
+  texts:
+    - Knjiga propovednikova
+    - Propovednik
+- osis: Song
+  texts:
+    - Pesma nad pesmama
+- osis: Isa
+  texts:
+    - Knjiga proroka Isaije
+    - Isaija
+- osis: Jer
+  texts:
+    - Knjiga proroka Jeremije
+    - Jeremija
+- osis: Ezek
+  texts:
+    - Knjiga proroka Jezekilja
+    - Jezekilj
+- osis: Dan
+  texts:
+    - Knjiga proroka Danila
+    - Danilo
+- osis: Hos
+  texts:
+    - Knjiga proroka Osije
+    - Osija
+- osis: Joel
+  texts:
+    - Knjiga proroka Joila
+    - Joil
+- osis: Amos
+  texts:
+    - Knjiga proroka Amosa
+- osis: Obad
+  texts:
+    - Knjiga proroka Avdije
+    - Ovadija
+- osis: Jonah
+  texts:
+    - Knjiga proroka Jone
+    - Jona
+- osis: Mic
+  texts:
+    - Knjiga proroka Miheja
+    - Mihej
+- osis: Nah
+  texts:
+    - Knjiga proroka Nauma
+    - Naum
+- osis: Hab
+  texts:
+    - Knjiga proroka Avakuma
+    - Avakum
+- osis: Zeph
+  texts:
+    - Knjiga proroka Sofonije
+    - Sofonija
+- osis: Hag
+  texts:
+    - Knjiga proroka Ageja
+    - Agej
+- osis: Zech
+  texts:
+    - Knjiga proroka Zaharije
+    - Zaharija
+- osis: Mal
+  texts:
+    - Knjiga proroka Malahije
+    - Malahija
+- osis: Matt
+  texts:
+    - Matej
+    - Mateju
+- osis: Mark
+  texts:
+    - Marko
+    - Marku
+- osis: Luke
+  texts:
+    - Luka
+    - Luki
+- osis: Acts
+  texts:
+    - Dela apostolska
+- osis: Rom
+  texts:
+    - Rimljanima
+- osis: 1Cor
+  texts:
+    - 1. Korinćanima
+    - 1 Korinæanima
+    - Прва Корићанима
+- osis: 2Cor
+  texts:
+    - 2. Korinćanima
+    - 2 Korinæanima
+    - Друга Корићанима
+- osis: Gal
+  texts:
+    - Galatima
+    - Galaæanima
+- osis: Eph
+  texts:
+    - Efescima
+    - Efežanima
+- osis: Phil
+  texts:
+    - Filipljanima
+- osis: Col
+  texts:
+    - Kološanima
+- osis: 1Thess
+  texts:
+    - 1. Solunjanima
+    - 1 Solunjanima
+- osis: 2Thess
+  texts:
+    - 2. Solunjanima
+    - 2 Solunjanima
+- osis: 1Tim
+  texts:
+    - 1. Timoteju
+    - 1 Timoteju
+- osis: 2Tim
+  texts:
+    - 2. Timoteju
+    - 2 Timoteju
+- osis: Titus
+  texts:
+    - Titu
+- osis: Phlm
+  texts:
+    - Filimonu
+    - Filemonu
+    - Филмону
+- osis: Heb
+  texts:
+    - Jevrejima
+- osis: Jas
+  texts:
+    - Jakovljeva
+- osis: 1Pet
+  texts:
+    - 1. Petrova
+    - 1 Petrova
+- osis: 2Pet
+  texts:
+    - 2. Petrova
+    - 2 Petrova
+- osis: 1John
+  texts:
+    - 1. Jovanova
+    - 1 Jovanova
+- osis: 2John
+  texts:
+    - 2. Jovanova
+    - 2 Jovanova
+- osis: 3John
+  texts:
+    - 3. Jovanova
+    - 3 Jovanova
+- osis: Jude
+  texts:
+    - Judina
+- osis: Rev
+  texts:
+    - Otkrivenje
+    - Apokalipsa

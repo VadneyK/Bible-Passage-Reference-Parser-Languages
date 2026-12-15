@@ -80,3 +80,22 @@ default:
   Titus:
     long: Tito
     short: Tit.
+translations:
+  ngunt:
+    1John:
+      long: 1 San Juan
+    1Pet:
+      long: 1 San Pedro
+    2John:
+      long: 2 San Juan
+    2Pet:
+      long: 2 San Pedro
+    3John:
+      long: 3 San Juan
+    Acts:
+      long: Los Hechos
+    Jude:
+      long: San Judas
+  ngunt-2012:
+    Rev:
+      long: El Apocalipsis

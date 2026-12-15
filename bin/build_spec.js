@@ -23,7 +23,7 @@ function fileBaseToLangCode(fileBase) {
 // src/overrides.ts
 import { readFile } from "fs/promises";
 import YAML from "yaml";
-var ALLOWED_KEYS = /* @__PURE__ */ new Set(["remove_books", "books", "variables", "options", "tests"]);
+var ALLOWED_KEYS = /* @__PURE__ */ new Set(["remove_books", "books", "ordinals", "variables", "options", "tests"]);
 function isRecord(value) {
   return typeof value === "object" && value !== null && !Array.isArray(value);
 }
@@ -40,7 +40,7 @@ function applyLanguageOverrides(data, overrides, source = "overrides") {
       throw new Error(`${source}: unknown key "${key}" (allowed: ${[...ALLOWED_KEYS].join(", ")})`);
     }
   }
-  for (const key of ["remove_books", "books", "tests"]) {
+  for (const key of ["remove_books", "books", "ordinals", "tests"]) {
     if (overrides[key] !== void 0 && !Array.isArray(overrides[key])) {
       throw new Error(`${source}: "${key}" must be a list`);
     }
@@ -69,6 +69,9 @@ function applyLanguageOverrides(data, overrides, source = "overrides") {
   }
   if (Array.isArray(overrides.books)) {
     data.books = [...Array.isArray(data.books) ? data.books : [], ...overrides.books];
+  }
+  if (Array.isArray(overrides.ordinals)) {
+    data.ordinals = overrides.ordinals;
   }
   if (Array.isArray(overrides.tests)) {
     data.tests = [...Array.isArray(data.tests) ? data.tests : [], ...overrides.tests];
@@ -126,10 +129,10 @@ function addParserBoilerplate(lines) {
   lines.push("	});");
 }
 function addExpectation(lines, sample, expected) {
-  lines.push(`		expect(p.parse(${JSON.stringify(sample)}).osis()).toEqual(${JSON.stringify(expected)});`);
+  lines.push(`		assert.equal(p.parse(${JSON.stringify(sample)}).osis(), ${JSON.stringify(expected)});`);
 }
 function addExpectationMethod(lines, sample, method, expectedLiteral) {
-  lines.push(`		expect(p.parse(${JSON.stringify(sample)}).${method}()).toEqual(${expectedLiteral});`);
+  lines.push(`		assert.deepEqual(p.parse(${JSON.stringify(sample)}).${method}(), ${expectedLiteral});`);
 }
 function addPositionSpec(lines, title, samples) {
   lines.push(`	it(${JSON.stringify(title)}, () => {`);
@@ -139,11 +142,11 @@ function addPositionSpec(lines, title, samples) {
   }
   lines.push("		];");
   lines.push("		for (const text of samples) {");
-  lines.push("			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);");
+  lines.push("			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);");
   lines.push("		}");
   lines.push("	});");
 }
-function buildBookBlock(langCode, osisList, texts, shouldIncludeSample = null) {
+function buildBookBlock(langCode, osisList, texts) {
   const label = osisList.join(",");
   const expected = `${osisList[0]}.1.1`;
   const lines = [];
@@ -159,9 +162,6 @@ function buildBookBlock(langCode, osisList, texts, shouldIncludeSample = null) {
     const variants = [text];
     for (const variant of variants) {
       const sample = `${variant} 1:1`;
-      if (shouldIncludeSample && !shouldIncludeSample(sample, osisList)) {
-        continue;
-      }
       const key = `${sample}\0${expected}`;
       if (seen.has(key)) continue;
       seen.add(key);
@@ -216,7 +216,7 @@ function addCustomTests(lines, langCode, customTests) {
     for (const test of tests) {
       addExpectation(lines, test.text, test.osis);
       if (test.indices) {
-        lines.push(`		expect(p.parse(${JSON.stringify(test.text)}).osis_and_indices().map((found) => found.indices)).toEqual(${JSON.stringify(test.indices)});`);
+        lines.push(`		assert.deepEqual(p.parse(${JSON.stringify(test.text)}).osis_and_indices().map((found) => found.indices), ${JSON.stringify(test.indices)});`);
       }
     }
     lines.push("	});");
@@ -503,23 +503,6 @@ function makeSupportCheck(langModule) {
     }
   };
 }
-function makeCrossSampleFilter(langModule) {
-  try {
-    const probe = new bcv_parser(langModule);
-    probe.set_options(BASE_PARSER_OPTIONS);
-    return (sample, osisList) => {
-      try {
-        const parsed = probe.parse(sample).osis();
-        if (!parsed) return false;
-        return osisList.some((osis) => parsed === `${osis}.1.1`);
-      } catch {
-        return false;
-      }
-    };
-  } catch {
-    return null;
-  }
-}
 async function main() {
   const translationsRaw = await fs.readFile(translationsPath, "utf8");
   const translations = YAML2.parse(translationsRaw);
@@ -555,9 +538,9 @@ async function main() {
     const mergedData = getMergedData(defaultsYaml, langYaml);
     const langModule = await loadLangModule(fileBase);
     const isCrossLike = langCode.length !== 3 || !dataFileExists;
-    const shouldIncludeSample = isCrossLike && langModule ? makeCrossSampleFilter(langModule) : null;
     const lines = [];
-    lines.push('"use strict";');
+    lines.push('import assert from "node:assert/strict";');
+    lines.push('import { beforeEach, describe, it } from "node:test";');
     lines.push('import { bcv_parser } from "bible-passage-reference-parser/esm/bcv_parser.js";');
     lines.push(`import * as lang from "../lang/${fileBase}.js";`);
     lines.push("");
@@ -579,7 +562,7 @@ async function main() {
         }
       }
       for (const { osisList, texts } of textsByLabel.values()) {
-        const block = buildBookBlock(langCode, osisList, texts, shouldIncludeSample);
+        const block = buildBookBlock(langCode, osisList, texts);
         lines.push(...block);
       }
     }

@@ -340,7 +340,7 @@
     - 2 Maka
     - 2. Maccabées
     - 2. Maka
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esther (grec)
     - Eest greek
@@ -349,3 +349,9 @@
     - Esther (hébreu)
     - Esther
     - Eest
+- osis: Ps
+  texts:
+    - Psaume
+- osis: PrAzar
+  texts:
+    - PrAzar

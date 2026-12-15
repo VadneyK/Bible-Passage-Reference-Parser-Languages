@@ -473,14 +473,15 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))((?:Daniel\s*Greek|Tani))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Esther\s*Greek)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["Ezra", "EsthGr"],
-            testament: "o",
-            regexp: /(?:^|(?<=[^\p{L}]))(Ese)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            osis: ["Ezra", "GkEsth"],
+            testament: "ao",
+            regexp: /(?:^|(?<=[^\p{L}]))(Ese)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu,
+            testament_books: { Ezra: "o", GkEsth: "a" }
           }
         ];
   }

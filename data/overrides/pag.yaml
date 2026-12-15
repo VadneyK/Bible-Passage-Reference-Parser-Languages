@@ -1,0 +1,9 @@
+# An unqualified title shared by both versions of Esther takes the Hebrew reading first.
+remove_books: [EsthGr]
+books:
+  - osis: EsthGr
+    texts:
+      - Ester (Grigo)
+      - Est. (Gr.)
+      - Ester
+      - Es.

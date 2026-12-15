@@ -336,7 +336,7 @@
     - 2 Mkb
     - 2. Makabi
     - 2. Mkb
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esta Grik
     - EsG
@@ -344,3 +344,6 @@
   texts:
     - Esta
     - Est
+- osis: PrAzar
+  texts:
+    - PrAzar

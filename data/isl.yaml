@@ -217,6 +217,7 @@ books:
       - Job
   - osis: Ps
     texts:
+      - Sálmur
       - Sálmarnir
       - Slm
       - Ps
@@ -557,5 +558,7 @@ books:
       - Fyrsta Makkabeabók
       - 1 Makk
       - 1Macc
+  - osis: GkEsth
+    texts: ["Esterarbók (með viðaukum)"]
 translations:
   - B20

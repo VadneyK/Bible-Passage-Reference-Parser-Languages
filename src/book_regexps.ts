@@ -1,10 +1,12 @@
-import { buildRecursive } from "./regexps";
+import { buildRecursive, expandNormalizedStrings } from "./regexps";
 
 type ProcessedBook = {
 	osis: string | string[];
 	texts: TextSpec[];
 	hasBefore: boolean;
 	sourceId?: number;
+	boundaries?: Record<string, unknown>;
+	requireSpaces?: boolean;
 };
 
 type TextSpec = {
@@ -17,7 +19,37 @@ type BookRegexpObject = {
 	testament: string;
 	testament_books?: Record<string, string>;
 	regexp: RegExp;
+	prefix_group?: number;
 };
+
+// Build one inverted index per language module. A group identifies patterns
+// with the same prefixes, independent of their position in all_books. This
+// lets the parser filter or reorder books without rebuilding the lookup.
+export class BookPrefixIndex {
+	static readonly width = 4;
+	readonly lookup: Record<string, number | number[]> = Object.create(null);
+	private readonly groups = new Map<string, number>();
+
+	add(spellings: string[]): number {
+		const prefixes = [...new Set(spellings.map(name =>
+			name.replace(/\s+/gu, "").toLowerCase().toUpperCase().slice(0, BookPrefixIndex.width)
+		))].sort();
+		const key = JSON.stringify(prefixes);
+		const existing = this.groups.get(key);
+		if (existing !== undefined) return existing;
+
+		const group = this.groups.size + 1;
+		this.groups.set(key, group);
+		// Most prefixes select a single group. Only allocate an array for ties.
+		for (const prefix of prefixes) {
+			const prior = this.lookup[prefix];
+			if (prior === undefined) this.lookup[prefix] = group;
+			else if (typeof prior === "number") this.lookup[prefix] = [prior, group];
+			else prior.push(group);
+		}
+		return group;
+	}
+}
 
 const testamentMap = makeValidOsises();
 
@@ -61,22 +93,33 @@ export function buildBookRegexps(
 	options: Record<string, any> = {},
 	normalize: "none" | "combining_characters" = "combining_characters",
 	replaceSpacesWith: { regexp: string; replacement: string } | null = null,
-	strictLiterals = false
+	strictLiterals = false,
+	prefixIndex?: BookPrefixIndex
 ): BookRegexpObject[] {
 	const bookRegexps: BookRegexpObject[] = [];
-	const expandCharacters = normalizeExpandCharacters(options);
+	// Cross-language builds resolve expansions before deciding who owns a name.
+	const expandCharacters = strictLiterals ? {} : normalizeExpandCharacters(options);
 
+	// Custom separators can change the literal prefix in ways the core cannot predict.
+	const indexNames = !replaceSpacesWith ||
+		(replaceSpacesWith.regexp === "\\s" && ["\\s*", "\\s+"].includes(replaceSpacesWith.replacement));
 	const orderedBooks = reorderNumberedBooks(processedBooks);
-	const markSensitiveNames = normalize === "none" ? new Set<string>() : findMarkSensitiveNames(orderedBooks);
+	const markSensitiveNames = strictLiterals || normalize === "none" ? new Set<string>() : findMarkSensitiveNames(orderedBooks);
 	const builtNames: string[][] = [];
 	
 	// A name like "Yohánɛs 1" (1 John) collides with "Yohánɛs 1:1" (John 1:1) when "Yohánɛs" alone is another book. Prefer the chapter-verse reading: such a name doesn't match when a verse separator and number follow it.
 	const allNamesByOsis = new Map<string, string>();
+	const numberedSuffixes = new Set<string>();
 	for (const book of orderedBooks) {
 		const osisKey = Array.isArray(book.osis) ? book.osis.join(",") : book.osis;
 		for (const spec of book.texts) {
 			const key = spec.text.normalize("NFC").toLowerCase();
 			if (!allNamesByOsis.has(key)) allNamesByOsis.set(key, osisKey);
+			// A postfix number can steal the chapter from a prefixed name
+			// ("Ivanova 1" inside "2 Ivanova 1:1"), even without a bare name.
+			if (strictLiterals && /^\d/.test(osisKey)) {
+				for (const match of key.matchAll(/\s+/gu)) numberedSuffixes.add(key.slice(match.index + match[0].length));
+			}
 		}
 	}
 	const extraCvSeparators = typeof options.extra_chapter_verse_separators === "string"
@@ -87,7 +130,8 @@ export function buildBookRegexps(
 		const match = /^(.*[^\s\d.])[\s.]*\d+$/u.exec(text);
 		if (!match) return false;
 		// The rest of the name can also be another name for this same book ("1 Yoane 1" next to "1 Yoane").
-		return allNamesByOsis.has(match[1].normalize("NFC").toLowerCase());
+		const stem = match[1].normalize("NFC").toLowerCase();
+		return allNamesByOsis.has(stem) || numberedSuffixes.has(stem);
 	};
 	const strictSpaces = replaceSpacesWith
 		? {
@@ -99,7 +143,7 @@ export function buildBookRegexps(
 		if (Object.keys(expandCharacters).length === 0) return names;
 		return expandCharacterVariants(names, expandCharacters);
 	};
-	const buildNamesPattern = (specs: TextSpec[]): { names: string[]; pattern: string } => {
+	const buildNamesPattern = (specs: TextSpec[], requireSpaces = false): { names: string[]; pattern: string } => {
 		const normalNames: string[] = [];
 		const noNormalizeNames: string[] = [];
 		const markSensitive: string[] = [];
@@ -121,7 +165,7 @@ export function buildBookRegexps(
 		// prefixes to the front as a separate alternation.
 		let pattern = "";
 		if (strictLiterals) {
-			pattern = buildLiteralAlternation(names, replaceSpacesWith);
+			pattern = buildCrossPattern(names, requireSpaces ? strictSpaces : replaceSpacesWith);
 		} else {
 			const parts: string[] = [];
 			if (expandedNoNormalize.length > 0) {
@@ -150,8 +194,8 @@ export function buildBookRegexps(
 
 	for (const book of orderedBooks) {
 		const chapterLikeSpecs = book.texts.filter((spec) => isChapterLikeName(spec.text));
-		const regular = buildNamesPattern(chapterLikeSpecs.length > 0 ? book.texts.filter((spec) => !chapterLikeSpecs.includes(spec)) : book.texts);
-		const chapterLike = buildNamesPattern(chapterLikeSpecs);
+		const regular = buildNamesPattern(chapterLikeSpecs.length > 0 ? book.texts.filter((spec) => !chapterLikeSpecs.includes(spec)) : book.texts, book.requireSpaces);
+		const chapterLike = buildNamesPattern(chapterLikeSpecs, book.requireSpaces);
 		const namesArray = [...chapterLike.names, ...regular.names];
 
 		if (namesArray.length === 0) {
@@ -172,8 +216,8 @@ export function buildBookRegexps(
 		const testamentBooks: Record<string, string> = {};
 		
 		for (const osis of osisArray) {
-			const testament = testamentMap[osis] || "o"; // Default to Old Testament if unknown
-			testaments.add(testament);
+			const testament = osis === "Ps" && osisArray.length > 1 ? "oa" : testamentMap[osis] || "o"; // Default to Old Testament if unknown
+			for (const letter of testament) testaments.add(letter);
 			testamentBooks[osis] = testament;
 		}
 		
@@ -181,10 +225,11 @@ export function buildBookRegexps(
 		const testamentString = Array.from(testaments).sort().join("");
 		
 		// Create regexp with appropriate flags and anchoring based on options
-		const beforeChars = options.before_book_allowed_characters.regexp;
+		const boundaries = book.boundaries ? { ...options, ...book.boundaries } : options;
+		const beforeChars = boundaries.before_book_allowed_characters.regexp;
 		const afterChars = options.after_book_allowed_characters.regexp;
-		const beforeEveryBook = options.before_every_book.regexp;
-		const afterEveryBook = options.after_every_book.regexp;
+		const beforeEveryBook = boundaries.before_every_book.regexp;
+		const afterEveryBook = boundaries.after_every_book.regexp;
 		const isNumberedOsis = osisArray.some((osis) => /^\d/.test(osis));
 		// A name that starts with a number needs the stricter prefix whatever its book: otherwise the verse in "1:1 Ezra" can be read as the number in "1 Ezra" (a name some languages give plain Ezra), as can the "1" before a one-letter abbreviation such as "1 M".
 		const hasNumberLedName = namesArray.some((name) => /^\p{N}/u.test(name));
@@ -205,6 +250,12 @@ export function buildBookRegexps(
 			regexpObject.testament_books = testamentBooks;
 		}
 		
+		// Include every spelling the regexp can accept. Combined builds
+		// already expanded the accent variants before resolving conflicts.
+		if (prefixIndex && indexNames) {
+			const spellings = strictLiterals ? namesArray : expandNormalizedStrings(namesArray, normalize);
+			regexpObject.prefix_group = prefixIndex.add(spellings);
+		}
 		bookRegexps.push(regexpObject);
 		builtNames.push(namesArray);
 	}
@@ -214,7 +265,7 @@ export function buildBookRegexps(
 }
 
 // Different books sometimes have names that differ only in their combining marks (Bengali যিহো / যিহি, or Köl / Kol). Making the marks optional would let the earlier book match the later book's name, so these names keep their marks.
-function findMarkSensitiveNames(books: ProcessedBook[]): Set<string> {
+export function findMarkSensitiveNames(books: ProcessedBook[]): Set<string> {
 	const stripMarks = (text: string): string => text.normalize("NFD").replace(/\p{M}+/gu, "").toLowerCase();
 	const byStripped = new Map<string, Array<{ osisKey: string; text: string }>>();
 	for (const book of books) {
@@ -347,6 +398,40 @@ function expandCharacterVariants(names: string[], expandCharacters: ExpandCharac
 		for (const v of variants) out.add(v);
 	}
 	return [...out];
+}
+
+// Accent expansion can produce thousands of literal variants of a single
+// name. Share their prefixes and group letters only when their entire
+// remaining patterns agree. A longer match always precedes its prefix.
+function buildCrossPattern(names: string[], spaces: { regexp: string; replacement: string } | null): string {
+	if (names.length === 1) return escapeBookLiteral(names[0], spaces);
+	const branches = new Map<string, string[]>();
+	let optional = false;
+	for (const name of names) {
+		if (!name) {
+			optional = true;
+			continue;
+		}
+		const first = String.fromCodePoint(name.codePointAt(0)!);
+		if (!branches.has(first)) branches.set(first, []);
+		branches.get(first)!.push(name.slice(first.length));
+	}
+	const groups = new Map<string, string[]>();
+	const patterns: string[] = [];
+	for (const [first, rest] of branches) {
+		const tail = buildCrossPattern(rest, spaces);
+		if (!/^[\p{L}\p{N}]$/u.test(first)) {
+			patterns.push(escapeBookLiteral(first, spaces) + tail);
+			continue;
+		}
+		if (!groups.has(tail)) groups.set(tail, []);
+		groups.get(tail)!.push(first);
+	}
+	for (const [tail, chars] of groups) {
+		patterns.push((chars.length === 1 ? chars[0] : `[${chars.join("")}]`) + tail);
+	}
+	if (patterns.length === 1 && !optional) return patterns[0];
+	return `(?:${patterns.join("|")})${optional ? "?" : ""}`;
 }
 
 function buildLiteralAlternation(

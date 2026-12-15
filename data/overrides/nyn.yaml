@@ -1,0 +1,9 @@
+books:
+  - osis: Bar
+    texts: ["Baruuku"]
+  - osis: GkEsth
+    texts: ["Esiteeri (LXX)"]
+  - osis: Jdt
+    texts: ["Yudita"]
+  - osis: SgThree
+    texts: ["SgThree"]

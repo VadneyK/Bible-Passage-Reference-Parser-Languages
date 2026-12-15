@@ -175,6 +175,9 @@
     - Iyov
 - osis: Ps
   texts:
+    - תהלים
+    - Psalm
+    - Psalms
     - מזמורים
     - תהילים
     - Ps
@@ -543,3 +546,117 @@
     - חשמונאים א'
     - מקבים א
     - 1Macc
+- osis: 1Pet
+  texts:
+    - הראשונה של כיפא
+    - הראשונה לכיפא
+- osis: 2Pet
+  texts:
+    - השנייה של כיפא
+    - השניה לכיפא
+- osis: 1John
+  texts:
+    - הראשונה של יוחנן
+    - הראשונה ליוחנן
+- osis: 2John
+  texts:
+    - השנייה של יוחנן
+    - השניה ליוחנן
+- osis: 3John
+  texts:
+    - השלישית של יוחנן
+    - השלישית ליוחנן
+- osis: Judg
+  texts:
+    - שפטים
+    - Judges
+- osis: 2Cor
+  texts:
+    - השניה אל הקורינתים
+- osis: 2Thess
+  texts:
+    - השניה אל התסלוניקים
+- osis: 2Tim
+  texts:
+    - השניה אל טימותיאוס
+- osis: Gen
+  texts:
+    - Genesis
+- osis: Exod
+  texts:
+    - Exodus
+- osis: Lev
+  texts:
+    - Leviticus
+- osis: Num
+  texts:
+    - Numbers
+- osis: Deut
+  texts:
+    - Deuteronomy
+- osis: Josh
+  texts:
+    - Joshua
+- osis: 1Sam
+  texts:
+    - 1 Samuel
+- osis: 2Sam
+  texts:
+    - 2 Samuel
+- osis: 1Kgs
+  texts:
+    - 1 Kings
+- osis: 2Kgs
+  texts:
+    - 2 Kings
+- osis: Isa
+  texts:
+    - Isaiah
+- osis: Jer
+  texts:
+    - Jeremiah
+- osis: Ezek
+  texts:
+    - Ezekiel
+- osis: Hos
+  texts:
+    - Hosea
+- osis: Obad
+  texts:
+    - Obadiah
+- osis: Mic
+  texts:
+    - Micah
+- osis: Nah
+  texts:
+    - Nahum
+- osis: Hab
+  texts:
+    - Habakkuk
+- osis: Zeph
+  texts:
+    - Zephaniah
+- osis: Hag
+  texts:
+    - Haggai
+- osis: Prov
+  texts:
+    - Proverbs
+- osis: Song
+  texts:
+    - The Song of Songs
+- osis: Lam
+  texts:
+    - Lamentations
+- osis: Eccl
+  texts:
+    - Ecclesiastes
+- osis: Neh
+  texts:
+    - Nehemiah
+- osis: 1Chr
+  texts:
+    - 1 Chronicles
+- osis: 2Chr
+  texts:
+    - 2 Chronicles

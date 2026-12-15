@@ -1,0 +1,17 @@
+# Leading numbers take precedence in “3 Sione 2”. Keep the accented
+# forms with a trailing number for standalone book names.
+remove_books: [1John, 2John, 3John]
+books:
+  - osis: 3John
+    texts: ["3 Sione", "3 Jone"]
+  - osis: 1John
+    texts: ["Sioné 1", "A Jone"]
+  - osis: 2John
+    texts: ["Sioné 2"]
+  - osis: 3John
+    texts: ["Sioné 3"]
+tests:
+  - text: "2 Sione 2"
+    osis: 2John.1.2
+  - text: "3 Sione 2"
+    osis: 3John.1.2

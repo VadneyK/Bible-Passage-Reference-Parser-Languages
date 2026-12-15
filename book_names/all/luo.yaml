@@ -381,5 +381,9 @@
     - 2. Jo-Makabayo
 - osis: AddEsth
   texts:
-    - Esta, kod weche moko momedie
     - Esta-kod
+- osis:
+    - AddEsth
+    - GkEsth
+  texts:
+    - Esta, kod weche moko momedie

@@ -134,3 +134,43 @@ default:
   Zeph:
     long: Tsefanya
     short: Tsef
+translations:
+  dedntpo:
+    Acts:
+      long: Aposoro Yeneac Siduc
+    Col:
+      long: Korosai
+      short: Kor
+    Phlm:
+      short: Frm
+  ded-bible:
+    1Cor:
+      short: 1Kor
+    1John:
+      short: 1Yoh
+    1Thess:
+      short: 1Tes
+    1Tim:
+      short: 1Tim
+    2Cor:
+      short: 2Kor
+    2John:
+      short: 2Yoh
+    2Thess:
+      short: 2Tes
+    2Tim:
+      short: 2Tim
+    3John:
+      short: 3Yoh
+    Acts:
+      short: Aps
+    Eph:
+      short: Efs
+    Mark:
+      short: Mrk
+    Phil:
+      short: Frp
+    Ps:
+      short: Myeg
+    Rev:
+      short: Yhkp

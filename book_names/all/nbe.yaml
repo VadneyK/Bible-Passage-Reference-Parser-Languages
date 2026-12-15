@@ -28,15 +28,14 @@
     - Hin
 - osis: Josh
   texts:
-    - Joshua toc2 Joshua
+    - Joshua
     - Jos
 - osis: Judg
   texts:
-    - Kahpalan toc2 Kahpalan
+    - Kahpalan
     - Kahp
 - osis: Ruth
   texts:
-    - Ruth toc2 Ruth
     - Ruth
 - osis: Isa
   texts:
@@ -44,15 +43,15 @@
     - Isa
 - osis: 1Sam
   texts:
-    - 1 Samuel toc2 1 Samuel
+    - 1 Samuel
     - 1 Sam
-    - 1. Samuel toc2 1 Samuel
+    - 1. Samuel
     - 1. Sam
 - osis: 2Sam
   texts:
-    - 2 Samuel toc2 2 Samuel
+    - 2 Samuel
     - 2 Sam
-    - 2. Samuel toc2 2 Samuel
+    - 2. Samuel
     - 2. Sam
 - osis: 1Kgs
   texts:

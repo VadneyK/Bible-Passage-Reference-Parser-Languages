@@ -198,7 +198,96 @@ default:
     long: Macaafa Sefaaniyaa Raajichaa
     short: Sef
 translations:
-  nocv:
+  macqul:
+    1Chr:
+      long: Macaafa Seenaa Baraa Isa Duraa
+    1John:
+      short: 1Yoh
+    1Kgs:
+      long: Macaafa Moototaa Isa Duraa
+    1Pet:
+      short: 1Phe
+    1Sam:
+      long: Macaafa Saamu'el Isa Duraa
+    2Chr:
+      long: Macaafa Seenaa Baraa Isa Lammaffaa
+    2John:
+      short: 2Yoh
+    2Kgs:
+      long: Macaafa Moototaa Isa Lammaffaa
+    2Pet:
+      short: 2Phe
+    2Sam:
+      long: Macaafa Saamu'el Isa Lammaffaa
+    3John:
+      short: 3Yoh
+    Acts:
+      long: Hojii Ergamootaa
+    Amos:
+      long: Macaafa Amos Raajichaa
+    Dan:
+      long: Macaafa Daani'el Raajichaa
+    Deut:
+      long: Seera Keessa Deebii
+      short: Kes
+    Eccl:
+      long: Macaafa Lallabaa
+    Eph:
+      long: Gara Warra Efesoon
+    Esth:
+      long: Macaafa Asteer
+    Exod:
+      long: Seera Ba'uu
+    Ezek:
+      long: Macaafa Hisqi'el Raajichaa
+    Ezra:
+      long: Macaafa Izraa
+    Gal:
+      long: Gara Warra Galaatiyaa
+    Hab:
+      long: Macaafa Anbaaqom Raajichaa
+    Hag:
+      long: Macaafa Haagee Raajichaa
+    Hos:
+      long: Macaafa Hose'a Raajichaa
+    Isa:
+      long: Macaafa Isaayaas Raajichaa
+    Jer:
+      long: Macaafa Ermiyaas Raajichaa
+    Job:
+      long: Macaafa Iyoob
+    Jonah:
+      long: Yoonaas Raajichaa
+    Josh:
+      long: Macaafa Iyaasuu
+    Jude:
+      short: Yih
+    Judg:
+      long: Macaafa Abboota Firdii
+      short: Abo
+    Lam:
+      long: Faaruu Ermiyaas
+    Lev:
+      long: Seera Lewwootaa
+    Luke:
+      long: Wangeela Luqaas
+    Mark:
+      long: Wangeela Maarqos
+    Matt:
+      long: Wangeela Maatewos
+    Num:
+      long: Seera Lakkoobsaa
+    Obad:
+      short: Oba
+    Phil:
+      long: Gara Warra Filiphisiiyus
+    Phlm:
+      long: Gara Filemon
+    Prov:
+      long: Macaafa Fakkeenyaa
+    Ps:
+      long: Macaafa Faarfannaa
+  hah:
     1Chr:
       short: 1Sn
     1Cor:
@@ -294,92 +383,202 @@ translations:
       long: Zakkaariyaas
     Zeph:
       long: Sefaaniyaa
-  macqul:
+  nocv:
     1Chr:
-      long: Macaafa Seenaa Baraa Isa Duraa
+      long: 1 ሴና
+      short: 1ሴና
+    1Cor:
+      long: 1 ቆሮንቶስ
+      short: 1ቆሮ
     1John:
-      short: 1Yoh
+      long: 1 ዮሀንስ
+      short: 1ዮሀ
     1Kgs:
-      long: Macaafa Moototaa Isa Duraa
+      long: 1 ሞቶተ
+      short: 1ሞቶ
     1Pet:
-      short: 1Phe
+      long: 1 ጴጥሮስ
+      short: 1ጴጥ
     1Sam:
-      long: Macaafa Saamu'el Isa Duraa
+      long: 1 ሳሙኤል
+      short: 1ሳሙ
+    1Thess:
+      long: 1 ተሰሎኒቄ
+      short: 1ተሰ
+    1Tim:
+      long: 1 ጢሞቴዎስ
+      short: 1ጢሞ
     2Chr:
-      long: Macaafa Seenaa Baraa Isa Lammaffaa
+      long: 2 ሴና
+      short: 2ሴና
+    2Cor:
+      long: 2 ቆሮንቶስ
+      short: 2ቆሮ
     2John:
-      short: 2Yoh
+      long: 2 ዮሀንስ
+      short: 2ዮሀ
     2Kgs:
-      long: Macaafa Moototaa Isa Lammaffaa
+      long: 2 ሞቶተ
+      short: 2ሞቶ
     2Pet:
-      short: 2Phe
+      long: 2 ጴጥሮስ
+      short: 2ጴጥ
     2Sam:
-      long: Macaafa Saamu'el Isa Lammaffaa
+      long: 2 ሳሙኤል
+      short: 2ሳሙ
+    2Thess:
+      long: 2 ተሰሎኒቄ
+      short: 2ተሰ
+    2Tim:
+      long: 2 ጢሞቴዎስ
+      short: 2ጢሞ
     3John:
-      short: 3Yoh
+      long: 3 ዮሀንስ
+      short: 3ዮሀ
     Acts:
-      long: Hojii Ergamootaa
+      long: ሆጂ
+      short: ሆጂ
     Amos:
-      long: Macaafa Amos Raajichaa
+      long: አሞስ
+      short: አሞ
+    Col:
+      long: ቆሎሳይስ
+      short: ቆሎ
     Dan:
-      long: Macaafa Daani'el Raajichaa
+      long: ዳንኤል
+      short: ዳን
     Deut:
-      long: Seera Keessa Deebii
-      short: Kes
+      long: ኬሰ ዴቢ
+      short: ኬዴ
     Eccl:
-      long: Macaafa Lallabaa
+      long: ለለበ
+      short: ለለ
     Eph:
-      long: Gara Warra Efesoon
+      long: ኤፌሶን
+      short: ኤፌ
     Esth:
-      long: Macaafa Asteer
+      long: አስቴር
+      short: አስ
     Exod:
-      long: Seera Ba'uu
+      long: በኡ
+      short: በኡ
     Ezek:
-      long: Macaafa Hisqi'el Raajichaa
+      long: ህስቅኤል
+      short: ህስ
     Ezra:
-      long: Macaafa Izraa
+      long: እዝራ
+      short: እዝ
     Gal:
-      long: Gara Warra Galaatiyaa
+      long: ገላትያ
+      short: ገላ
+    Gen:
+      long: ኡመመ
+      short: ኡመ
     Hab:
-      long: Macaafa Anbaaqom Raajichaa
+      long: አንባቆም
+      short: አንባ
     Hag:
-      long: Macaafa Haagee Raajichaa
+      long: ሃጌ
+      short: ሃጌ
+    Heb:
+      long: እብሮተ
+      short: እብሮ
     Hos:
-      long: Macaafa Hose'a Raajichaa
+      long: ሆሴኣ
+      short: ሆሴ
     Isa:
-      long: Macaafa Isaayaas Raajichaa
+      long: እሳያስ
+      short: እሳ
+    Jas:
+      long: ያቆብ
+      short: ያቆ
     Jer:
-      long: Macaafa Ermiyaas Raajichaa
+      long: ኤርምያስ
+      short: ኤር
     Job:
-      long: Macaafa Iyoob
+      long: እዮብ
+      short: ኢዮ
+    Joel:
+      long: ዮኤል
+      short: ዮኤ
+    John:
+      long: ዮሀንስ
+      short: ዮሀ
     Jonah:
-      long: Yoonaas Raajichaa
+      long: ዮናስ
+      short: ዮና
     Josh:
-      long: Macaafa Iyaasuu
+      long: እያሱ
+      short: እያ
     Jude:
-      short: Yih
+      long: ይሁዳ
+      short: ይሁ
     Judg:
-      long: Macaafa Abboota Firdii
-      short: Abo
+      long: አቦቲ ሙርቲ
+      short: አቦሙ
     Lam:
-      long: Faaruu Ermiyaas
+      long: ፋሩ
+      short: ፋሩ
     Lev:
-      long: Seera Lewwootaa
+      long: ሌዎተ
+      short: ሌዎ
     Luke:
-      long: Wangeela Luqaas
+      long: ሉቃስ
+      short: ሉቃ
+    Mal:
+      long: ሚልክያስ
+      short: ሚል
     Mark:
-      long: Wangeela Maarqos
+      long: ማርቆስ
+      short: ማር
     Matt:
-      long: Wangeela Maatewos
+      long: ማቴዎስ
+      short: ማቴ
+    Mic:
+      long: ሚክያስ
+      short: ሚክ
+    Nah:
+      long: ነሆም
+      short: ናሆ
+    Neh:
+      long: ነህምያ
+      short: ነህ
     Num:
-      long: Seera Lakkoobsaa
+      long: ለኮብሰ
+      short: ለኮ
     Obad:
-      short: Oba
+      long: ኦባድያ
+      short: አብድ
     Phil:
-      long: Gara Warra Filiphisiiyus
+      long: ፊልጵስዩስ
+      short: ፊል
     Phlm:
-      long: Gara Filemon
+      long: ፊልሞና
+      short: ፊሞ
     Prov:
-      long: Macaafa Fakkeenyaa
+      long: ፈኬኘ
+      short: ፈኬ
     Ps:
-      long: Macaafa Faarfannaa
+      long: ፋርፈትና
+      short: ፋር
+    Rev:
+      long: ሙልአተ
+      short: ሙል
+    Rom:
+      long: ሮማ
+      short: ሮማ
+    Ruth:
+      long: ሩት
+      short: ሩት
+    Song:
+      long: ዌዱ
+      short: ዌዱ
+    Titus:
+      long: ቲቶ
+      short: ቲቶ
+    Zech:
+      long: ዘካርያስ
+      short: ዘካ
+    Zeph:
+      long: ሴፋንያ
+      short: ሴፋ

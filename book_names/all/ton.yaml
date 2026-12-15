@@ -246,18 +246,6 @@
     - Luk
 - osis: 1John
   texts:
-    - Sioné 1
-    - A Jone
-- osis: 2John
-  texts:
-    - Sioné 2
-- osis: 3John
-  texts:
-    - 3 Sione
-    - Sioné 3
-    - 3 Jone
-- osis: 1John
-  texts:
     - 1 Sione
     - 1. Sione
 - osis: 2John
@@ -446,3 +434,17 @@
   texts:
     - Siuta
     - Jute
+- osis: 3John
+  texts:
+    - 3 Sione
+    - 3 Jone
+- osis: 1John
+  texts:
+    - Sioné 1
+    - A Jone
+- osis: 2John
+  texts:
+    - Sioné 2
+- osis: 3John
+  texts:
+    - Sioné 3

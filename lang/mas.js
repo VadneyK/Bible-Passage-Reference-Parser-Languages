@@ -393,9 +393,15 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Dani)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["Esth", "EsthGr"],
-            testament: "o",
-            regexp: /(?:^|(?<=[^\p{L}]))(Esta)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            osis: ["GkEsth"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Embuku\s*e\s*Esta)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Esth", "GkEsth"],
+            testament: "ao",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esta)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu,
+            testament_books: { Esth: "o", GkEsth: "a" }
           },
           {
             osis: ["Dan", "DanGr"],

@@ -1,3 +1,6 @@
+- osis: John
+  texts:
+    - 요한이 전하는 반가운 소식
 - osis: Gen
   texts:
     - Gen
@@ -603,3 +606,90 @@
   texts:
     - 다니엘 추가본
     - AddDan
+- osis: Matt
+  texts:
+    - 마태가 전하는 반가운 소식
+- osis: Mark
+  texts:
+    - 마가가 전하는 반가운 소식
+- osis: Luke
+  texts:
+    - 누가가 전하는 반가운 소식
+- osis: Acts
+  texts:
+    - 선교활동
+- osis: Rom
+  texts:
+    - 로마 사람들에게 보내는 편지
+- osis: 1Cor
+  texts:
+    - 고린도 사람들에게 보내는 첫 번째 편지
+- osis: 2Cor
+  texts:
+    - 고린도 사람들에게 보내는 두 번째 편지
+- osis: Gal
+  texts:
+    - 갈라디아 사람들에게 보내는 편지
+- osis: Eph
+  texts:
+    - 에베소 사람들에게 보내는 편지
+- osis: Phil
+  texts:
+    - 빌립보 사람들에게 보내는 편지
+- osis: Col
+  texts:
+    - 골로새 사람들에게 보내는 편지
+- osis: 1Thess
+  texts:
+    - 데살로니가 사람들에게 보내는 첫 번째 편지
+- osis: 2Thess
+  texts:
+    - 데살로니가 사람들에게 보내는 두 번째 편지
+- osis: 1Tim
+  texts:
+    - 디모데에게 보내는 첫 번째 편지
+- osis: 2Tim
+  texts:
+    - 디모데에게 보내는 두 번째 편지
+- osis: Titus
+  texts:
+    - 디도에게 보내는 편지
+- osis: Phlm
+  texts:
+    - 빌레몬에게 보내는 편지
+- osis: Heb
+  texts:
+    - 히브리 사람들에게 보내는 편지
+- osis: Jas
+  texts:
+    - 야고보의 편지
+- osis: 1Pet
+  texts:
+    - 베드로의 첫 번째 편지
+- osis: 2Pet
+  texts:
+    - 베드로의 두 번째 편지
+- osis: 1John
+  texts:
+    - 요한의 첫 번째 편지
+- osis: 2John
+  texts:
+    - 요한의 두 번째 편지
+- osis: 3John
+  texts:
+    - 요한의 세 번째 편지
+- osis: Jude
+  texts:
+    - 유다의 편지
+- osis: Rev
+  texts:
+    - 요한에게 나타내 보여 주심
+- osis: Gen
+  texts:
+    - 창 세 기
+- osis: Deut
+  texts:
+    - 신 명 기
+- osis: Jonah
+  texts:
+    - 요 나 서

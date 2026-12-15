@@ -726,6 +726,8 @@ books:
       - Juun
   - osis: John
     texts:
+      - S. Juan
+      - EL EVANGELIO. SEGVN S. IOAN.
       - El Evangelio de Jaan
       - El Evangelio de Jaun
       - El Evangelio de Juan
@@ -1007,6 +1009,130 @@ books:
       - Phlm
     texts:
       - Fil
+  - osis: GkEsth
+    texts: ["Ester (dc)", "Esther."]
+  - osis: Matt
+    texts: ["S. Mateo", "El Evangelio. segvn S. Mattheo."]
+  - osis: Mark
+    texts: ["S. Marcos", "El Evangelio. segvn S. Marcos."]
+  - osis: Luke
+    texts: ["S. Lucas", "El Evangelio. segvn S. Lvcas."]
+  - osis: EpJer
+    texts: ["Carta de Jer"]
+  - osis: Tob
+    texts: ["Tobías", "Tobias"]
+  - osis: Song
+    texts: ["Cantares de Salomón", "Cantares. de Salomon."]
+  - osis: Num
+    texts: ["Nvmeros."]
+  - osis: Deut
+    texts: ["Devteronomio."]
+  - osis: Josh
+    texts: ["Iosve."]
+  - osis: Judg
+    texts: ["Ivezes."]
+  - osis: 1Sam
+    texts: ["I. de Samvel."]
+  - osis: 2Sam
+    texts: ["II. de Samvel."]
+  - osis: 1Kgs
+    texts: ["I. de los Reyes."]
+  - osis: 2Kgs
+    texts: ["II. de los Reyes."]
+  - osis: 1Chr
+    texts: ["I. de las Chronicas."]
+  - osis: 2Chr
+    texts: ["II. de las Chronicas."]
+  - osis: Jdt
+    texts: ["Ivdith."]
+  - osis: 1Macc
+    texts: ["I. Libro. de los Machab."]
+  - osis: 2Macc
+    texts: ["II. Libro. de los Machab."]
+  - osis: Job
+    texts: ["Iob."]
+  - osis: Prov
+    texts: ["Proverbios. de Salomon."]
+  - osis: Eccl
+    texts: ["Ecclesiaste. de Salomon."]
+  - osis: Wis
+    texts: ["La Sabidvria. de Salomon."]
+  - osis: Sir
+    texts: ["El Ecclesiastico."]
+  - osis: Isa
+    texts: ["Isayas."]
+  - osis: Jer
+    texts: ["Ieremias."]
+  - osis: Lam
+    texts: ["Las Endechas. de Ieremias."]
+  - osis: Bar
+    texts: ["Barvch."]
+  - osis: Ezek
+    texts: ["Ezechiel."]
+  - osis: Joel
+    texts: ["Ioel."]
+  - osis: Jonah
+    texts: ["Ionas."]
+  - osis: Mic
+    texts: ["Micheas."]
+  - osis: Nah
+    texts: ["Nahvm."]
+  - osis: Hab
+    texts: ["Habacvc."]
+  - osis: Zeph
+    texts: ["Sophonias."]
+  - osis: Hag
+    texts: ["Aggeo."]
+  - osis: Zech
+    texts: ["Zacharias."]
+  - osis: Mal
+    texts: ["Malachias."]
+  - osis: Acts
+    texts: ["Actos de los Apostoles."]
+  - osis: Rom
+    texts: ["S. Pavlo a los Romanos."]
+  - osis: 1Cor
+    texts: ["S. Pavlo a los Corint. I."]
+  - osis: 2Cor
+    texts: ["S. Pavlo a los Corint. II."]
+  - osis: Gal
+    texts: ["S. Pavlo a los Galatas."]
+  - osis: Eph
+    texts: ["S. Pavlo a los Ephesios."]
+  - osis: Phil
+    texts: ["S. Pavlo a los Philipp."]
+  - osis: Col
+    texts: ["S. Pavlo a los Colos."]
+  - osis: 1Thess
+    texts: ["S. Pavlo a los Thess. I."]
+  - osis: 2Thess
+    texts: ["S. Pavlo a los Thess. II."]
+  - osis: 1Tim
+    texts: ["S. Pavlo a Timotheo. I."]
+  - osis: 2Tim
+    texts: ["S. Pavlo a Timotheo II."]
+  - osis: Titus
+    texts: ["S. Pavlo a Tito."]
+  - osis: Phlm
+    texts: ["S. Pavlo a Philemon."]
+  - osis: Heb
+    texts: ["S. Pavlo a los Hebreos."]
+  - osis: Jas
+    texts: ["Episto. de S. Tiago."]
+  - osis: 1Pet
+    texts: ["I. Epiſtola de S Pedro.", "1 de Pedro"]
+  - osis: 2Pet
+    texts: ["II Epist.de S. Pedro.", "2 de Pedro"]
+  - osis: 1John
+    texts: ["I Epist. de S. Ioan."]
+  - osis: 2John
+    texts: ["II Episto. de S. Ioan.", "2 de Juan"]
+  - osis: 3John
+    texts: ["III Episto. de S. Ioan.", "3 de Juan"]
+  - osis: Jude
+    texts: ["Epiſtola de S. Iudas."]
+  - osis: Rev
+    texts: ["El Apocaly. de S. Ioan.", "El Apocalipsis de Juan"]
 translations:
   - DHH
   - LBLA

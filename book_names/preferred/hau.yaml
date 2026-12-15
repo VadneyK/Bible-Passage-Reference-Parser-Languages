@@ -3,11 +3,11 @@ default:
     long: 1 Tarihi
     short: 1Tar
   1Cor:
-    long: 1 Korintiyawa
+    long: 1 Korantiyawa
     short: 1Kor
   1John:
-    long: 1 Yohanna
-    short: 1Yoh
+    long: 1 Yahaya
+    short: 1Yah
   1Kgs:
     long: 1 Sarakuna
     short: 1Sar
@@ -15,11 +15,11 @@ default:
     long: 1 Bitrus
     short: 1Bit
   1Sam:
-    long: 1 Samaʼila
+    long: 1 Sama'ila
     short: 1Sam
   1Thess:
-    long: 1 Tessalonikawa
-    short: 1Tes
+    long: 1 Tasalonikawa
+    short: 1Tas
   1Tim:
     long: 1 Timoti
     short: 1Tim
@@ -27,11 +27,11 @@ default:
     long: 2 Tarihi
     short: 2Tar
   2Cor:
-    long: 2 Korintiyawa
+    long: 2 Korantiyawa
     short: 2Kor
   2John:
-    long: 2 Yohanna
-    short: 2Yoh
+    long: 2 Yahaya
+    short: 2Yah
   2Kgs:
     long: 2 Sarakuna
     short: 2Sar
@@ -39,286 +39,256 @@ default:
     long: 2 Bitrus
     short: 2Bit
   2Sam:
-    long: 2 Samaʼila
+    long: 2 Sama'ila
     short: 2Sam
   2Thess:
-    long: 2 Tessalonikawa
-    short: 2Tes
+    long: 2 Tasalonikawa
+    short: 2Tas
   2Tim:
     long: 2 Timoti
     short: 2Tim
   3John:
-    long: 3 Yohanna
-    short: 3Yoh
+    long: 3 Yahaya
+    short: 3Yah
   Acts:
-    long: A.M
-    short: Ayy M
+    long: Ayyukan Manzanni
+    short: A.M
   Amos:
     long: Amos
     short: Amos
   Col:
-    long: Kol
+    long: Kolosiyawa
     short: Kol
   Dan:
-    long: Dan
+    long: Daniyel
     short: Dan
   Deut:
-    long: M.Sh
+    long: Maimaitawar Shari'a
     short: M Sh
   Eccl:
-    long: M.Had
+    long: Mai Hadishi
     short: M Had
   Eph:
-    long: Afi
+    long: Afisawa
     short: Afi
   Esth:
     long: Esta
     short: Esta
   Exod:
-    long: Fit
+    long: Fitowa
     short: Fit
   Ezek:
-    long: Eze
-    short: Ezk
+    long: Ezekiyel
+    short: Eze
   Ezra:
     long: Ezra
     short: Ezr
   Gal:
-    long: Gal
+    long: Galatiyawa
     short: Gal
   Gen:
-    long: Far
+    long: Farawa
     short: Far
   Hab:
-    long: Hab
+    long: Habakkuk
     short: Hab
   Hag:
-    long: Hag
+    long: Haggai
     short: Hag
   Heb:
-    long: Ibr
+    long: Ibraniyawa
     short: Ibr
   Hos:
     long: Hosiya
     short: Hos
   Isa:
-    long: Ish
+    long: Ishaya
     short: Ish
   Jas:
-    long: Yak
-    short: Yaƙ
+    long: Yakubu
+    short: Yak
   Jer:
-    long: Irm
+    long: Irmiya
     short: Irm
   Job:
-    long: Ayu
+    long: Ayuba
     short: Ayu
   Joel:
-    long: Yow
+    long: Yowel
     short: Yow
   John:
-    long: Yah
-    short: Yoh
+    long: Yahaya
+    short: Yah
   Jonah:
-    long: Yun
+    long: Yunana
     short: Yun
   Josh:
-    long: Josh
-    short: Yosh
+    long: Joshuwa
+    short: Josh
   Jude:
-    long: Yahu
+    long: Yahuda
     short: Yah
   Judg:
-    long: L.Mah
-    short: Mah
+    long: Littafin Mahukunta
+    short: L.Mah
   Lam:
-    long: Mak
+    long: Makoki
     short: Mak
   Lev:
     long: Firistoci
     short: Fir
   Luke:
-    long: Luk
+    long: Luka
     short: Luk
   Mal:
-    long: Mal
+    long: Malakai
     short: Mal
   Mark:
-    long: Mar
+    long: Markus
     short: Mar
   Matt:
-    long: Mat
+    long: Matiyu
     short: Mat
   Mic:
     long: Mika
     short: MiK
   Nah:
-    long: Nah
+    long: Nahum
     short: Nah
   Neh:
-    long: Neh
+    long: Nehemiya
     short: Neh
   Num:
-    long: L.Ƙid
-    short: Ƙid
+    long: Littafin Kidaya
+    short: L.Ƙid
   Obad:
-    long: Oba
+    long: Obadiya
     short: Oba
   Phil:
-    long: Fili
+    long: Filibbiyawa
     short: Fil
   Phlm:
-    long: Fil
-    short: Flm
+    long: Filemon
+    short: Fil
   Prov:
-    long: K.Mag
+    long: Karin Magana
     short: K Mag
   Ps:
-    long: Zab
+    long: Zabura
     short: Zab
   Rev:
     long: Ruʼuya ta Yohanna
     short: R Yoh
   Rom:
-    long: Rom
+    long: Romawa
     short: Rom
   Ruth:
     long: Rut
     short: Rut
   Song:
-    long: W.W
-    short: Ww
+    long: Waƙar Waƙoƙi
+    short: W.W
   Titus:
-    long: Tit
+    long: Titus
     short: Tit
   Zech:
-    long: Zak
+    long: Zakariya
     short: Zak
   Zeph:
-    long: Zaf
-    short: Zef
+    long: Zafaniya
+    short: Zaf
 translations:
-  hau:
-    1Chr:
-      long: 1Tar
-    1Cor:
-      long: 1Kor
-    1John:
-      long: 1Yah
-    1Kgs:
-      long: 1Sar
-    1Pet:
-      long: 1Bit
-    1Sam:
-      long: 1Sam
-    1Thess:
-      long: 1Tas
-    1Tim:
-      long: 1Tim
-    2Chr:
-      long: 2Tar
-    2Cor:
-      long: 2Kor
-    2John:
-      long: 2Yah
-    2Kgs:
-      long: 2Sar
-    2Pet:
-      long: 2Bit
-    2Sam:
-      long: 2Sam
-    2Thess:
-      long: 2Tas
-    2Tim:
-      long: 2Tim
-    3John:
-      long: 3Yah
-    Hos:
-      long: Yush
-    Lev:
-      long: L.Fir
-    Rev:
-      long: W.Yah
   hcb:
+    1Cor:
+      long: 1 Korintiyawa
+    1John:
+      long: 1 Yohanna
+      short: 1Yoh
+    1Sam:
+      long: 1 Samaʼila
+    1Thess:
+      long: 1 Tessalonikawa
+      short: 1Tes
+    2Cor:
+      long: 2 Korintiyawa
+    2John:
+      long: 2 Yohanna
+      short: 2Yoh
+    2Sam:
+      long: 2 Samaʼila
+    2Thess:
+      long: 2 Tessalonikawa
+      short: 2Tes
+    3John:
+      long: 3 Yohanna
+      short: 3Yoh
     Acts:
-      long: Ayyukan Manzanni
+      short: Ayy M
     Col:
       long: Kolossiyawa
-    Dan:
-      long: Daniyel
     Deut:
       long: Maimaitawar Shariʼa
-    Eccl:
-      long: Mai Hadishi
-    Eph:
-      long: Afisawa
-    Exod:
-      long: Fitowa
     Ezek:
-      long: Ezekiyel
-    Gal:
-      long: Galatiyawa
-    Gen:
-      long: Farawa
-    Hab:
-      long: Habakkuk
-    Hag:
-      long: Haggai
-    Heb:
-      long: Ibraniyawa
-    Isa:
-      long: Ishaya
+      short: Ezk
     Jas:
       long: Yaƙub
-    Jer:
-      long: Irmiya
-    Job:
-      long: Ayuba
-    Joel:
-      long: Yowel
+      short: Yaƙ
     John:
       long: Yohanna
-    Jonah:
-      long: Yunana
+      short: Yoh
     Josh:
       long: Yoshuwa
-    Jude:
-      long: Yahuda
+      short: Yosh
     Judg:
       long: Mahukunta
-    Lam:
-      long: Makoki
-    Luke:
-      long: Luka
+      short: Mah
     Mal:
       long: Malaki
-    Mark:
-      long: Markus
     Matt:
       long: Mattiyu
-    Nah:
-      long: Nahum
-    Neh:
-      long: Nehemiya
     Num:
       long: Ƙidaya
-    Obad:
-      long: Obadiya
-    Phil:
-      long: Filibbiyawa
+      short: Ƙid
     Phlm:
-      long: Filemon
-    Prov:
-      long: Karin Magana
-    Ps:
-      long: Zabura
-    Rom:
-      long: Romawa
+      short: Flm
     Song:
-      long: Waƙar Waƙoƙi
-    Titus:
-      long: Titus
-    Zech:
-      long: Zakariya
+      short: Ww
     Zeph:
       long: Zefaniya
+      short: Zef
+  hau:
+    Deut:
+      short: M.Sh
+    Eccl:
+      short: M.Had
+    Ezra:
+      short: Ezra
+    Hab:
+      long: Habakuk
+    Heb:
+      long: Ibriniyawa
+    Hos:
+      long: Yusha'u
+      short: Yush
+    Jonah:
+      long: Yunusa
+    Jude:
+      long: Yahuza
+      short: Yahu
+    Lam:
+      long: Makoƙi
+    Lev:
+      long: Littafin Firistoci
+      short: L.Fir
+    Mic:
+      short: Mika
+    Phil:
+      long: Filibiyawa
+      short: Fili
+    Phlm:
+      long: Filiman
+    Prov:
+      short: K.Mag
+    Rev:
+      long: Wahayin Yahaya
+      short: W.Yah

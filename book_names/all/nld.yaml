@@ -1,3 +1,7 @@
+- osis: John
+  texts:
+    - Het Evangelie van Johannes
+    - Het evangelie naar Johannes
 - osis: Gen
   texts:
     - Eerste Mozes
@@ -1226,3 +1230,158 @@
     - Ezra
   texts:
     - Ez
+- osis: 1Sam
+  texts:
+    - Het Eerste Boek van Samuël
+    - Het eerste boek Samuël
+- osis: 2Sam
+  texts:
+    - Het Tweede Boek van Samuël
+    - Het tweede boek Samuël
+- osis: 1Kgs
+  texts:
+    - Het Eerste Boek der Koningen
+- osis: 2Kgs
+  texts:
+    - Het Tweede Boek der Koningen
+- osis: 1Chr
+  texts:
+    - Het Eerste Boek der Kronieken
+- osis: 2Chr
+  texts:
+    - Het Tweede Boek der Kronieken
+- osis: Prov
+  texts:
+    - De Spreuken van Salomo
+    - De Spreuken
+- osis: Eccl
+  texts:
+    - De Prediker
+- osis: Song
+  texts:
+    - Het Hooglied van Salomo
+- osis: Lam
+  texts:
+    - De Klaagliederen van Jeremia
+    - Klaagliederen van Jeremia
+- osis: Hos
+  texts:
+    - Hoséa
+- osis: Matt
+  texts:
+    - Het Evangelie van Mattheus
+    - Het evangelie naar Matteüs
+- osis: Mark
+  texts:
+    - Het Evangelie van Markus
+    - Het evangelie naar Marcus
+    - Het Evangelie naar Markus
+- osis: Luke
+  texts:
+    - Het Evangelie van Lukas
+    - Het evangelie naar Lucas
+    - Het Evangelie naar Lukas
+- osis: Acts
+  texts:
+    - De Handelingen der Apostelen
+- osis: Rom
+  texts:
+    - De Brief van den Apostel Paulus aan de Romeinen
+    - De brief van Paulus aan de Romeinen
+- osis: 1Cor
+  texts:
+    - De Eerste Brief van den Apostel Paulus aan die van Korinthe
+    - De eerste brief van Paulus aan de Korintiërs
+- osis: 2Cor
+  texts:
+    - De Tweede Brief van den Apostel Paulus aan die van Korinthe
+    - De tweede brief van Paulus aan de Korintiërs
+- osis: Gal
+  texts:
+    - De Brief van den Apostel Paulus aan de Galaten
+    - De brief van Paulus aan de Galaten
+- osis: Eph
+  texts:
+    - De Brief van den Apostel Paulus aan die van Efeze
+    - De brief van Paulus aan de Efeziërs
+    - Efeze
+    - Efesiers
+- osis: Phil
+  texts:
+    - De Brief van den Apostel Paulus aan de Filippensen
+    - De brief van Paulus aan de Filippenzen
+- osis: Col
+  texts:
+    - De Brief van den Apostel Paulus aan de Kolossensen
+    - De brief van Paulus aan de Kolossenzen
+- osis: 1Thess
+  texts:
+    - De Eerste Brief van den Apostel Paulus aan de Thessalonicensen
+    - De eerste brief van Paulus aan de Tessalonicenzen
+- osis: 2Thess
+  texts:
+    - De Tweede Brief van den Apostel Paulus aan de Thessalonicensen
+    - De tweede brief van Paulus aan de Tessalonicenzen
+- osis: 1Tim
+  texts:
+    - De Eerste Brief van den Apostel Paulus aan Timotheüs
+    - De eerste brief van Paulus aan Timoteüs
+    - 1 Timótheüs
+- osis: 2Tim
+  texts:
+    - De Tweede Brief van den Apostel Paulus aan Timotheüs
+    - De tweede brief van Paulus aan Timoteüs
+    - 2 Timótheüs
+- osis: Titus
+  texts:
+    - De Brief van den Apostel Paulus aan Titus
+    - De brief van Paulus aan Titus
+- osis: Phlm
+  texts:
+    - De Brief van den Apostel Paulus aan Filémon
+    - De brief van Paulus aan Filemon
+- osis: Heb
+  texts:
+    - De Brief van den Apostel Paulus aan de Hebreën
+    - De brief aan de Hebreeën
+- osis: Jas
+  texts:
+    - De Algemene Brief van den Apostel Jakobus
+    - De brief van Jakobus
+- osis: 1Pet
+  texts:
+    - De Eerste Algemene Brief van den Apostel Petrus
+    - De eerste brief van Petrus
+- osis: 2Pet
+  texts:
+    - De Tweede Algemene Brief van den Apostel Petrus
+    - De tweede brief van Petrus
+- osis: 1John
+  texts:
+    - De Eerste Algemene Brief van den Apostel Johannes
+    - De eerste brief van Johannes
+- osis: 2John
+  texts:
+    - De Tweede Algemene Brief van den Apostel Johannes
+    - De tweede brief van Johannes
+- osis: 3John
+  texts:
+    - De Derde Algemene Brief van den Apostel Johannes
+    - De derde brief van Johannes
+- osis: Jude
+  texts:
+    - De Algemene Brief van den Apostel Judas
+    - De brief van Judas
+- osis: Rev
+  texts:
+    - De Openbaring van Johannes
+    - Apokalyps
+- osis: Judg
+  texts:
+    - Richters
+- osis: Jonah
+  texts:
+    - Jonas
+- osis: Zech
+  texts:
+    - Zacharias

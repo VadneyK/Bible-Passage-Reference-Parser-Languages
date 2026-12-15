@@ -561,7 +561,13 @@
     - 2 Mak
     - 2. Wamakabayo
     - 2. Mak
-- osis: EsthGr
+- osis: Esth
+  texts:
+    - Esteri
+    - Est.
+    - Est
+    - Es
+- osis: GkEsth
   texts:
     - Esta (Gir)
     - Est (Gir)
@@ -569,12 +575,6 @@
     - EstG
     - Estk
     - EsG
-- osis: Esth
-  texts:
-    - Esteri
-    - Est.
-    - Est
-    - Es
 - osis:
     - Dan
     - DanGr
@@ -586,7 +586,7 @@
   texts:
     - Yud
 - osis:
-    - EsthGr
     - Esth
+    - GkEsth
   texts:
     - Esta

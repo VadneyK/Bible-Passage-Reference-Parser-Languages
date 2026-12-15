@@ -36,15 +36,14 @@ books:
       - Hin
   - osis: Josh
     texts:
-      - Joshua toc2 Joshua
+      - Joshua
       - Jos
   - osis: Judg
     texts:
-      - Kahpalan toc2 Kahpalan
+      - Kahpalan
       - Kahp
   - osis: Ruth
     texts:
-      - Ruth toc2 Ruth
       - Ruth
   - osis: Isa
     texts:
@@ -53,14 +52,10 @@ books:
   - osis:
       - osis: 1Sam
         before: *first
-    texts:
-      - Samuel toc2 1 Samuel
-      - Sam
-  - osis:
       - osis: 2Sam
         before: *second
     texts:
-      - Samuel toc2 2 Samuel
+      - Samuel
       - Sam
   - osis:
       - osis: 1Kgs

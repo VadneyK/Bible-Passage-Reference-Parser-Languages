@@ -68,14 +68,14 @@ async function runNext() {
   let runError = null;
   try {
     if (!args.testOnly) {
-      await execFileAsync("node", [buildLangPath, lang], {
+      await execFileAsync(process.execPath, [buildLangPath, lang], {
         maxBuffer: 50 * 1024 * 1024
       });
     }
-    await execFileAsync("node", [buildSpecPath, lang], {
+    await execFileAsync(process.execPath, [buildSpecPath, lang], {
       maxBuffer: 50 * 1024 * 1024
     });
-    await execFileAsync("npx", ["jasmine", resolve(repoRoot, "test", `${specBase}.spec.js`), "--random=false"], {
+    await execFileAsync(process.execPath, ["--test", "--test-isolation=none", resolve(repoRoot, "test", `${specBase}.spec.js`)], {
       maxBuffer: 50 * 1024 * 1024
     });
   } catch (error) {

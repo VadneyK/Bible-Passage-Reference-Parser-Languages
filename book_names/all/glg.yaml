@@ -339,7 +339,10 @@
   texts:
     - Daniel
     - DaG
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester
     - EsG
+- osis: Ps
+  texts:
+    - Salmo

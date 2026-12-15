@@ -24,6 +24,11 @@ var bcv_regexps = class {
           {
             osis: ["Rev"],
             testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}]))(Apokalipsis\s*Joannes,\s*ija\s*itu:\s*Kanjata[aä]n\s*rahasija\s*\(ataw\s*Wahhju\s*Jahhja\.\))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Rev"],
+            testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))((?:Apokalipsis\s*Joannes|Yohanis\s*Dapa\s*Tanda|Kanjata[aä]n\s*rahasija|Wahhju\s*Jahhja|Apokalipsis|Ydt))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

@@ -42,10 +42,11 @@ default:
     long: 2 Samuel
     short: 2 Sam
   2Thess:
-    long: 2 Timoteu
-    short: 2 Tim
+    long: 2 Mbatesalonika
+    short: 2 Tes
   2Tim:
     long: 2 Timoteu
+    short: 2 Tim
   3John:
     long: 3 Yohane
     short: 3 Yoh

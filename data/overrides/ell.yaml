@@ -8,3 +8,20 @@ tests:
   - it: should read Greek capitals
     text: ΤΟ ΚΑΤΑ ΜΑΡΚΟΝ ΕΥΑΓΓΕΛΙΟ 1:1
     osis: Mark.1.1
+books:
+  - osis: Ps
+    texts: ["Ψαλμός", "Ψαλμοί"]
+  - osis: 1Chr
+    texts: ["Α΄ Χρονικων (ή Παραλειπομενων Α΄)"]
+  - osis: 1Kgs
+    texts: ["Α΄ Βασιλεων (ή Βασιλειων Γ΄)"]
+  - osis: 1Sam
+    texts: ["Α΄ Σαμουηλ (ή Βασιλειων Α΄)"]
+  - osis: 2Chr
+    texts: ["Β΄ Χρονικων (ή Παραλειπομενων Β΄)"]
+  - osis: 2Kgs
+    texts: ["Β΄ Βασιλεων (ή Βασιλειων Δ΄)"]
+  - osis: 2Sam
+    texts: ["Β΄ Σαμουηλ (ή Βασιλειων Β΄)"]
+  - osis: Ezra
+    texts: ["Εσδρας (ή Β΄ Εσδρας)"]

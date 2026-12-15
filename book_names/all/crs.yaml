@@ -335,7 +335,7 @@
     - 2 Mak
     - 2. Makabe
     - 2. Mak
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester Grek
     - Est Grek
@@ -343,3 +343,6 @@
   texts:
     - Ester
     - Est
+- osis: PrAzar
+  texts:
+    - PrAzar

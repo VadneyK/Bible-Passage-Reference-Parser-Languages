@@ -244,18 +244,6 @@
     - Luka
 - osis: 1John
   texts:
-    - Johanne 1
-- osis: 2John
-  texts:
-    - Johanne 2
-- osis: 3John
-  texts:
-    - III Johanne
-    - 3 Johanne
-    - Johanne 3
-    - 3 Joh.
-- osis: 1John
-  texts:
     - 1 Johanne
     - 1 Joh.
     - 1. Johanne
@@ -402,3 +390,17 @@
   texts:
     - Juda
     - Yuda
+- osis: 3John
+  texts:
+    - III Johanne
+    - 3 Johanne
+    - 3 Joh.
+- osis: 1John
+  texts:
+    - Johanne 1
+- osis: 2John
+  texts:
+    - Johanne 2
+- osis: 3John
+  texts:
+    - Johanne 3

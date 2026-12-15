@@ -152,6 +152,16 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Nsy(?:akɩ)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["1Cor"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{M}\p{N}])(?<!\d:(?=\d)))(1\s*Korɛ(?:̃nti\s*t[aã]n|nti\s*t[aã]n))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["2Cor"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{M}\p{N}])(?<!\d:(?=\d)))(2\s*Korɛ(?:̃nti\s*t[aã]n|nti\s*t[aã]n))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["Phil", "Phlm"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}\p{M}]))(Fil)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu

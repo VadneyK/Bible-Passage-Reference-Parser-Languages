@@ -1,3 +1,6 @@
+- osis: John
+  texts:
+    - ヨハネ筆・福音書
 - osis: Gen
   texts:
     - Gen
@@ -665,3 +668,104 @@
   texts:
     - ダニエル書補遺
     - AddDan
+- osis: 1Macc
+  texts:
+    - マカバイ記 一
+- osis: 2Macc
+  texts:
+    - マカバイ記 二 書簡
+- osis: Sus
+  texts:
+    - ダニエル書補遺 スザンナ
+- osis: Bel
+  texts:
+    - ダニエル書補遺 ベルと竜
+- osis: 1Esd
+  texts:
+    - エズラ記（ギリシア語）
+- osis: 2Esd
+  texts:
+    - エズラ記（ラテン語）
+- osis: GkEsth
+  texts:
+    - エステル記（ギリシア語）
+- osis: 1Tim
+  texts:
+    - テモテへの第一の手紙
+    - 1テモテへの手紙
+- osis: 2Tim
+  texts:
+    - テモテへの第二の手紙
+    - 2テモテへの手紙
+- osis: Matt
+  texts:
+    - マタイ筆・福音書
+- osis: Mark
+  texts:
+    - マルコ筆・福音書
+- osis: Luke
+  texts:
+    - ルカ筆・福音書
+- osis: Rom
+  texts:
+    - ローマ教会への手紙
+- osis: 1Cor
+  texts:
+    - コリント教会への手紙Ⅰ
+    - 1コリント教会への手紙
+- osis: 2Cor
+  texts:
+    - コリント教会への手紙Ⅱ
+    - 2コリント教会への手紙
+- osis: Gal
+  texts:
+    - ガラテヤ教会への手紙
+- osis: Eph
+  texts:
+    - エペソ教会への手紙
+- osis: Phil
+  texts:
+    - ピリピ教会への手紙
+- osis: Col
+  texts:
+    - コロサイ教会への手紙
+- osis: 1Thess
+  texts:
+    - テサロニケ教会への手紙Ⅰ
+    - 1テサロニケ教会への手紙
+- osis: 2Thess
+  texts:
+    - テサロニケ教会への手紙Ⅱ
+    - 2テサロニケ教会への手紙
+- osis: Heb
+  texts:
+    - へブル人へ贈ることば
+- osis: Jas
+  texts:
+    - ヤコブ筆・手紙
+- osis: 1Pet
+  texts:
+    - ペテロ筆・手紙Ⅰ
+    - 1ペテロ筆・手紙
+- osis: 2Pet
+  texts:
+    - ペテロ筆・手紙Ⅱ
+    - 2ペテロ筆・手紙
+- osis: 1John
+  texts:
+    - ヨハネ筆・手紙Ⅰ
+    - 1ヨハネ筆・手紙
+- osis: 2John
+  texts:
+    - ヨハネ筆・手紙Ⅱ
+    - 2ヨハネ筆・手紙
+- osis: 3John
+  texts:
+    - ヨハネ筆・手紙Ⅲ
+    - 3ヨハネ筆・手紙
+- osis: Jude
+  texts:
+    - ユダ筆・手紙
+- osis: Rev
+  texts:
+    - ヨハネ筆・黙示録

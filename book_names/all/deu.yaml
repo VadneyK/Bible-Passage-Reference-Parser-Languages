@@ -1077,3 +1077,38 @@
     - 1. Makk
     - 1 Makk
     - 1Macc
+- osis: 1Chr
+  texts:
+    - 1. Chonik
+    - 1. Chronika
+- osis: Rom
+  texts:
+    - Römerbrief
+- osis: Gal
+  texts:
+    - Galaterbrief
+- osis: Eph
+  texts:
+    - Epheserbrief
+- osis: Col
+  texts:
+    - Kolosserbrief
+    - Kolossä
+- osis: 1Thess
+  texts:
+    - 1. Thessalonicherbrief
+- osis: 2Thess
+  texts:
+    - 2. Thessalonicherbrief
+- osis: Titus
+  texts:
+    - Titusbrief
+- osis: Phlm
+  texts:
+    - Philemonbrief
+- osis: Heb
+  texts:
+    - Hebräerbrief
+- osis: 2Chr
+  texts:
+    - 2. Chronika

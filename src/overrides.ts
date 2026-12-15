@@ -4,7 +4,7 @@ import YAML from "yaml";
 type UnknownRecord = Record<string, unknown>;
 
 // Keys an overrides file may contain. Anything else is rejected so a typo can't silently do nothing.
-const ALLOWED_KEYS = new Set(["remove_books", "books", "variables", "options", "tests"]);
+const ALLOWED_KEYS = new Set(["remove_books", "books", "ordinals", "variables", "options", "tests"]);
 
 function isRecord(value: unknown): value is UnknownRecord {
 	return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -26,7 +26,7 @@ export function applyLanguageOverrides(data: UnknownRecord, overrides: unknown, 
 			throw new Error(`${source}: unknown key "${key}" (allowed: ${[...ALLOWED_KEYS].join(", ")})`);
 		}
 	}
-	for (const key of ["remove_books", "books", "tests"]) {
+	for (const key of ["remove_books", "books", "ordinals", "tests"]) {
 		if (overrides[key] !== undefined && !Array.isArray(overrides[key])) {
 			throw new Error(`${source}: "${key}" must be a list`);
 		}
@@ -57,6 +57,9 @@ export function applyLanguageOverrides(data: UnknownRecord, overrides: unknown, 
 	}
 	if (Array.isArray(overrides.books)) {
 		data.books = [...(Array.isArray(data.books) ? data.books : []), ...overrides.books];
+	}
+	if (Array.isArray(overrides.ordinals)) {
+		data.ordinals = overrides.ordinals;
 	}
 	if (Array.isArray(overrides.tests)) {
 		data.tests = [...(Array.isArray(data.tests) ? data.tests : []), ...overrides.tests];

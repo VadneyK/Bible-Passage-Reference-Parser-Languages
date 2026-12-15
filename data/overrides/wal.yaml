@@ -1,0 +1,64 @@
+# Earlier Wolaytta spellings and spaced abbreviations.
+books:
+  - osis: Josh
+    texts: ["Yaasu"]
+  - osis: Judg
+    texts: ["Daannata"]
+  - osis: Ruth
+    texts: ["Uruto", "Uru"]
+  - osis: 1Kgs
+    texts: ["1 Kaw"]
+  - osis: 2Kgs
+    texts: ["2 Kaw"]
+  - osis: 1Chr
+    texts: ["Hanidabaa Odiyaa Koiro Maxaafaa", "1 HanO"]
+  - osis: 2Chr
+    texts: ["2 HanO"]
+  - osis: Ezra
+    texts: ["Izira"]
+  - osis: Neh
+    texts: ["Nahimiyaa"]
+  - osis: Esth
+    texts: ["Asttiro"]
+  - osis: Job
+    texts: ["Iyyooba"]
+  - osis: Prov
+    texts: ["Leemiso"]
+  - osis: Eccl
+    texts: ["Eranchchaa", "Era"]
+  - osis: Song
+    texts: ["Siq"]
+  - osis: Lam
+    texts: ["ErmZ"]
+  - osis: Joel
+    texts: ["Yuu77eela"]
+  - osis: Obad
+    texts: ["Abdi"]
+  - osis: Nah
+    texts: ["Naho"]
+  - osis: Hab
+    texts: ["Irmbbaaqooma"]
+  - osis: Zeph
+    texts: ["Sofo"]
+  - osis: Hag
+    texts: ["Hagga"]
+  - osis: Acts
+    texts: ["Osu"]
+  - osis: 1Cor
+    texts: ["1 Qor"]
+  - osis: 2Cor
+    texts: ["2 Qor"]
+  - osis: 1Thess
+    texts: ["1 Tas"]
+  - osis: 2Thess
+    texts: ["2 Tas"]
+  - osis: 1Tim
+    texts: ["1 Xim"]
+  - osis: 2Tim
+    texts: ["2 Xim"]
+  - osis: 1Pet
+    texts: ["1 PHe"]
+  - osis: 2Pet
+    texts: ["2 PHe"]
+  - osis: 3John
+    texts: ["Hezzantto Yohaannisa"]

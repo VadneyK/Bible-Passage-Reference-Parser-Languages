@@ -879,5 +879,7 @@ books:
       - Ezra
     texts:
       - Ez
+  - osis: Acts
+    texts: ["Ang Mga Gawa"]
 translations:
   - ASND

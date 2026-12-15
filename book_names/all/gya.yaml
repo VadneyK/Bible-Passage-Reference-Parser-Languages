@@ -331,7 +331,7 @@
   texts:
     - Daniɛl
     - Dan
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ɛstɛr gr
     - Ɛst gr
@@ -339,3 +339,9 @@
   texts:
     - Ɛstɛr
     - Ɛst
+- osis: PrAzar
+  texts:
+    - Daniɛl (Grɛk) (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniɛl (Grɛk) (SgThree)

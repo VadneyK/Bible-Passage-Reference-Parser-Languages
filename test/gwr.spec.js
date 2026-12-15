@@ -1,4 +1,5 @@
-"use strict";
+import assert from "node:assert/strict";
+import { beforeEach, describe, it } from "node:test";
 import { bcv_parser } from "bible-passage-reference-parser/esm/bcv_parser.js";
 import * as lang from "../lang/gwr.js";
 
@@ -9,8 +10,8 @@ describe("Localized book Gen (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Gen (gwr)", () => {
-		expect(p.parse("Entandiika 1:1").osis()).toEqual("Gen.1.1");
-		expect(p.parse("Nta 1:1").osis()).toEqual("Gen.1.1");
+		assert.equal(p.parse("Entandiika 1:1").osis(), "Gen.1.1");
+		assert.equal(p.parse("Nta 1:1").osis(), "Gen.1.1");
 	});
 	it("should report the position of the whole reference: Gen (gwr)", () => {
 		const samples = [
@@ -18,7 +19,7 @@ describe("Localized book Gen (gwr)", () => {
 			"Nta 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -29,8 +30,8 @@ describe("Localized book Exod (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Exod (gwr)", () => {
-		expect(p.parse("Okuzwa 1:1").osis()).toEqual("Exod.1.1");
-		expect(p.parse("Kuz 1:1").osis()).toEqual("Exod.1.1");
+		assert.equal(p.parse("Okuzwa 1:1").osis(), "Exod.1.1");
+		assert.equal(p.parse("Kuz 1:1").osis(), "Exod.1.1");
 	});
 	it("should report the position of the whole reference: Exod (gwr)", () => {
 		const samples = [
@@ -38,7 +39,7 @@ describe("Localized book Exod (gwr)", () => {
 			"Kuz 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -49,8 +50,8 @@ describe("Localized book Lev (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Lev (gwr)", () => {
-		expect(p.parse("Abaleevi 1:1").osis()).toEqual("Lev.1.1");
-		expect(p.parse("Lee 1:1").osis()).toEqual("Lev.1.1");
+		assert.equal(p.parse("Abaleevi 1:1").osis(), "Lev.1.1");
+		assert.equal(p.parse("Lee 1:1").osis(), "Lev.1.1");
 	});
 	it("should report the position of the whole reference: Lev (gwr)", () => {
 		const samples = [
@@ -58,7 +59,7 @@ describe("Localized book Lev (gwr)", () => {
 			"Lee 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -69,8 +70,8 @@ describe("Localized book Num (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Num (gwr)", () => {
-		expect(p.parse("Okubala 1:1").osis()).toEqual("Num.1.1");
-		expect(p.parse("Kub 1:1").osis()).toEqual("Num.1.1");
+		assert.equal(p.parse("Okubala 1:1").osis(), "Num.1.1");
+		assert.equal(p.parse("Kub 1:1").osis(), "Num.1.1");
 	});
 	it("should report the position of the whole reference: Num (gwr)", () => {
 		const samples = [
@@ -78,7 +79,7 @@ describe("Localized book Num (gwr)", () => {
 			"Kub 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -89,8 +90,8 @@ describe("Localized book Rev (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Rev (gwr)", () => {
-		expect(p.parse("Kubiikula 1:1").osis()).toEqual("Rev.1.1");
-		expect(p.parse("Bil 1:1").osis()).toEqual("Rev.1.1");
+		assert.equal(p.parse("Kubiikula 1:1").osis(), "Rev.1.1");
+		assert.equal(p.parse("Bil 1:1").osis(), "Rev.1.1");
 	});
 	it("should report the position of the whole reference: Rev (gwr)", () => {
 		const samples = [
@@ -98,7 +99,7 @@ describe("Localized book Rev (gwr)", () => {
 			"Bil 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -109,8 +110,8 @@ describe("Localized book Deut (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Deut (gwr)", () => {
-		expect(p.parse("Amateeka 1:1").osis()).toEqual("Deut.1.1");
-		expect(p.parse("Ama 1:1").osis()).toEqual("Deut.1.1");
+		assert.equal(p.parse("Amateeka 1:1").osis(), "Deut.1.1");
+		assert.equal(p.parse("Ama 1:1").osis(), "Deut.1.1");
 	});
 	it("should report the position of the whole reference: Deut (gwr)", () => {
 		const samples = [
@@ -118,7 +119,7 @@ describe("Localized book Deut (gwr)", () => {
 			"Ama 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -129,8 +130,8 @@ describe("Localized book Josh (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Josh (gwr)", () => {
-		expect(p.parse("Yoswa 1:1").osis()).toEqual("Josh.1.1");
-		expect(p.parse("Yos 1:1").osis()).toEqual("Josh.1.1");
+		assert.equal(p.parse("Yoswa 1:1").osis(), "Josh.1.1");
+		assert.equal(p.parse("Yos 1:1").osis(), "Josh.1.1");
 	});
 	it("should report the position of the whole reference: Josh (gwr)", () => {
 		const samples = [
@@ -138,7 +139,7 @@ describe("Localized book Josh (gwr)", () => {
 			"Yos 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -149,8 +150,8 @@ describe("Localized book Judg (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Judg (gwr)", () => {
-		expect(p.parse("Abalamuzi 1:1").osis()).toEqual("Judg.1.1");
-		expect(p.parse("Bal 1:1").osis()).toEqual("Judg.1.1");
+		assert.equal(p.parse("Abalamuzi 1:1").osis(), "Judg.1.1");
+		assert.equal(p.parse("Bal 1:1").osis(), "Judg.1.1");
 	});
 	it("should report the position of the whole reference: Judg (gwr)", () => {
 		const samples = [
@@ -158,7 +159,7 @@ describe("Localized book Judg (gwr)", () => {
 			"Bal 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -169,8 +170,8 @@ describe("Localized book Ruth (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Ruth (gwr)", () => {
-		expect(p.parse("Luusi 1:1").osis()).toEqual("Ruth.1.1");
-		expect(p.parse("Lus 1:1").osis()).toEqual("Ruth.1.1");
+		assert.equal(p.parse("Luusi 1:1").osis(), "Ruth.1.1");
+		assert.equal(p.parse("Lus 1:1").osis(), "Ruth.1.1");
 	});
 	it("should report the position of the whole reference: Ruth (gwr)", () => {
 		const samples = [
@@ -178,7 +179,7 @@ describe("Localized book Ruth (gwr)", () => {
 			"Lus 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -189,9 +190,9 @@ describe("Localized book 1Sam (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 1Sam (gwr)", () => {
-		expect(p.parse("1 Samwiri 1:1").osis()).toEqual("1Sam.1.1");
-		expect(p.parse("1. Samwiri 1:1").osis()).toEqual("1Sam.1.1");
-		expect(p.parse("1Sa 1:1").osis()).toEqual("1Sam.1.1");
+		assert.equal(p.parse("1 Samwiri 1:1").osis(), "1Sam.1.1");
+		assert.equal(p.parse("1. Samwiri 1:1").osis(), "1Sam.1.1");
+		assert.equal(p.parse("1Sa 1:1").osis(), "1Sam.1.1");
 	});
 	it("should report the position of the whole reference: 1Sam (gwr)", () => {
 		const samples = [
@@ -200,7 +201,7 @@ describe("Localized book 1Sam (gwr)", () => {
 			"1Sa 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -211,9 +212,9 @@ describe("Localized book 2Sam (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 2Sam (gwr)", () => {
-		expect(p.parse("2 Samwiri 1:1").osis()).toEqual("2Sam.1.1");
-		expect(p.parse("2. Samwiri 1:1").osis()).toEqual("2Sam.1.1");
-		expect(p.parse("2Sa 1:1").osis()).toEqual("2Sam.1.1");
+		assert.equal(p.parse("2 Samwiri 1:1").osis(), "2Sam.1.1");
+		assert.equal(p.parse("2. Samwiri 1:1").osis(), "2Sam.1.1");
+		assert.equal(p.parse("2Sa 1:1").osis(), "2Sam.1.1");
 	});
 	it("should report the position of the whole reference: 2Sam (gwr)", () => {
 		const samples = [
@@ -222,7 +223,7 @@ describe("Localized book 2Sam (gwr)", () => {
 			"2Sa 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -233,8 +234,8 @@ describe("Localized book Esth (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Esth (gwr)", () => {
-		expect(p.parse("Eseza 1:1").osis()).toEqual("Esth.1.1");
-		expect(p.parse("Esz 1:1").osis()).toEqual("Esth.1.1");
+		assert.equal(p.parse("Eseza 1:1").osis(), "Esth.1.1");
+		assert.equal(p.parse("Esz 1:1").osis(), "Esth.1.1");
 	});
 	it("should report the position of the whole reference: Esth (gwr)", () => {
 		const samples = [
@@ -242,7 +243,7 @@ describe("Localized book Esth (gwr)", () => {
 			"Esz 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -253,8 +254,8 @@ describe("Localized book Ps (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Ps (gwr)", () => {
-		expect(p.parse("Ezabbuli 1:1").osis()).toEqual("Ps.1.1");
-		expect(p.parse("Zab 1:1").osis()).toEqual("Ps.1.1");
+		assert.equal(p.parse("Ezabbuli 1:1").osis(), "Ps.1.1");
+		assert.equal(p.parse("Zab 1:1").osis(), "Ps.1.1");
 	});
 	it("should report the position of the whole reference: Ps (gwr)", () => {
 		const samples = [
@@ -262,7 +263,7 @@ describe("Localized book Ps (gwr)", () => {
 			"Zab 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -273,8 +274,8 @@ describe("Localized book Prov (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Prov (gwr)", () => {
-		expect(p.parse("Engero 1:1").osis()).toEqual("Prov.1.1");
-		expect(p.parse("Nge 1:1").osis()).toEqual("Prov.1.1");
+		assert.equal(p.parse("Engero 1:1").osis(), "Prov.1.1");
+		assert.equal(p.parse("Nge 1:1").osis(), "Prov.1.1");
 	});
 	it("should report the position of the whole reference: Prov (gwr)", () => {
 		const samples = [
@@ -282,7 +283,7 @@ describe("Localized book Prov (gwr)", () => {
 			"Nge 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -293,8 +294,8 @@ describe("Localized book Jonah (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Jonah (gwr)", () => {
-		expect(p.parse("Yona 1:1").osis()).toEqual("Jonah.1.1");
-		expect(p.parse("Yon 1:1").osis()).toEqual("Jonah.1.1");
+		assert.equal(p.parse("Yona 1:1").osis(), "Jonah.1.1");
+		assert.equal(p.parse("Yon 1:1").osis(), "Jonah.1.1");
 	});
 	it("should report the position of the whole reference: Jonah (gwr)", () => {
 		const samples = [
@@ -302,7 +303,7 @@ describe("Localized book Jonah (gwr)", () => {
 			"Yon 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -313,8 +314,8 @@ describe("Localized book Matt (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Matt (gwr)", () => {
-		expect(p.parse("Matayo 1:1").osis()).toEqual("Matt.1.1");
-		expect(p.parse("Mat 1:1").osis()).toEqual("Matt.1.1");
+		assert.equal(p.parse("Matayo 1:1").osis(), "Matt.1.1");
+		assert.equal(p.parse("Mat 1:1").osis(), "Matt.1.1");
 	});
 	it("should report the position of the whole reference: Matt (gwr)", () => {
 		const samples = [
@@ -322,7 +323,7 @@ describe("Localized book Matt (gwr)", () => {
 			"Mat 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -333,8 +334,8 @@ describe("Localized book Mark (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Mark (gwr)", () => {
-		expect(p.parse("Maako 1:1").osis()).toEqual("Mark.1.1");
-		expect(p.parse("Mak 1:1").osis()).toEqual("Mark.1.1");
+		assert.equal(p.parse("Maako 1:1").osis(), "Mark.1.1");
+		assert.equal(p.parse("Mak 1:1").osis(), "Mark.1.1");
 	});
 	it("should report the position of the whole reference: Mark (gwr)", () => {
 		const samples = [
@@ -342,7 +343,7 @@ describe("Localized book Mark (gwr)", () => {
 			"Mak 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -353,8 +354,8 @@ describe("Localized book Luke (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Luke (gwr)", () => {
-		expect(p.parse("Luuka 1:1").osis()).toEqual("Luke.1.1");
-		expect(p.parse("Luk 1:1").osis()).toEqual("Luke.1.1");
+		assert.equal(p.parse("Luuka 1:1").osis(), "Luke.1.1");
+		assert.equal(p.parse("Luk 1:1").osis(), "Luke.1.1");
 	});
 	it("should report the position of the whole reference: Luke (gwr)", () => {
 		const samples = [
@@ -362,7 +363,7 @@ describe("Localized book Luke (gwr)", () => {
 			"Luk 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -373,9 +374,9 @@ describe("Localized book 1John (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 1John (gwr)", () => {
-		expect(p.parse("1Yo 1:1").osis()).toEqual("1John.1.1");
-		expect(p.parse("1 Yokaana 1:1").osis()).toEqual("1John.1.1");
-		expect(p.parse("1. Yokaana 1:1").osis()).toEqual("1John.1.1");
+		assert.equal(p.parse("1Yo 1:1").osis(), "1John.1.1");
+		assert.equal(p.parse("1 Yokaana 1:1").osis(), "1John.1.1");
+		assert.equal(p.parse("1. Yokaana 1:1").osis(), "1John.1.1");
 	});
 	it("should report the position of the whole reference: 1John (gwr)", () => {
 		const samples = [
@@ -384,7 +385,7 @@ describe("Localized book 1John (gwr)", () => {
 			"1. Yokaana 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -395,9 +396,9 @@ describe("Localized book 2John (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 2John (gwr)", () => {
-		expect(p.parse("2Yo 1:1").osis()).toEqual("2John.1.1");
-		expect(p.parse("2 Yokaana 1:1").osis()).toEqual("2John.1.1");
-		expect(p.parse("2. Yokaana 1:1").osis()).toEqual("2John.1.1");
+		assert.equal(p.parse("2Yo 1:1").osis(), "2John.1.1");
+		assert.equal(p.parse("2 Yokaana 1:1").osis(), "2John.1.1");
+		assert.equal(p.parse("2. Yokaana 1:1").osis(), "2John.1.1");
 	});
 	it("should report the position of the whole reference: 2John (gwr)", () => {
 		const samples = [
@@ -406,7 +407,7 @@ describe("Localized book 2John (gwr)", () => {
 			"2. Yokaana 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -417,8 +418,8 @@ describe("Localized book 3John (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 3John (gwr)", () => {
-		expect(p.parse("3 Yokaana 1:1").osis()).toEqual("3John.1.1");
-		expect(p.parse("3Yo 1:1").osis()).toEqual("3John.1.1");
+		assert.equal(p.parse("3 Yokaana 1:1").osis(), "3John.1.1");
+		assert.equal(p.parse("3Yo 1:1").osis(), "3John.1.1");
 	});
 	it("should report the position of the whole reference: 3John (gwr)", () => {
 		const samples = [
@@ -426,7 +427,7 @@ describe("Localized book 3John (gwr)", () => {
 			"3Yo 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -437,8 +438,8 @@ describe("Localized book John (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: John (gwr)", () => {
-		expect(p.parse("Yokaana 1:1").osis()).toEqual("John.1.1");
-		expect(p.parse("Yok 1:1").osis()).toEqual("John.1.1");
+		assert.equal(p.parse("Yokaana 1:1").osis(), "John.1.1");
+		assert.equal(p.parse("Yok 1:1").osis(), "John.1.1");
 	});
 	it("should report the position of the whole reference: John (gwr)", () => {
 		const samples = [
@@ -446,7 +447,7 @@ describe("Localized book John (gwr)", () => {
 			"Yok 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -457,8 +458,8 @@ describe("Localized book Acts (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Acts (gwr)", () => {
-		expect(p.parse("Bikole 1:1").osis()).toEqual("Acts.1.1");
-		expect(p.parse("Bik 1:1").osis()).toEqual("Acts.1.1");
+		assert.equal(p.parse("Bikole 1:1").osis(), "Acts.1.1");
+		assert.equal(p.parse("Bik 1:1").osis(), "Acts.1.1");
 	});
 	it("should report the position of the whole reference: Acts (gwr)", () => {
 		const samples = [
@@ -466,7 +467,7 @@ describe("Localized book Acts (gwr)", () => {
 			"Bik 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -477,8 +478,8 @@ describe("Localized book Rom (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Rom (gwr)", () => {
-		expect(p.parse("Abʼe Looma 1:1").osis()).toEqual("Rom.1.1");
-		expect(p.parse("Lom 1:1").osis()).toEqual("Rom.1.1");
+		assert.equal(p.parse("Abʼe Looma 1:1").osis(), "Rom.1.1");
+		assert.equal(p.parse("Lom 1:1").osis(), "Rom.1.1");
 	});
 	it("should report the position of the whole reference: Rom (gwr)", () => {
 		const samples = [
@@ -486,7 +487,7 @@ describe("Localized book Rom (gwr)", () => {
 			"Lom 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -497,9 +498,9 @@ describe("Localized book 1Cor (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 1Cor (gwr)", () => {
-		expect(p.parse("1 Abʼe Kolinso 1:1").osis()).toEqual("1Cor.1.1");
-		expect(p.parse("1. Abʼe Kolinso 1:1").osis()).toEqual("1Cor.1.1");
-		expect(p.parse("1Ko 1:1").osis()).toEqual("1Cor.1.1");
+		assert.equal(p.parse("1 Abʼe Kolinso 1:1").osis(), "1Cor.1.1");
+		assert.equal(p.parse("1. Abʼe Kolinso 1:1").osis(), "1Cor.1.1");
+		assert.equal(p.parse("1Ko 1:1").osis(), "1Cor.1.1");
 	});
 	it("should report the position of the whole reference: 1Cor (gwr)", () => {
 		const samples = [
@@ -508,7 +509,7 @@ describe("Localized book 1Cor (gwr)", () => {
 			"1Ko 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -519,9 +520,9 @@ describe("Localized book 2Cor (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 2Cor (gwr)", () => {
-		expect(p.parse("2 Abʼe Kolinso 1:1").osis()).toEqual("2Cor.1.1");
-		expect(p.parse("2. Abʼe Kolinso 1:1").osis()).toEqual("2Cor.1.1");
-		expect(p.parse("2Ko 1:1").osis()).toEqual("2Cor.1.1");
+		assert.equal(p.parse("2 Abʼe Kolinso 1:1").osis(), "2Cor.1.1");
+		assert.equal(p.parse("2. Abʼe Kolinso 1:1").osis(), "2Cor.1.1");
+		assert.equal(p.parse("2Ko 1:1").osis(), "2Cor.1.1");
 	});
 	it("should report the position of the whole reference: 2Cor (gwr)", () => {
 		const samples = [
@@ -530,7 +531,7 @@ describe("Localized book 2Cor (gwr)", () => {
 			"2Ko 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -541,8 +542,8 @@ describe("Localized book Col (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Col (gwr)", () => {
-		expect(p.parse("Abʼe Kolose 1:1").osis()).toEqual("Col.1.1");
-		expect(p.parse("Bak 1:1").osis()).toEqual("Col.1.1");
+		assert.equal(p.parse("Abʼe Kolose 1:1").osis(), "Col.1.1");
+		assert.equal(p.parse("Bak 1:1").osis(), "Col.1.1");
 	});
 	it("should report the position of the whole reference: Col (gwr)", () => {
 		const samples = [
@@ -550,7 +551,7 @@ describe("Localized book Col (gwr)", () => {
 			"Bak 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -561,8 +562,8 @@ describe("Localized book Gal (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Gal (gwr)", () => {
-		expect(p.parse("Abʼe Galatiya 1:1").osis()).toEqual("Gal.1.1");
-		expect(p.parse("Bag 1:1").osis()).toEqual("Gal.1.1");
+		assert.equal(p.parse("Abʼe Galatiya 1:1").osis(), "Gal.1.1");
+		assert.equal(p.parse("Bag 1:1").osis(), "Gal.1.1");
 	});
 	it("should report the position of the whole reference: Gal (gwr)", () => {
 		const samples = [
@@ -570,7 +571,7 @@ describe("Localized book Gal (gwr)", () => {
 			"Bag 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -581,8 +582,8 @@ describe("Localized book Eph (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Eph (gwr)", () => {
-		expect(p.parse("AbʼEfeeso 1:1").osis()).toEqual("Eph.1.1");
-		expect(p.parse("Bef 1:1").osis()).toEqual("Eph.1.1");
+		assert.equal(p.parse("AbʼEfeeso 1:1").osis(), "Eph.1.1");
+		assert.equal(p.parse("Bef 1:1").osis(), "Eph.1.1");
 	});
 	it("should report the position of the whole reference: Eph (gwr)", () => {
 		const samples = [
@@ -590,7 +591,7 @@ describe("Localized book Eph (gwr)", () => {
 			"Bef 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -601,8 +602,8 @@ describe("Localized book Phil (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Phil (gwr)", () => {
-		expect(p.parse("Abʼe Firipi 1:1").osis()).toEqual("Phil.1.1");
-		expect(p.parse("Baf 1:1").osis()).toEqual("Phil.1.1");
+		assert.equal(p.parse("Abʼe Firipi 1:1").osis(), "Phil.1.1");
+		assert.equal(p.parse("Baf 1:1").osis(), "Phil.1.1");
 	});
 	it("should report the position of the whole reference: Phil (gwr)", () => {
 		const samples = [
@@ -610,7 +611,7 @@ describe("Localized book Phil (gwr)", () => {
 			"Baf 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -621,9 +622,9 @@ describe("Localized book 1Thess (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 1Thess (gwr)", () => {
-		expect(p.parse("1 Abʼe Sesalonika 1:1").osis()).toEqual("1Thess.1.1");
-		expect(p.parse("1. Abʼe Sesalonika 1:1").osis()).toEqual("1Thess.1.1");
-		expect(p.parse("1Se 1:1").osis()).toEqual("1Thess.1.1");
+		assert.equal(p.parse("1 Abʼe Sesalonika 1:1").osis(), "1Thess.1.1");
+		assert.equal(p.parse("1. Abʼe Sesalonika 1:1").osis(), "1Thess.1.1");
+		assert.equal(p.parse("1Se 1:1").osis(), "1Thess.1.1");
 	});
 	it("should report the position of the whole reference: 1Thess (gwr)", () => {
 		const samples = [
@@ -632,7 +633,7 @@ describe("Localized book 1Thess (gwr)", () => {
 			"1Se 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -643,9 +644,9 @@ describe("Localized book 2Thess (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 2Thess (gwr)", () => {
-		expect(p.parse("2 Abʼe Sesalonika 1:1").osis()).toEqual("2Thess.1.1");
-		expect(p.parse("2. Abʼe Sesalonika 1:1").osis()).toEqual("2Thess.1.1");
-		expect(p.parse("2Se 1:1").osis()).toEqual("2Thess.1.1");
+		assert.equal(p.parse("2 Abʼe Sesalonika 1:1").osis(), "2Thess.1.1");
+		assert.equal(p.parse("2. Abʼe Sesalonika 1:1").osis(), "2Thess.1.1");
+		assert.equal(p.parse("2Se 1:1").osis(), "2Thess.1.1");
 	});
 	it("should report the position of the whole reference: 2Thess (gwr)", () => {
 		const samples = [
@@ -654,7 +655,7 @@ describe("Localized book 2Thess (gwr)", () => {
 			"2Se 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -665,9 +666,9 @@ describe("Localized book 1Tim (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 1Tim (gwr)", () => {
-		expect(p.parse("1 Temuseewo 1:1").osis()).toEqual("1Tim.1.1");
-		expect(p.parse("1. Temuseewo 1:1").osis()).toEqual("1Tim.1.1");
-		expect(p.parse("1Te 1:1").osis()).toEqual("1Tim.1.1");
+		assert.equal(p.parse("1 Temuseewo 1:1").osis(), "1Tim.1.1");
+		assert.equal(p.parse("1. Temuseewo 1:1").osis(), "1Tim.1.1");
+		assert.equal(p.parse("1Te 1:1").osis(), "1Tim.1.1");
 	});
 	it("should report the position of the whole reference: 1Tim (gwr)", () => {
 		const samples = [
@@ -676,7 +677,7 @@ describe("Localized book 1Tim (gwr)", () => {
 			"1Te 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -687,9 +688,9 @@ describe("Localized book 2Tim (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 2Tim (gwr)", () => {
-		expect(p.parse("2 Temuseewo 1:1").osis()).toEqual("2Tim.1.1");
-		expect(p.parse("2. Temuseewo 1:1").osis()).toEqual("2Tim.1.1");
-		expect(p.parse("2Te 1:1").osis()).toEqual("2Tim.1.1");
+		assert.equal(p.parse("2 Temuseewo 1:1").osis(), "2Tim.1.1");
+		assert.equal(p.parse("2. Temuseewo 1:1").osis(), "2Tim.1.1");
+		assert.equal(p.parse("2Te 1:1").osis(), "2Tim.1.1");
 	});
 	it("should report the position of the whole reference: 2Tim (gwr)", () => {
 		const samples = [
@@ -698,7 +699,7 @@ describe("Localized book 2Tim (gwr)", () => {
 			"2Te 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -709,8 +710,8 @@ describe("Localized book Titus (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Titus (gwr)", () => {
-		expect(p.parse("Tito 1:1").osis()).toEqual("Titus.1.1");
-		expect(p.parse("Tit 1:1").osis()).toEqual("Titus.1.1");
+		assert.equal(p.parse("Tito 1:1").osis(), "Titus.1.1");
+		assert.equal(p.parse("Tit 1:1").osis(), "Titus.1.1");
 	});
 	it("should report the position of the whole reference: Titus (gwr)", () => {
 		const samples = [
@@ -718,7 +719,7 @@ describe("Localized book Titus (gwr)", () => {
 			"Tit 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -729,8 +730,8 @@ describe("Localized book Phlm (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Phlm (gwr)", () => {
-		expect(p.parse("Firimooni 1:1").osis()).toEqual("Phlm.1.1");
-		expect(p.parse("Fir 1:1").osis()).toEqual("Phlm.1.1");
+		assert.equal(p.parse("Firimooni 1:1").osis(), "Phlm.1.1");
+		assert.equal(p.parse("Fir 1:1").osis(), "Phlm.1.1");
 	});
 	it("should report the position of the whole reference: Phlm (gwr)", () => {
 		const samples = [
@@ -738,7 +739,7 @@ describe("Localized book Phlm (gwr)", () => {
 			"Fir 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -749,8 +750,8 @@ describe("Localized book Heb (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Heb (gwr)", () => {
-		expect(p.parse("AbʼEbbulaniya 1:1").osis()).toEqual("Heb.1.1");
-		expect(p.parse("Beb 1:1").osis()).toEqual("Heb.1.1");
+		assert.equal(p.parse("AbʼEbbulaniya 1:1").osis(), "Heb.1.1");
+		assert.equal(p.parse("Beb 1:1").osis(), "Heb.1.1");
 	});
 	it("should report the position of the whole reference: Heb (gwr)", () => {
 		const samples = [
@@ -758,7 +759,7 @@ describe("Localized book Heb (gwr)", () => {
 			"Beb 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -769,8 +770,8 @@ describe("Localized book Jas (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Jas (gwr)", () => {
-		expect(p.parse("Yaakobbo 1:1").osis()).toEqual("Jas.1.1");
-		expect(p.parse("Yak 1:1").osis()).toEqual("Jas.1.1");
+		assert.equal(p.parse("Yaakobbo 1:1").osis(), "Jas.1.1");
+		assert.equal(p.parse("Yak 1:1").osis(), "Jas.1.1");
 	});
 	it("should report the position of the whole reference: Jas (gwr)", () => {
 		const samples = [
@@ -778,7 +779,7 @@ describe("Localized book Jas (gwr)", () => {
 			"Yak 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -789,9 +790,9 @@ describe("Localized book 1Pet (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 1Pet (gwr)", () => {
-		expect(p.parse("1 Peetero 1:1").osis()).toEqual("1Pet.1.1");
-		expect(p.parse("1. Peetero 1:1").osis()).toEqual("1Pet.1.1");
-		expect(p.parse("1Pe 1:1").osis()).toEqual("1Pet.1.1");
+		assert.equal(p.parse("1 Peetero 1:1").osis(), "1Pet.1.1");
+		assert.equal(p.parse("1. Peetero 1:1").osis(), "1Pet.1.1");
+		assert.equal(p.parse("1Pe 1:1").osis(), "1Pet.1.1");
 	});
 	it("should report the position of the whole reference: 1Pet (gwr)", () => {
 		const samples = [
@@ -800,7 +801,7 @@ describe("Localized book 1Pet (gwr)", () => {
 			"1Pe 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -811,9 +812,9 @@ describe("Localized book 2Pet (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: 2Pet (gwr)", () => {
-		expect(p.parse("2 Peetero 1:1").osis()).toEqual("2Pet.1.1");
-		expect(p.parse("2. Peetero 1:1").osis()).toEqual("2Pet.1.1");
-		expect(p.parse("2Pe 1:1").osis()).toEqual("2Pet.1.1");
+		assert.equal(p.parse("2 Peetero 1:1").osis(), "2Pet.1.1");
+		assert.equal(p.parse("2. Peetero 1:1").osis(), "2Pet.1.1");
+		assert.equal(p.parse("2Pe 1:1").osis(), "2Pet.1.1");
 	});
 	it("should report the position of the whole reference: 2Pet (gwr)", () => {
 		const samples = [
@@ -822,7 +823,7 @@ describe("Localized book 2Pet (gwr)", () => {
 			"2Pe 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -833,8 +834,8 @@ describe("Localized book Jude (gwr)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Jude (gwr)", () => {
-		expect(p.parse("Yuda 1:1").osis()).toEqual("Jude.1.1");
-		expect(p.parse("Yud 1:1").osis()).toEqual("Jude.1.1");
+		assert.equal(p.parse("Yuda 1:1").osis(), "Jude.1.1");
+		assert.equal(p.parse("Yud 1:1").osis(), "Jude.1.1");
 	});
 	it("should report the position of the whole reference: Jude (gwr)", () => {
 		const samples = [
@@ -842,7 +843,7 @@ describe("Localized book Jude (gwr)", () => {
 			"Yud 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -854,10 +855,10 @@ describe("Parser helper should handle book ranges (gwr)", () => {
 	});
 	it("should handle book ranges (gwr)", () => {
 		p.set_options({"book_alone_strategy":"full","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona","book_range_strategy":"include"});
-		expect(p.parse("1Yo - 3 Yokaana").osis()).toEqual("1John.1-3John.1");
+		assert.equal(p.parse("1Yo - 3 Yokaana").osis(), "1John.1-3John.1");
 		p.set_options({"book_alone_strategy":"full","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona","book_range_strategy":"include"});
-		expect(p.parse("1Yo – 3 Yokaana").osis()).toEqual("1John.1-3John.1");
+		assert.equal(p.parse("1Yo – 3 Yokaana").osis(), "1John.1-3John.1");
 		p.set_options({"book_alone_strategy":"full","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona","book_range_strategy":"include"});
-		expect(p.parse("1Yo — 3 Yokaana").osis()).toEqual("1John.1-3John.1");
+		assert.equal(p.parse("1Yo — 3 Yokaana").osis(), "1John.1-3John.1");
 	});
 });

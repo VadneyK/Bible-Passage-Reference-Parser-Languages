@@ -464,7 +464,7 @@
   texts:
     - Daniyeli
     - Dan
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esiteri mu Kigereki
     - Esitera
@@ -474,3 +474,9 @@
     - Esiteri
     - Esit
     - Est
+- osis: PrAzar
+  texts:
+    - Ibyongewe ku gitabo cya Daniyeli (PrAzar)
+- osis: SgThree
+  texts:
+    - Ibyongewe ku gitabo cya Daniyeli (SgThree)

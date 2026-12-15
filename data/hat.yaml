@@ -21,6 +21,8 @@ ordinals:
   - after:
       - e
 books:
+  - osis: John
+    texts: ["Jean"]
   - osis: Gen
     texts:
       - liv Konmansman an
@@ -191,6 +193,7 @@ books:
       - Jòb
   - osis: Ps
     texts:
+      - Sòm yo
       - Liv Sòm yo
       - Sòm
       - Ps
@@ -199,6 +202,7 @@ books:
       - PrAzar
   - osis: Prov
     texts:
+      - Pwovèb Yo
       - Liv Pwovèb yo
       - Pwovèb
       - Prov
@@ -504,5 +508,127 @@ books:
   - osis: 1Macc
     texts:
       - 1Macc
+  - osis: Song
+    texts: ["Kantik", "Kantik A Kantik Yo"]
+  - osis: Tob
+    texts: ["Tobi"]
+  - osis: Jdt
+    texts: ["Jidit"]
+  - osis: 1Macc
+    texts: ["1 Makabe"]
+  - osis: 2Macc
+    texts: ["2 Makabe"]
+  - osis: Wis
+    texts: ["Sajès"]
+  - osis: Sir
+    texts: ["Chirasid"]
+  - osis: Bar
+    texts: ["Barik"]
+  - osis: EpJer
+    texts: ["Lèt Jeremi"]
+  - osis: Sus
+    texts: ["Sizàn"]
+  - osis: Bel
+    texts: ["Bèl"]
+  - osis: Rom
+    texts: ["Women", "Wòm", "Women Yo"]
+  - osis: 1Cor
+    texts: ["1 Korent", "I Korentyen Yo"]
+  - osis: 2Cor
+    texts: ["2 Korent", "II Korentyen Yo"]
+  - osis: Gal
+    texts: ["Galat", "Galat Yo"]
+  - osis: 1Thess
+    texts: ["1 Tesalonisyen", "I Tesalonisyen Yo"]
+  - osis: 2Thess
+    texts: ["2 Tesalonisyen", "II Tesalonisyen Yo"]
+  - osis: GkEsth
+    texts: ["Estè (Grèk)"]
+  - osis: Acts
+    texts: ["Trav"]
+  - osis: Phlm
+    texts: ["File", "Philémon"]
+  - osis: Lev
+    texts: ["Levitik Yo"]
+  - osis: Josh
+    texts: ["Josué"]
+  - osis: Judg
+    texts: ["Jij Yo"]
+  - osis: 1Sam
+    texts: ["I Samuel"]
+  - osis: 2Sam
+    texts: ["II Samuel"]
+  - osis: 1Kgs
+    texts: ["I Wa Yo"]
+  - osis: 2Kgs
+    texts: ["II Wa Yo"]
+  - osis: 1Chr
+    texts: ["I Kwonik Yo"]
+  - osis: 2Chr
+    texts: ["II Kwonik Yo"]
+  - osis: Neh
+    texts: ["Néhémie"]
+  - osis: Esth
+    texts: ["Esther"]
+  - osis: Isa
+    texts: ["Ésaïe"]
+  - osis: Jer
+    texts: ["Jérémie"]
+  - osis: Lam
+    texts: ["Lamantasyon Yo"]
+  - osis: Ezek
+    texts: ["Ézéchiel"]
+  - osis: Dan
+    texts: ["Daniel"]
+  - osis: Hos
+    texts: ["Osée"]
+  - osis: Joel
+    texts: ["Joël"]
+  - osis: Mic
+    texts: ["Michée"]
+  - osis: Nah
+    texts: ["Nahum"]
+  - osis: Hab
+    texts: ["Habacuc"]
+  - osis: Zeph
+    texts: ["Sophonie"]
+  - osis: Hag
+    texts: ["Aggée"]
+  - osis: Zech
+    texts: ["Zacharie"]
+  - osis: Mal
+    texts: ["Malachie"]
+  - osis: Matt
+    texts: ["Matthïeu"]
+  - osis: Mark
+    texts: ["Marc"]
+  - osis: Luke
+    texts: ["Luc"]
+  - osis: Eph
+    texts: ["Efezyen Yo"]
+  - osis: Phil
+    texts: ["Filipyen Yo"]
+  - osis: Col
+    texts: ["Kolosyen Yo"]
+  - osis: 1Tim
+    texts: ["I Timothée"]
+  - osis: 2Tim
+    texts: ["II Timothée"]
+  - osis: Titus
+    texts: ["Tite"]
+  - osis: Heb
+    texts: ["Ebre Yo"]
+  - osis: Jas
+    texts: ["Jacques"]
+  - osis: 1Pet
+    texts: ["I Pierre"]
+  - osis: 2Pet
+    texts: ["II Pierre"]
+  - osis: 1John
+    texts: ["I Jean"]
+  - osis: 2John
+    texts: ["II Jean"]
+  - osis: 3John
+    texts: ["III Jean"]
 translations:
   - HCV

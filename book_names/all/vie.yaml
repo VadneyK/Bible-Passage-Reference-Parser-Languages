@@ -6,6 +6,7 @@
     - Gen
 - osis: Exod
   texts:
+    - Xuất Ai Cập
     - Xuất Ê-díp-tô ký
     - Xuất Ai Cập Ký
     - Xuất Ai-cập
@@ -302,6 +303,7 @@
     - Ma
 - osis: Ps
   texts:
+    - Thi-thiên
     - Thánh vịnh
     - Thi Thiên
     - Thánh Thi
@@ -755,3 +757,111 @@
 - osis: 1Macc
   texts:
     - 1Macc
+- osis: Esth
+  texts:
+    - Êxtê
+    - Êxt
+- osis: Eccl
+  texts:
+    - Gsư
+    - Truyền-đạo
+- osis: Song
+  texts:
+    - Nhã
+    - Nhã-ca
+- osis: Ezek
+  texts:
+    - Êxê
+- osis: Hos
+  texts:
+    - Hô
+    - Ôsê
+- osis: Joel
+  texts:
+    - Giôê
+- osis: Obad
+  texts:
+    - Ôba
+- osis: Jonah
+  texts:
+    - Giôn
+- osis: Zeph
+  texts:
+    - Sô
+- osis: Rom
+  texts:
+    - Rô
+- osis: Phil
+  texts:
+    - Phi
+- osis: 1Thess
+  texts:
+    - 1Thê
+- osis: 2Thess
+  texts:
+    - 2Thê
+- osis: 1Tim
+  texts:
+    - 1Ti
+- osis: 2Tim
+  texts:
+    - 2Ti
+- osis: Phlm
+  texts:
+    - Plm
+- osis: Jas
+  texts:
+    - Gia
+- osis: 1Pet
+  texts:
+    - 1Phi
+    - 1Phê
+- osis: 2Pet
+  texts:
+    - 2Phi
+    - 2Phê
+- osis: 1John
+  texts:
+    - 1Gg
+- osis: 2John
+  texts:
+    - 2Gg
+- osis: 3John
+  texts:
+    - 3Gg
+- osis: Jude
+  texts:
+    - Giu
+- osis: Gen
+  texts:
+    - Sáng-thế Ký
+- osis: Num
+  texts:
+    - Dân-số Ký
+- osis: Deut
+  texts:
+    - Phục-truyền Luật-lệ Ký
+- osis: 1Chr
+  texts:
+    - I Sử-ký
+- osis: 2Chr
+  texts:
+    - II Sử-ký
+- osis: Prov
+  texts:
+    - Châm-ngôn
+- osis: Acts
+  texts:
+    - Công-vụ
+- osis: Rev
+  texts:
+    - Khải-huyền
+- osis: Judg
+  texts:
+    - Thẩm
+- osis: Ezra
+  texts:
+    - Êx
+- osis: Isa
+  texts:
+    - Y-sai

@@ -1,0 +1,85 @@
+default:
+  Gen: {"long": "Gen", "short": "Gen"}
+  Exod: {"long": "Exod", "short": "Exod"}
+  Lev: {"long": "Lev", "short": "Lev"}
+  Num: {"long": "Num", "short": "Num"}
+  Deut: {"long": "Deut", "short": "Deut"}
+  Josh: {"long": "Josh", "short": "Josh"}
+  Judg: {"long": "Judg", "short": "Judg"}
+  Ruth: {"long": "Ruth", "short": "Ruth"}
+  1Sam: {"long": "1Sam", "short": "1Sam"}
+  2Sam: {"long": "2Sam", "short": "2Sam"}
+  1Kgs: {"long": "1Kgs", "short": "1Kgs"}
+  2Kgs: {"long": "2Kgs", "short": "2Kgs"}
+  1Chr: {"long": "1Chr", "short": "1Chr"}
+  2Chr: {"long": "2Chr", "short": "2Chr"}
+  Ezra: {"long": "Ezra", "short": "Ezra"}
+  Neh: {"long": "Neh", "short": "Neh"}
+  Esth: {"long": "Esth", "short": "Esth"}
+  Job: {"long": "Job", "short": "Job"}
+  Ps: {"long": "Ps", "short": "Ps"}
+  Prov: {"long": "Prov", "short": "Prov"}
+  Eccl: {"long": "Eccl", "short": "Eccl"}
+  Song: {"long": "Song", "short": "Song"}
+  Isa: {"long": "Isa", "short": "Isa"}
+  Jer: {"long": "Jer", "short": "Jer"}
+  Lam: {"long": "Lam", "short": "Lam"}
+  Ezek: {"long": "Ezek", "short": "Ezek"}
+  Dan: {"long": "Dan", "short": "Dan"}
+  Hos: {"long": "Hos", "short": "Hos"}
+  Joel: {"long": "Joel", "short": "Joel"}
+  Amos: {"long": "Amos", "short": "Amos"}
+  Obad: {"long": "Obad", "short": "Obad"}
+  Jonah: {"long": "Jonah", "short": "Jonah"}
+  Mic: {"long": "Mic", "short": "Mic"}
+  Nah: {"long": "Nah", "short": "Nah"}
+  Hab: {"long": "Hab", "short": "Hab"}
+  Zeph: {"long": "Zeph", "short": "Zeph"}
+  Hag: {"long": "Hag", "short": "Hag"}
+  Zech: {"long": "Zech", "short": "Zech"}
+  Mal: {"long": "Mal", "short": "Mal"}
+  Matt: {"long": "Matay", "short": "Matay"}
+  Mark: {"long": "Marcus", "short": "Marcus"}
+  Luke: {"long": "Lukas", "short": "Lukas"}
+  John: {"long": "Yojan", "short": "Yojan"}
+  Acts: {"long": "Tay Kichijket", "short": "Tay Kichijket"}
+  Rom: {"long": "Roma", "short": "Roma"}
+  1Cor: {"long": "1 Korinto", "short": "1 Korinto"}
+  2Cor: {"long": "2 Korinto", "short": "2 Korinto"}
+  Gal: {"long": "Galatia", "short": "Galatia"}
+  Eph: {"long": "Epesos", "short": "Epesos"}
+  Phil: {"long": "Pilipoy", "short": "Pilipoy"}
+  Col: {"long": "Kolosay", "short": "Kolosay"}
+  1Thess: {"long": "1 Tesalonika", "short": "1 Tesalonika"}
+  2Thess: {"long": "2 Tesalonika", "short": "2 Tesalonika"}
+  1Tim: {"long": "1 Timoteo", "short": "1 Timoteo"}
+  2Tim: {"long": "2 Timoteo", "short": "2 Timoteo"}
+  Titus: {"long": "Titus", "short": "Titus"}
+  Phlm: {"long": "Pilemon", "short": "Pilemon"}
+  Heb: {"long": "Ebrayujmet", "short": "Ebrayujmet"}
+  Jas: {"long": "Yakob", "short": "Yakob"}
+  1Pet: {"long": "1 Pedro", "short": "1 Pedro"}
+  2Pet: {"long": "2 Pedro", "short": "2 Pedro"}
+  1John: {"long": "1 Yojan", "short": "1 Yojan"}
+  2John: {"long": "2 Yojan", "short": "2 Yojan"}
+  3John: {"long": "3 Yojan", "short": "3 Yojan"}
+  Jude: {"long": "Yuda", "short": "Yuda"}
+  Rev: {"long": "Taneshtilis", "short": "Taneshtilis"}
+  Tob: {"long": "Tob", "short": "Tob"}
+  Jdt: {"long": "Jdt", "short": "Jdt"}
+  GkEsth: {"long": "GkEsth", "short": "GkEsth"}
+  Wis: {"long": "Wis", "short": "Wis"}
+  Sir: {"long": "Sir", "short": "Sir"}
+  Bar: {"long": "Bar", "short": "Bar"}
+  PrAzar: {"long": "PrAzar", "short": "PrAzar"}
+  Sus: {"long": "Sus", "short": "Sus"}
+  Bel: {"long": "Bel", "short": "Bel"}
+  SgThree: {"long": "SgThree", "short": "SgThree"}
+  EpJer: {"long": "EpJer", "short": "EpJer"}
+  1Macc: {"long": "1Macc", "short": "1Macc"}
+  2Macc: {"long": "2Macc", "short": "2Macc"}
+  3Macc: {"long": "3Macc", "short": "3Macc"}
+  4Macc: {"long": "4Macc", "short": "4Macc"}
+  1Esd: {"long": "1Esd", "short": "1Esd"}
+  2Esd: {"long": "2Esd", "short": "2Esd"}
+  PrMan: {"long": "PrMan", "short": "PrMan"}

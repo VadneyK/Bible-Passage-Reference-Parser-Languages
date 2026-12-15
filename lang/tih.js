@@ -158,6 +158,11 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(M(?:ampatanou|pt\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["SgThree"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Rimbai\s*Pangamparan\s*ru\s*Katalu-talu\s*Ngaulun\s*Ungkuyon\s*Mamulok)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["Song"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}]))(Rim(?:bai\s*Pangamparan|\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
@@ -405,12 +410,22 @@ var bcv_regexps = class {
           {
             osis: ["AddEsth"],
             testament: "a",
-            regexp: /(?:^|(?<=[^\p{L}]))(P(?:inaruang\s*Ra\s*Kitab\s*Ester|nr\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            regexp: /(?:^|(?<=[^\p{L}]))(Pnr\.)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["AddEsth", "GkEsth"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Pinaruang\s*Ra\s*Kitab\s*Ester)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
             osis: ["Esth"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}]))(Est(?:er|\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["PrAzar"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Pakiasian\s*ri\s*Ajaria)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

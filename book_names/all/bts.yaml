@@ -416,10 +416,20 @@
     - Dan
 - osis: AddEsth
   texts:
-    - Tamb. Ester
     - T. Est
 - osis: Esth
   texts:
     - Ester
     - Est.
     - Est
+- osis: PrAzar
+  texts:
+    - Tamb. Daniel (PrAzar)
+- osis: SgThree
+  texts:
+    - Tamb. Daniel (SgThree)
+- osis:
+    - AddEsth
+    - GkEsth
+  texts:
+    - Tamb. Ester

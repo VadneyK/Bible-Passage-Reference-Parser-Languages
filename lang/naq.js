@@ -172,8 +172,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Neh(?:emia|\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))((?:Esters\s*di\s*Grike\s*ǂN[uû]iǃkhunis|X-Est\.))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {

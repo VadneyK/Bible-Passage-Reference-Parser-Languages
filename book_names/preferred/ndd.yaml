@@ -2,3 +2,8 @@ default:
   Luke:
     long: Luk
     short: Luk
+translations:
+  ndd-011:
+    Luke:
+      long: Nuk
+      short: Nuk

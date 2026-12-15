@@ -233,181 +233,6 @@ default:
     long: ትንቢተ ሶፎንያስ
     short: ሶፎ.
 translations:
-  nasv:
-    1Chr:
-      short: 1ዜና
-    1Cor:
-      short: 1ቆሮ
-    1John:
-      long: 1 ዮሐንስ
-      short: 1ዮሐ
-    1Kgs:
-      short: 1ነገ
-    1Pet:
-      long: 1 ጴጥሮስ
-      short: 1ጴጥ
-    1Sam:
-      short: 1ሳሙ
-    1Thess:
-      short: 1ተሰ
-    1Tim:
-      long: 1 ጢሞቴዎስ
-      short: 1ጢሞ
-    2Chr:
-      short: 2ዜና
-    2Cor:
-      short: 2ቆሮ
-    2John:
-      long: 2 ዮሐንስ
-      short: 2ዮሐ
-    2Kgs:
-      short: 2ነገ
-    2Pet:
-      long: 2 ጴጥሮስ
-      short: 2ጴጥ
-    2Sam:
-      short: 2ሳሙ
-    2Thess:
-      short: 2ተሰ
-    2Tim:
-      long: 2 ጢሞቴዎስ
-      short: 2ጢሞ
-    3John:
-      long: 3 ዮሐንስ
-      short: 3ዮሐ
-    Acts:
-      long: ሐዋርያት ሥራ
-      short: ሐሥ
-    Amos:
-      long: አሞጽ
-      short: አሞ
-    Col:
-      short: ቈላ
-    Dan:
-      long: ዳንኤል
-    Deut:
-      long: ዘዳግም
-      short: ዘዳ
-    Eccl:
-      long: መክብብ
-      short: መክ
-    Eph:
-      long: ኤፌሶን
-      short: ኤፌ
-    Esth:
-      long: አስቴር
-    Exod:
-      long: ዘፀአት
-      short: ዘፀ
-    Ezek:
-      long: ሕዝቅኤል
-      short: ሕዝ
-    Ezra:
-      long: ዕዝራ
-      short: ዕዝ
-    Gal:
-      long: ገላትያ
-      short: ገላ
-    Gen:
-      long: ዘፍጥረት
-      short: ዘፍ
-    Hab:
-      long: ዕንባቆም
-      short: ዕን
-    Hag:
-      long: ሐጌ
-    Heb:
-      long: ዕብራውያን
-      short: ዕብ
-    Hos:
-      long: ሆሴዕ
-      short: ሆሴ
-    Isa:
-      long: ኢሳይያስ
-      short: ኢሳ
-    Jas:
-      long: ያዕቆብ
-      short: ያዕ
-    Jer:
-      long: ኤርምያስ
-      short: ኤር
-    Job:
-      long: ኢዮብ
-      short: ኢዮ
-    Joel:
-      long: ኢዩኤል
-      short: ኢዩ
-    John:
-      long: ዮሐንስ
-      short: ዮሐ
-    Jonah:
-      long: ዮናስ
-    Josh:
-      long: ኢያሱ
-    Jude:
-      long: ይሁዳ
-      short: ይሁ
-    Judg:
-      long: መሳፍንት
-      short: መሳ
-    Lam:
-      long: ሰቈቃወ
-      short: ሰቈ
-    Lev:
-      long: ዘሌዋውያን
-      short: ዘሌ
-    Luke:
-      long: ሉቃስ
-      short: ሉቃ
-    Mal:
-      long: ሚልክያስ
-      short: ሚል
-    Mark:
-      long: ማርቆስ
-      short: ማር
-    Matt:
-      long: ማቴዎስ
-      short: ማቴ
-    Mic:
-      long: ሚክያስ
-      short: ሚክ
-    Nah:
-      long: ናሆም
-    Neh:
-      long: ነህምያ
-      short: ነህ
-    Num:
-      long: ዘኍል
-      short: ዘኍ
-    Obad:
-      long: አብድዩ
-      short: አብ
-    Phil:
-      long: ፊልጵስዩስ
-      short: ፊል
-    Phlm:
-      long: ፊልሞና
-      short: ፊሞ
-    Prov:
-      long: ምሳሌ
-      short: ምሳ
-    Ps:
-      short: መዝ
-    Rev:
-      long: ራእይ
-    Ruth:
-      long: ሩት
-    Song:
-      long: ማሕልየ መሓልይ
-      short: ማሕ
-    Titus:
-      long: ቲቶ
-    Zech:
-      long: ዘካርያስ
-      short: ዘካ
-    Zeph:
-      long: ሶፎንያስ
-      short: ሶፎ
   aced:
     1Chr:
       long: 1ኛ መጽሐፈ ዜና መዋዕል
@@ -693,3 +518,353 @@ translations:
     Rom:
       long: ወደ ሮም ሰዎች
       short: ሮም
+  nasv:
+    1Chr:
+      short: 1ዜና
+    1Cor:
+      short: 1ቆሮ
+    1John:
+      long: 1 ዮሐንስ
+      short: 1ዮሐ
+    1Kgs:
+      short: 1ነገ
+    1Pet:
+      long: 1 ጴጥሮስ
+      short: 1ጴጥ
+    1Sam:
+      short: 1ሳሙ
+    1Thess:
+      short: 1ተሰ
+    1Tim:
+      long: 1 ጢሞቴዎስ
+      short: 1ጢሞ
+    2Chr:
+      short: 2ዜና
+    2Cor:
+      short: 2ቆሮ
+    2John:
+      long: 2 ዮሐንስ
+      short: 2ዮሐ
+    2Kgs:
+      short: 2ነገ
+    2Pet:
+      long: 2 ጴጥሮስ
+      short: 2ጴጥ
+    2Sam:
+      short: 2ሳሙ
+    2Thess:
+      short: 2ተሰ
+    2Tim:
+      long: 2 ጢሞቴዎስ
+      short: 2ጢሞ
+    3John:
+      long: 3 ዮሐንስ
+      short: 3ዮሐ
+    Acts:
+      long: ሐዋርያት ሥራ
+      short: ሐሥ
+    Amos:
+      long: አሞጽ
+      short: አሞ
+    Col:
+      short: ቈላ
+    Dan:
+      long: ዳንኤል
+    Deut:
+      long: ዘዳግም
+      short: ዘዳ
+    Eccl:
+      long: መክብብ
+      short: መክ
+    Eph:
+      long: ኤፌሶን
+      short: ኤፌ
+    Esth:
+      long: አስቴር
+    Exod:
+      long: ዘፀአት
+      short: ዘፀ
+    Ezek:
+      long: ሕዝቅኤል
+      short: ሕዝ
+    Ezra:
+      long: ዕዝራ
+      short: ዕዝ
+    Gal:
+      long: ገላትያ
+      short: ገላ
+    Gen:
+      long: ዘፍጥረት
+      short: ዘፍ
+    Hab:
+      long: ዕንባቆም
+      short: ዕን
+    Hag:
+      long: ሐጌ
+    Heb:
+      long: ዕብራውያን
+      short: ዕብ
+    Hos:
+      long: ሆሴዕ
+      short: ሆሴ
+    Isa:
+      long: ኢሳይያስ
+      short: ኢሳ
+    Jas:
+      long: ያዕቆብ
+      short: ያዕ
+    Jer:
+      long: ኤርምያስ
+      short: ኤር
+    Job:
+      long: ኢዮብ
+      short: ኢዮ
+    Joel:
+      long: ኢዩኤል
+      short: ኢዩ
+    John:
+      long: ዮሐንስ
+      short: ዮሐ
+    Jonah:
+      long: ዮናስ
+    Josh:
+      long: ኢያሱ
+    Jude:
+      long: ይሁዳ
+      short: ይሁ
+    Judg:
+      long: መሳፍንት
+      short: መሳ
+    Lam:
+      long: ሰቈቃወ
+      short: ሰቈ
+    Lev:
+      long: ዘሌዋውያን
+      short: ዘሌ
+    Luke:
+      long: ሉቃስ
+      short: ሉቃ
+    Mal:
+      long: ሚልክያስ
+      short: ሚል
+    Mark:
+      long: ማርቆስ
+      short: ማር
+    Matt:
+      long: ማቴዎስ
+      short: ማቴ
+    Mic:
+      long: ሚክያስ
+      short: ሚክ
+    Nah:
+      long: ናሆም
+    Neh:
+      long: ነህምያ
+      short: ነህ
+    Num:
+      long: ዘኍልቍ
+      short: ዘኍ
+    Obad:
+      long: አብድዩ
+      short: አብ
+    Phil:
+      long: ፊልጵስዩስ
+      short: ፊል
+    Phlm:
+      long: ፊልሞና
+      short: ፊሞ
+    Prov:
+      long: ምሳሌ
+      short: ምሳ
+    Ps:
+      short: መዝ
+    Rev:
+      long: ራእይ
+    Ruth:
+      long: ሩት
+    Song:
+      long: ማሕልየ መሓልይ
+      short: ማሕ
+    Titus:
+      long: ቲቶ
+    Zech:
+      long: ዘካርያስ
+      short: ዘካ
+    Zeph:
+      long: ሶፎንያስ
+      short: ሶፎ
+  nasv-2001:
+    1Chr:
+      short: 1ዜና
+    1Cor:
+      short: 1ቆሮ
+    1John:
+      long: 1 ዮሐንስ
+      short: 1ዮሐ
+    1Kgs:
+      short: 1ነገ
+    1Pet:
+      long: 1 ጴጥሮስ
+      short: 1ጴጥ
+    1Sam:
+      short: 1ሳሙ
+    1Thess:
+      short: 1ተሰ
+    1Tim:
+      long: 1 ጢሞቴዎስ
+      short: 1ጢሞ
+    2Chr:
+      short: 2ዜና
+    2Cor:
+      short: 2ቆሮ
+    2John:
+      long: 2 ዮሐንስ
+      short: 2ዮሐ
+    2Kgs:
+      short: 2ነገ
+    2Pet:
+      long: 2 ጴጥሮስ
+      short: 2ጴጥ
+    2Sam:
+      short: 2ሳሙ
+    2Thess:
+      short: 2ተሰ
+    2Tim:
+      long: 2 ጢሞቴዎስ
+      short: 2ጢሞ
+    3John:
+      long: 3 ዮሐንስ
+      short: 3ዮሐ
+    Acts:
+      long: ሐዋርያት ሥራ
+      short: ሐሥ
+    Amos:
+      long: አሞጽ
+      short: አሞ
+    Col:
+      short: ቈላ
+    Dan:
+      long: ዳንኤል
+    Deut:
+      long: ዘዳግም
+      short: ዘዳ
+    Eccl:
+      long: መክብብ
+      short: መክ
+    Eph:
+      long: ኤፌሶን
+      short: ኤፌ
+    Esth:
+      long: አስቴር
+    Exod:
+      long: ዘፀአት
+      short: ዘፀ
+    Ezek:
+      long: ሕዝቅኤል
+      short: ሕዝ
+    Ezra:
+      long: ዕዝራ
+      short: ዕዝ
+    Gal:
+      long: ገላትያ
+      short: ገላ
+    Gen:
+      long: ዘፍጥረት
+      short: ዘፍ
+    Hab:
+      long: ዕንባቆም
+      short: ዕን
+    Hag:
+      long: ሐጌ
+    Heb:
+      long: ዕብራውያን
+      short: ዕብ
+    Hos:
+      long: ሆሴዕ
+      short: ሆሴ
+    Isa:
+      long: ኢሳይያስ
+      short: ኢሳ
+    Jas:
+      long: ያዕቆብ
+      short: ያዕ
+    Jer:
+      long: ኤርምያስ
+      short: ኤር
+    Job:
+      long: ኢዮብ
+      short: ኢዮ
+    Joel:
+      long: ኢዩኤል
+      short: ኢዩ
+    John:
+      long: ዮሐንስ
+      short: ዮሐ
+    Jonah:
+      long: ዮናስ
+    Josh:
+      long: ኢያሱ
+    Jude:
+      long: ይሁዳ
+      short: ይሁ
+    Judg:
+      long: መሳፍንት
+      short: መሳ
+    Lam:
+      long: ሰቈቃወ
+      short: ሰቈ
+    Lev:
+      long: ዘሌዋውያን
+      short: ዘሌ
+    Luke:
+      long: ሉቃስ
+      short: ሉቃ
+    Mal:
+      long: ሚልክያስ
+      short: ሚል
+    Mark:
+      long: ማርቆስ
+      short: ማር
+    Matt:
+      long: ማቴዎስ
+      short: ማቴ
+    Mic:
+      long: ሚክያስ
+      short: ሚክ
+    Nah:
+      long: ናሆም
+    Neh:
+      long: ነህምያ
+      short: ነህ
+    Num:
+      long: ዘኍል
+      short: ዘኍ
+    Obad:
+      long: አብድዩ
+      short: አብ
+    Phil:
+      long: ፊልጵስዩስ
+      short: ፊል
+    Phlm:
+      long: ፊልሞና
+      short: ፊሞ
+    Prov:
+      long: ምሳሌ
+      short: ምሳ
+    Ps:
+      short: መዝ
+    Rev:
+      long: ራእይ
+    Ruth:
+      long: ሩት
+    Song:
+      long: ማሕልየ መሓልይ
+      short: ማሕ
+    Titus:
+      long: ቲቶ
+    Zech:
+      long: ዘካርያስ
+      short: ዘካ
+    Zeph:
+      long: ሶፎንያስ
+      short: ሶፎ

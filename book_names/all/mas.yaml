@@ -431,9 +431,12 @@
 - osis: DanGr
   texts:
     - Dani
+- osis: GkEsth
+  texts:
+    - Embuku e Esta
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Esta
 - osis:

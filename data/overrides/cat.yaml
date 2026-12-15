@@ -1,0 +1,5 @@
+books:
+  - osis: Ps
+    texts: ["Salm"]
+  - osis: EpJer
+    texts: ["Carta de Jeremies"]

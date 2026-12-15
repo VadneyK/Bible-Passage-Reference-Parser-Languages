@@ -1,0 +1,9 @@
+variables:
+  and: ["&", ،, ؛]
+tests:
+  - it: should read local chapter and verse lists
+    text: "یوحنا 3:16، 18؛ 4:1"
+    osis: John.3.16,John.3.18,John.4.1
+books:
+  - osis: Ps
+    texts: ["مزمور"]

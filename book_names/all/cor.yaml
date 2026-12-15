@@ -367,7 +367,7 @@
 - osis: 2Macc
   texts:
     - 2Ma
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester (Greka)
     - EsG
@@ -375,3 +375,6 @@
   texts:
     - Ester
     - Est
+- osis: PrAzar
+  texts:
+    - PrAzar

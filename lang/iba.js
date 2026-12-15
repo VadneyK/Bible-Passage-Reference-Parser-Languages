@@ -408,7 +408,7 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2(?:\.\s*Ma(?:kabi)?|\s*Ma(?:kabi)?))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["AddEsth"],
+            osis: ["AddEsth", "GkEsth"],
             testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(Penambah\s*Bup\s*Ester)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
@@ -418,8 +418,8 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Est(?:er)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["EsthGr"],
-            testament: "o",
+            osis: ["GkEsth"],
+            testament: "a",
             regexp: /(?:^|(?<=[^\p{L}]))(EsG)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];

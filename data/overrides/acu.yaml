@@ -1,0 +1,5 @@
+books:
+  - osis: Ps
+    texts: ["Salmo"]
+  - osis: 1Kgs
+    texts: ["1 Reyes"]

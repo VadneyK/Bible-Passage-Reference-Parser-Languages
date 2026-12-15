@@ -197,3 +197,12 @@ default:
   Zeph:
     long: Sefania
     short: Sefania
+translations:
+  bim:
+    1Cor:
+      long: 1 Korint teeb
+    2Cor:
+      long: 2 Korint teeb
+  bim-nt:
+    Jas:
+      long: Jems

@@ -2,9 +2,9 @@ variables:
   first: &first
     - "1"
   second: &second
-    - I
+    - "2"
   third: &third
-    - III
+    - "3"
 books:
   - osis: Rev
     texts:

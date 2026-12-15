@@ -16,6 +16,12 @@ variables:
     - to
 books:
   - osis: Gen
+    texts: ["उत्पत्ती"]
+  - osis: Acts
+    texts: ["प्रेषितांची कृत्ये"]
+  - osis: John
+    texts: ["योहा."]
+  - osis: Gen
     texts:
       - उत्पत्ति
       - utpatti
@@ -504,5 +510,115 @@ books:
   - osis: 1Macc
     texts:
       - 1Macc
+  - osis: 1Sam
+    texts: ["१ शमुवेल", "1 शमु."]
+  - osis: 2Sam
+    texts: ["२ शमुवेल", "2 शमु."]
+  - osis: 1Kgs
+    texts: ["१ राजे"]
+  - osis: 2Kgs
+    texts: ["२ राजे"]
+  - osis: 1Chr
+    texts: ["१ इतिहास", "1 इति."]
+  - osis: 2Chr
+    texts: ["२ इतिहास", "2 इति."]
+  - osis: Zech
+    texts: ["जखर्‍या", "जख.", "जखर्‍याह"]
+  - osis: 1Cor
+    texts: ["१ करिंथ", "1 करिं.", "1 करिंथ"]
+  - osis: 2Cor
+    texts: ["२ करिंथ", "2 करिं.", "2 करिंथ"]
+  - osis: Col
+    texts: ["कलस्सै", "कल.", "कलस्सैकरांना"]
+  - osis: 1Thess
+    texts: ["1 थेस्सल", "1 थेस्स."]
+  - osis: 2Thess
+    texts: ["2 थेस्सल", "2 थेस्स."]
+  - osis: 1Tim
+    texts: ["1 तीमथ्य", "1 तीम."]
+  - osis: 2Tim
+    texts: ["2 तीमथ्य", "2 तीम."]
+  - osis: Titus
+    texts: ["तीत", "तीत.", "तीता"]
+  - osis: Rev
+    texts: ["प्रकटी", "प्रक."]
+  - osis: Gen
+    texts: ["उत्प."]
+  - osis: Exod
+    texts: ["निर्ग."]
+  - osis: Lev
+    texts: ["लेवी."]
+  - osis: Num
+    texts: ["गण."]
+  - osis: Deut
+    texts: ["अनु."]
+  - osis: Josh
+    texts: ["यहो.", "यहोशुआ"]
+  - osis: Neh
+    texts: ["नहे."]
+  - osis: Esth
+    texts: ["एस्ते."]
+  - osis: Job
+    texts: ["ईयो.", "इय्योब"]
+  - osis: Prov
+    texts: ["नीति."]
+  - osis: Eccl
+    texts: ["उप."]
+  - osis: Song
+    texts: ["गीत."]
+  - osis: Isa
+    texts: ["यश.", "यशायाह"]
+  - osis: Jer
+    texts: ["यिर्म.", "यिर्मयाह"]
+  - osis: Lam
+    texts: ["विला."]
+  - osis: Ezek
+    texts: ["यहे."]
+  - osis: Dan
+    texts: ["दानि."]
+  - osis: Hos
+    texts: ["होशे."]
+  - osis: Joel
+    texts: ["योए."]
+  - osis: Amos
+    texts: ["आमो."]
+  - osis: Obad
+    texts: ["ओब.", "ओबद्याह"]
+  - osis: Nah
+    texts: ["नहू."]
+  - osis: Hab
+    texts: ["हब."]
+  - osis: Zeph
+    texts: ["सफ.", "सफन्याह"]
+  - osis: Hag
+    texts: ["हाग्ग."]
+  - osis: Mal
+    texts: ["मला."]
+  - osis: Matt
+    texts: ["मत्त."]
+  - osis: Acts
+    texts: ["प्रेषि.", "प्रेषितांचे कार्य", "प्रेषित"]
+  - osis: Rom
+    texts: ["रोम.", "रोमकरांना"]
+  - osis: Gal
+    texts: ["गल.", "गलतीकरांना", "गलातीकरांस"]
+  - osis: Eph
+    texts: ["इफि.", "इफिसकरांना"]
+  - osis: Phil
+    texts: ["फिलि.", "फिलिप्पैकरांना"]
+  - osis: Phlm
+    texts: ["फिले."]
+  - osis: Jas
+    texts: ["याको."]
+  - osis: 1John
+    texts: ["1 योहा."]
+  - osis: 2John
+    texts: ["2 योहा."]
+  - osis: 3John
+    texts: ["3 योहा."]
+  - osis: Jude
+    texts: ["यहू."]
+  - osis: Mic
+    texts: ["मीखाह"]
 translations:
   - ERV

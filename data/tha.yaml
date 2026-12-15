@@ -15,6 +15,8 @@ ordinals:
   - before:
       - "ที่ "
 books:
+  - osis: John
+    texts: ["โย​ฮัน"]
   - osis: Gen
     texts:
       - ปฐมกาล
@@ -173,6 +175,7 @@ books:
       - โยบ
   - osis: Ps
     texts:
+      - บทเพลงสรรเสริญ
       - เพลงสดุดี
       - สดุดี
       - สดด
@@ -499,6 +502,128 @@ books:
     texts:
       - 1 มัคคาบี
       - 1Macc
+  - osis: Gen
+    texts: ["หน​ังสือปฐมกาล", "เยเนซิศ"]
+  - osis: Exod
+    texts: ["หน​ังสืออพยพ", "เอ็ก​โซ​โด"]
+  - osis: Lev
+    texts: ["หน​ังสือเลวี​นิติ", "เลวีติ​โก"]
+  - osis: Deut
+    texts: ["หน​ังสือพระราชบัญญั​ติ", "พระบัญญัติ", "พระราชบัญญัติ"]
+  - osis: Judg
+    texts: ["ผู้​วินิจฉัย", "วินิจฉัย"]
+  - osis: 1Kgs
+    texts: ["1 พงศ์​กษัตริย์", "พงศาวดาร​กษัตริย์​ฉะ​บับ​ต้น"]
+  - osis: 2Kgs
+    texts: ["2 พงศ์​กษัตริย์", "พงศาวดาร​กษัตริย์​ฉะ​บับ​สอง"]
+  - osis: Eccl
+    texts: ["หน​ังสือปัญญาจารย์", "ท่าน​ผู้ประกาศ"]
+  - osis: Isa
+    texts: ["หน​ังสื​ออ​ิสยาห์", "ยะ​ซา​ยา"]
+  - osis: Ezek
+    texts: ["เอเสเคี​ยล", "ยะเอศเคล"]
+  - osis: Dan
+    texts: ["ดาเนี​ยล", "ดานิเอล"]
+  - osis: Mic
+    texts: ["มี​คาห์", "มี​คา"]
+  - osis: Hag
+    texts: ["ฮั​กก​ัย", "ฮา​ฆี"]
+  - osis: Zech
+    texts: ["เศคาริ​ยา", "ซะ​คา​ระ​ยา"]
+  - osis: Luke
+    texts: ["ลู​กา"]
+  - osis: Acts
+    texts: ["หน​ังสื​อก​ิจการ"]
+  - osis: Rom
+    texts: ["หน​ังสือโรม"]
+  - osis: Phil
+    texts: ["ฟี​ลิปปี", "ฟิ​ลิปปอย"]
+  - osis: 1Thess
+    texts: ["1 เธสะโลนิ​กา", "เธ​ซะโล​นิ​เก​ฉะบับ​ต้น"]
+  - osis: 2Thess
+    texts: ["2 เธสะโลนิ​กา", "เธ​ซะโล​นิ​เก​ฉะบับ​สอง"]
+  - osis: Phlm
+    texts: ["ฟี​เลโมน", "ฟิ​เลโมน"]
+  - osis: Heb
+    texts: ["ฮี​บรู", "เฮ็บ​ราย"]
+  - osis: Jude
+    texts: ["ยู​ดาส", "ยู​ดา", "ยูดาส"]
+  - osis: Rev
+    texts: ["หน​ังสือวิวรณ์"]
+  - osis: Neh
+    texts: ["เนหะมียาห์", "​นะ​เฮ​ม​ยา"]
+  - osis: Song
+    texts: ["บทเพลง_ไพเราะ", "เพลง​ไพเราะ​"]
+  - osis: Lam
+    texts: ["บทเพลง_ร้องทุกข์", "บทเพลง​ร้องทุกข์​"]
+  - osis: Obad
+    texts: ["โอบาดียาห์", "โอ​บัด​ยา"]
+  - osis: Num
+    texts: ["อาฤธโม"]
+  - osis: Josh
+    texts: ["ยะโฮซูอะ"]
+  - osis: Ruth
+    texts: ["ประวัติ​นาง​รูธ", "รูธ"]
+  - osis: 1Sam
+    texts: ["ซา​มูเอล​ฉะ​บับ​ต้น"]
+  - osis: 2Sam
+    texts: ["ซา​มูเอล​ฉะ​บับ​สอง"]
+  - osis: 1Chr
+    texts: ["โค​รนิ​กา​ฉะ​บับ​ต้น"]
+  - osis: 2Chr
+    texts: ["โค​รนิ​กา​ฉะ​บับ​สอง"]
+  - osis: Ezra
+    texts: ["​เอษ​รา"]
+  - osis: Esth
+    texts: ["เอศ​เธ​ระ"]
+  - osis: Jer
+    texts: ["ยิ​ระ​มะ​ยา"]
+  - osis: Hos
+    texts: ["​โฮ​เซ​อา"]
+  - osis: Amos
+    texts: ["อา​โม​ส"]
+  - osis: Jonah
+    texts: ["โย​นา"]
+  - osis: Nah
+    texts: ["นา​ฮูม"]
+  - osis: Hab
+    texts: ["ฮะ​บาฆูค"]
+  - osis: Zeph
+    texts: ["ซะ​ฟัน​ยา"]
+  - osis: Mal
+    texts: ["มาลา​คี"]
+  - osis: Matt
+    texts: ["มัดธาย"]
+  - osis: Mark
+    texts: ["มาระ​โก"]
+  - osis: 1Cor
+    texts: ["โก​รินโธ​ฉะบับ​ต้น"]
+  - osis: 2Cor
+    texts: ["โก​ริน​โธ​ฉะบับ​ที่​สอง"]
+  - osis: Gal
+    texts: ["ฆะ​ลา​เตีย"]
+  - osis: Eph
+    texts: ["เอเฟ​โซ"]
+  - osis: Col
+    texts: ["โกโล​ซาย"]
+  - osis: 1Tim
+    texts: ["ติ​โม​เธียว​ฉะบับ​ต้น"]
+  - osis: 2Tim
+    texts: ["ติ​โม​เธียว​ฉะบับ​สอง"]
+  - osis: Titus
+    texts: ["ติ​โต"]
+  - osis: Jas
+    texts: ["ยา​โก​โบ"]
+  - osis: 1Pet
+    texts: ["เป​โตร​ฉะบับ​ต้น"]
+  - osis: 2Pet
+    texts: ["เป​โตร​ฉะบับ​สอง"]
+  - osis: 1John
+    texts: ["โย​ฮัน​ฉะบับ​ต้น"]
+  - osis: 2John
+    texts: ["โย​ฮัน​ฉะบับ​สอง"]
+  - osis: 3John
+    texts: ["โย​ฮัน​ฉะบับ​สาม"]
 translations:
   - NCV
   - ERV

@@ -95,3 +95,7 @@ default:
   Titus:
     long: Tito
     short: Tit
+translations:
+  kwere:
+    Col:
+      long: waKolosayi

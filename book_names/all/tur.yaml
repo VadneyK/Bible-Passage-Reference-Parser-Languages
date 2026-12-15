@@ -1,3 +1,9 @@
+- osis: John
+  texts:
+    - Йуханна
+- osis: Matt
+  texts:
+    - Metta
 - osis: Gen
   texts:
     - Yaratİlİş
@@ -9,9 +15,6 @@
     - Yaratılİş
     - Yaratıliş
     - Yaratılış
-    - Tesnİye
-    - Tesniye
-    - Tesnıye
     - Tekvİn
     - Tekvin
     - Tekvın
@@ -283,6 +286,9 @@
     - PrMan
 - osis: Deut
   texts:
+    - Tesnİye
+    - Tesniye
+    - Tesnıye
     - Yasa'nİn Tekrarİ
     - Yasa'nİn Tekrari
     - Yasa'nİn Tekrarı
@@ -603,6 +609,8 @@
     - Job
 - osis: Ps
   texts:
+    - Мезмур
+    - Мезмурлар
     - Mezmurlar
     - Mezmur
     - Mez
@@ -797,6 +805,7 @@
 - osis: Hos
   texts:
     - Hosea
+    - Hoşea
     - Hos
     - Hoş
 - osis: Joel
@@ -2642,3 +2651,236 @@
     - 1. Makabeler
     - 1 Makabeler
     - 1Macc
+- osis: Judg
+  texts:
+    - Hâkimler
+    - Хякимлер
+- osis: 1Kgs
+  texts:
+    - I. Kırallar
+    - 1.Краллар
+- osis: 2Kgs
+  texts:
+    - II. Kırallar
+    - 2.Краллар
+- osis: Job
+  texts:
+    - Eyub
+    - Ейюп
+    - İyov
+- osis: Song
+  texts:
+    - Neşideler Neşidesi
+    - Езгилер Езгиси
+    - Solomon'un Ezgisi
+- osis: Isa
+  texts:
+    - İşaya
+    - Йешая
+- osis: Lam
+  texts:
+    - Yeremyanın Mersiyeleri
+    - Аътлар
+- osis: Obad
+  texts:
+    - Obadya
+    - Овадя
+- osis: Zeph
+  texts:
+    - Tsefanya
+    - Сефаня
+- osis: Hag
+  texts:
+    - Haggay
+    - Хагай
+- osis: Zech
+  texts:
+    - Zekarya
+    - Зекерия
+- osis: Acts
+  texts:
+    - Resullerin İşleri
+    - Елчилерин Ишлери
+    - Habercilerin İşleri
+- osis: Rom
+  texts:
+    - Romalılara
+    - Ромалълар
+- osis: 1Cor
+  texts:
+    - I. Korintoslulara
+    - 1.Коринтлилер
+- osis: 2Cor
+  texts:
+    - II. Korintoslulara
+    - 2.Коринтлилер
+- osis: Gal
+  texts:
+    - Galatyalılara
+    - Галатйалълар
+- osis: Eph
+  texts:
+    - Efesoslulara
+    - Ефеслилер
+    - Efesoslular
+- osis: Phil
+  texts:
+    - Filipililere
+    - Филипилилер
+- osis: Col
+  texts:
+    - Koloselilere
+    - Колоселилер
+- osis: 1Thess
+  texts:
+    - I. Selâniklilere
+    - 1. Селаниклилер
+- osis: 2Thess
+  texts:
+    - II. Selâniklilere
+    - 2.Селаниклилер
+- osis: 1Tim
+  texts:
+    - I. Timoteosa
+    - 1.Тимотеос
+- osis: 2Tim
+  texts:
+    - II. Timoteosa
+    - 2.Тимотеос
+- osis: Titus
+  texts:
+    - Titusa
+    - Титус
+- osis: Phlm
+  texts:
+    - Filimona
+    - Филимон
+    - Filemon
+- osis: Heb
+  texts:
+    - İbranilere
+    - Ибранилер
+- osis: Jas
+  texts:
+    - Yakub
+    - Йакуп
+    - Yakov
+- osis: Gen
+  texts:
+    - Яратълъш
+- osis: Exod
+  texts:
+    - Мъсър'дан Чъкъш
+- osis: Lev
+  texts:
+    - Левилилер
+- osis: Num
+  texts:
+    - Чьолде Сайъм
+- osis: Deut
+  texts:
+    - Яса'нън Текраръ
+- osis: Josh
+  texts:
+    - Йешу
+- osis: Ruth
+  texts:
+    - Рут
+- osis: 1Sam
+  texts:
+    - 1.Самуел
+- osis: 2Sam
+  texts:
+    - 2.Самуел
+- osis: 1Chr
+  texts:
+    - 1.Тарихлер
+- osis: 2Chr
+  texts:
+    - 2.Тарихлер
+- osis: Ezra
+  texts:
+    - Езра
+- osis: Neh
+  texts:
+    - Нехемя
+- osis: Esth
+  texts:
+    - Естер
+- osis: Prov
+  texts:
+    - Сюлейман'ън Ьоздейишлери
+    - Özdeyişler
+- osis: Eccl
+  texts:
+    - Ваиз
+- osis: Jer
+  texts:
+    - Йеремя
+- osis: Ezek
+  texts:
+    - Хезекиел
+- osis: Dan
+  texts:
+    - Даниел
+- osis: Hos
+  texts:
+    - Хошеа
+- osis: Joel
+  texts:
+    - Йоел
+- osis: Amos
+  texts:
+    - Амос
+- osis: Jonah
+  texts:
+    - Йунус
+- osis: Mic
+  texts:
+    - Мика
+- osis: Nah
+  texts:
+    - Нахум
+- osis: Hab
+  texts:
+    - Хабаккук
+- osis: Mal
+  texts:
+    - Малаки
+- osis: Matt
+  texts:
+    - Матта
+- osis: Mark
+  texts:
+    - Маркос
+- osis: Luke
+  texts:
+    - Лука
+- osis: 1Pet
+  texts:
+    - 1.Петрус
+- osis: 2Pet
+  texts:
+    - 2.Петрус
+- osis: 1John
+  texts:
+    - 1.Йуханна
+- osis: 2John
+  texts:
+    - 2.Йуханна
+- osis: 3John
+  texts:
+    - 3.Йуханна
+- osis: Jude
+  texts:
+    - Йахуда
+- osis: Rev
+  texts:
+    - Вахий
+- osis: 2Esd
+  texts:
+    - 4. Ezra
+    - 4.Ezra
+- osis: GkEsth
+  texts:
+    - Ester (Grekçe)

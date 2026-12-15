@@ -502,12 +502,16 @@
 - osis: 1John
   texts:
     - Johannes' Første Brev
+    - Johannes' 1 Brev
+    - Johannes' 1. Brev
     - 1 Johannes
     - 1John
     - 1 Joh
 - osis: 2John
   texts:
     - Johannes' Andet Brev
+    - Johannes' 2 Brev
+    - Johannes' 2. Brev
     - Andet Johannesbrev
     - 2 Johannes
     - 2John
@@ -515,6 +519,8 @@
 - osis: 3John
   texts:
     - Johannes' Tredje Brev
+    - Johannes' 3 Brev
+    - Johannes' 3. Brev
     - 3 Johannes
     - 3John
     - 3 Joh
@@ -609,6 +615,8 @@
 - osis: 2Cor
   texts:
     - Paulus' Andet Brev til Korintherne
+    - Paulus' 2 Brev til Korintherne
+    - Paulus' 2. Brev til Korintherne
     - Andet Korintherbrev
     - 2 Korinterne
     - 2 Kor
@@ -616,6 +624,8 @@
 - osis: 1Cor
   texts:
     - Paulus' Første Brev til Korintherne
+    - Paulus' 1 Brev til Korintherne
+    - Paulus' 1. Brev til Korintherne
     - 1 Korinterne
     - 1 Kor
     - 1Cor
@@ -678,6 +688,8 @@
 - osis: 2Thess
   texts:
     - Paulus' Andet Brev til Thessalonikerne
+    - Paulus' 2 Brev til Thessalonikerne
+    - Paulus' 2. Brev til Thessalonikerne
     - Andet Thessalonikerbrev
     - 2 Thessalonikerbrev
     - 2 Thess
@@ -685,6 +697,8 @@
 - osis: 1Thess
   texts:
     - Paulus' Første Brev til Thessalonikerne
+    - Paulus' 1 Brev til Thessalonikerne
+    - Paulus' 1. Brev til Thessalonikerne
     - 1 Thessalonikerbrev
     - 1 Thess
     - 1Thess
@@ -727,6 +741,8 @@
 - osis: 2Tim
   texts:
     - Paulus' Andet Brev til Timotheus
+    - Paulus' 2 Brev til Timotheus
+    - Paulus' 2. Brev til Timotheus
     - Andet Timotheusbrev
     - 2 Timoteus
     - 2 Tim
@@ -734,6 +750,8 @@
 - osis: 1Tim
   texts:
     - Paulus' Første Brev til Timotheus
+    - Paulus' 1 Brev til Timotheus
+    - Paulus' 1. Brev til Timotheus
     - 1 Timoteus
     - 1 Tim
     - 1Tim
@@ -796,6 +814,8 @@
 - osis: 2Pet
   texts:
     - Peters Andet Brev
+    - Peters 2 Brev
+    - Peters 2. Brev
     - Andet Petersbrev
     - 2 Peter
     - 2 Pet
@@ -803,6 +823,8 @@
 - osis: 1Pet
   texts:
     - Peters Første Brev
+    - Peters 1 Brev
+    - Peters 1. Brev
     - 1 Peter
     - 1 Pet
     - 1Pet
@@ -892,3 +914,51 @@
     - 1 Makkabæerbog
     - 1 Makk
     - 1Macc
+- osis: Neh
+  texts:
+    - Nehemiasʼ Bog
+    - Nehemias' Bog
+- osis: Isa
+  texts:
+    - Esajasʼ Bog
+- osis: Jer
+  texts:
+    - Jeremiasʼ Bog
+- osis: Hos
+  texts:
+    - Hoseasʼ Bog
+    - Hoseas' Bog
+- osis: Amos
+  texts:
+    - Amosʼ Bog
+- osis: Obad
+  texts:
+    - Obadiasʼ Bog
+- osis: Jonah
+  texts:
+    - Jonasʼ Bog
+- osis: Zeph
+  texts:
+    - Zefaniasʼ Bog
+- osis: Zech
+  texts:
+    - Zakariasʼ Bog
+- osis: Mal
+  texts:
+    - Malakiasʼ Bog
+    - Malakias' Bog
+- osis: 1John
+  texts:
+    - 1. Johannesʼ Brev
+- osis: 2John
+  texts:
+    - 2. Johannesʼ Brev
+- osis: 3John
+  texts:
+    - 3. Johannesʼ Brev
+- osis: Jude
+  texts:
+    - Judasʼ brev
+- osis: Rev
+  texts:
+    - Johannesʼ Åbenbaring

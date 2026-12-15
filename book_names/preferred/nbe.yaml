@@ -15,7 +15,7 @@ default:
     long: 1 Peter
     short: 1 Pet
   1Sam:
-    long: 1 Samuel toc2 1 Samuel
+    long: 1 Samuel
     short: 1 Sam
   1Thess:
     long: 1 Thessaloni
@@ -39,7 +39,7 @@ default:
     long: 2 Peter
     short: 2 Pet
   2Sam:
-    long: 2 Samuel toc2 2 Samuel
+    long: 2 Samuel
     short: 2 Sam
   2Thess:
     long: 2 Thessaloni
@@ -123,13 +123,13 @@ default:
     long: Jona
     short: Jon
   Josh:
-    long: Joshua toc2 Joshua
+    long: Joshua
     short: Jos
   Jude:
     long: Juda
     short: Jud
   Judg:
-    long: Kahpalan toc2 Kahpalan
+    long: Kahpalan
     short: Kahp
   Lam:
     long: Yoongeshon
@@ -183,7 +183,7 @@ default:
     long: Rome
     short: Rom
   Ruth:
-    long: Ruth toc2 Ruth
+    long: Ruth
     short: Ruth
   Song:
     long: Solomon Hem

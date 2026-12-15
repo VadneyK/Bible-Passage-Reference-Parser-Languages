@@ -249,9 +249,15 @@
 - osis: Dan
   texts:
     - Daniel
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester (versió grega)
 - osis: Esth
   texts:
     - Ester
+- osis: Ps
+  texts:
+    - Salm
+- osis: EpJer
+  texts:
+    - Carta de Jeremies

@@ -545,11 +545,11 @@
   texts:
     - Daniel Greek
     - Tani
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esther Greek
 - osis:
     - Ezra
-    - EsthGr
+    - GkEsth
   texts:
     - Ese

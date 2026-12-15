@@ -253,7 +253,7 @@
 - osis: Dan
   texts:
     - Taniele
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Eseta (Greece)
     - Eseta(greece)
@@ -261,3 +261,9 @@
   texts:
     - Eseta (Hebereo)
     - Eseta
+- osis: PrAzar
+  texts:
+    - Taniele 2 (PrAzar)
+- osis: SgThree
+  texts:
+    - Taniele 2 (SgThree)

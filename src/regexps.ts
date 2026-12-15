@@ -16,7 +16,7 @@ type ReplaceSpacesWith = { regexp: string; replacement: string } | null;
 const spacePlaceholder = "\u0000";
 const escapeRegex = (value: string): string => value.replace(/[\\^$.*+?()[\]{}|]/g, "\\$&");
 
-function expandNormalizedStrings(strings: string[], normalize: NormalizeMode): string[] {
+export function expandNormalizedStrings(strings: string[], normalize: NormalizeMode): string[] {
 	if (normalize === "none") return strings;
 	const out = new Set<string>();
 	for (const str of strings) {
@@ -215,6 +215,39 @@ function applyTrailingDotsMode(items: VariableItem[], mode: TrailingDotsMode): V
 	});
 }
 
+// Keep the original alternative order while sharing identical trailing
+// conditions. Repeating a Unicode boundary per spelling is costly in V8.
+function groupAlternatives(items: VariableItem[], normalize: NormalizeMode, spaces: ReplaceSpacesWith): string[] {
+	const parts: string[] = [];
+	let suffix = "";
+	let literals: string[] = [];
+	const flush = () => {
+		if (!literals.length) return;
+		const group = literals.length === 1 ? literals[0] : `(?:${literals.join("|")})`;
+		parts.push(group + suffix);
+		literals = [];
+	};
+	for (const item of items) {
+		const after = item.regexp_after ?? "";
+		if (item.regexp || after !== suffix) flush();
+		if (item.regexp) {
+			parts.push(item.regexp + after);
+			continue;
+		}
+		suffix = after;
+		const mode = item.normalize === "none" ? "none" : normalize;
+		const texts = expandNormalizedStrings([item.text ?? ""], mode);
+		for (const text of applyReplaceSpaces(texts, spaces)) {
+			// Only factor Unicode guards. Preserve the original spelling of
+			// other patterns, including suffixes that can be quantifiers.
+			if (after.includes("\\p{")) literals.push(escapeRegex(text));
+			else parts.push(escapeRegex(text) + after);
+		}
+	}
+	flush();
+	return parts;
+}
+
 export function buildVariablePattern(
 	variable: string[] | VariableItem[],
 	normalize: NormalizeMode = "combining_characters",
@@ -230,12 +263,7 @@ export function buildVariablePattern(
 		const content = item.regexp as string;
 		return item.regexp_after ? `${content}${item.regexp_after}` : content;
 	});
-	const textItemsWithRegexpAfter = complexItems.filter(item => item.text && !item.regexp && item.regexp_after).flatMap(item => {
-		const mode = item.normalize === "none" ? "none" : normalize;
-		const texts = applyReplaceSpaces(expandNormalizedStrings([item.text as string], mode), replaceSpacesWith);
-		return texts.map(text => `${escapeRegex(text)}${item.regexp_after}`);
-	});
-	
+	const textItemsWithRegexpAfter = groupAlternatives(complexItems.filter(item => item.text && !item.regexp && item.regexp_after), normalize, replaceSpacesWith);
 	let pattern: string;
 	const allParts = [];
 	
@@ -317,19 +345,7 @@ export function buildVariablePatternsForRegexp(
 	}
 	
 	// Different regexp_after values - build alternation pattern manually
-	const parts = complexItems.flatMap(item => {
-		if (item.regexp) {
-			const content = item.regexp;
-			return item.regexp_after ? [`${content}${item.regexp_after}`] : [content];
-		}
-		const mode = item.normalize === "none" ? "none" : normalize;
-		const texts = applyReplaceSpaces(expandNormalizedStrings([item.text || ""], mode), replaceSpacesWith);
-		return texts.map(text => {
-			const content = escapeRegex(text);
-			return item.regexp_after ? `${content}${item.regexp_after}` : content;
-		});
-	});
-	
+	const parts = groupAlternatives(complexItems, normalize, replaceSpacesWith);
 	if (parts.length === 1) {
 		return normalizePattern(parts[0], replaceSpacesWith);
 	}

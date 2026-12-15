@@ -157,16 +157,6 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Neh(?:emia)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["AddEsth"],
-            testament: "a",
-            regexp: /(?:^|(?<=[^\p{L}]))(Esta(?:,\s*kod\s*weche\s*moko\s*momedie|-kod))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
-          },
-          {
-            osis: ["Esth"],
-            testament: "o",
-            regexp: /(?:^|(?<=[^\p{L}]))(Esta?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
-          },
-          {
             osis: ["Job"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}]))(Ayub?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
@@ -471,6 +461,21 @@ var bcv_regexps = class {
             osis: ["2Macc"],
             testament: "a",
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(2\.?\s*Jo-Makabayo)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["AddEsth"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esta-kod)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["AddEsth", "GkEsth"],
+            testament: "a",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esta,\s*kod\s*weche\s*moko\s*momedie)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Esth"],
+            testament: "o",
+            regexp: /(?:^|(?<=[^\p{L}]))(Esta?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

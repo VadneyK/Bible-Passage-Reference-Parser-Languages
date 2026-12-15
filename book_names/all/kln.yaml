@@ -223,19 +223,6 @@
     - Luk
 - osis: 1John
   texts:
-    - Johana 1
-    - 1Jhn
-- osis: 2John
-  texts:
-    - Johana 2
-    - 2Jhn
-- osis: 3John
-  texts:
-    - 3 Johana
-    - Johana 3
-    - 3Jhn
-- osis: 1John
-  texts:
     - 1 Johana
     - 1. Johana
 - osis: 2John
@@ -385,12 +372,31 @@
 - osis: 2Macc
   texts:
     - 2Mak
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Estag
+- osis: 1John
+  texts:
+    - 1Jhn
+- osis: 2John
+  texts:
+    - 2Jhn
+- osis: 3John
+  texts:
+    - 3 Johana
+    - 3Jhn
+- osis: 1John
+  texts:
+    - Johana 1
+- osis: 2John
+  texts:
+    - Johana 2
+- osis: 3John
+  texts:
+    - Johana 3
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Esta
 - osis:

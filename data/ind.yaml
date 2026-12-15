@@ -658,6 +658,76 @@ books:
       - 1 Mak
       - 1Macc
       - I Mak
+  - osis: Joel
+    texts: ["Y\"oel", "Kitab Nabi Yoel"]
+  - osis: Gen
+    texts: ["Kitab Kejadian"]
+  - osis: Exod
+    texts: ["Kitab Keluaran"]
+  - osis: Num
+    texts: ["Kitab Bilangan"]
+  - osis: Deut
+    texts: ["Kitab Ulangan"]
+  - osis: Josh
+    texts: ["Kitab Yusak"]
+  - osis: Judg
+    texts: ["Kitab Hakim-Hakim"]
+  - osis: Ruth
+    texts: ["Kitab Rut"]
+  - osis: 1Sam
+    texts: ["Kitab Semuel Yang Pertama"]
+  - osis: 2Sam
+    texts: ["Kitab Semuel Yang Kedua"]
+  - osis: 1Kgs
+    texts: ["Kitab Raja-Raja Yang Pertama"]
+  - osis: 2Kgs
+    texts: ["Kitab Raja-Raja Yang Kedua"]
+  - osis: 1Chr
+    texts: ["Kitab Tawarikh Yang Pertama"]
+  - osis: 2Chr
+    texts: ["Kitab Tawarikh Yang Kedua"]
+  - osis: Ezra
+    texts: ["Kitab Ezra"]
+  - osis: Neh
+    texts: ["Kitab Nehemya"]
+  - osis: Esth
+    texts: ["Kitab Ester"]
+  - osis: Job
+    texts: ["Kitab Ayub"]
+  - osis: Eccl
+    texts: ["Kitab Alkhatib"]
+  - osis: Isa
+    texts: ["Kitab Nabi Yesaya"]
+  - osis: Jer
+    texts: ["Kitab Nabi Yermia"]
+  - osis: Lam
+    texts: ["Kitab Nudub Yermia"]
+  - osis: Ezek
+    texts: ["Kitab Nabi Yehezkiel"]
+  - osis: Dan
+    texts: ["Kitab Nabi Daniel"]
+  - osis: Hos
+    texts: ["Kitab Nabi Hosea"]
+  - osis: Amos
+    texts: ["Kitab Nabi Amos"]
+  - osis: Obad
+    texts: ["Kitab Nabi Obaja"]
+  - osis: Jonah
+    texts: ["Kitab Nabi Yunus"]
+  - osis: Mic
+    texts: ["Kitab Nabi Mikha"]
+  - osis: Nah
+    texts: ["Kitab Nabi Nahum"]
+  - osis: Hab
+    texts: ["Kitab Nabi Habakuk"]
+  - osis: Zeph
+    texts: ["Kitab Nabi Zefanya"]
+  - osis: Hag
+    texts: ["Kitab Nabi Hajai"]
+  - osis: Zech
+    texts: ["Kitab Nabi Zakharia"]
+  - osis: Mal
+    texts: ["Kitab Nabi Maleakhi"]
 translations:
   - AMD
   - TSI

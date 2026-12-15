@@ -1,22 +1,22 @@
 variables:
   first: &first
     - "1"
-    - Bi̇ri̇nci̇
+    - Birinci
   second: &second
     - "2"
-    - İki̇nci̇
+    - İkinci
 books:
   - osis: Gen
     texts:
-      - Yaradiliş
+      - Yaradılış
       - Yar.
   - osis: Exod
     texts:
-      - Çixiş
+      - Çıxış
       - Çıx.
   - osis: Lev
     texts:
-      - Levi̇li̇lər
+      - Levililər
       - Lev.
   - osis: Num
     texts:
@@ -24,21 +24,21 @@ books:
       - Say.
   - osis: Lam
     texts:
-      - Mərsi̇yələr
+      - Mərsiyələr
       - Mərs.
   - osis: Rev
     texts:
       - Vəhy
   - osis: Deut
     texts:
-      - Qanunun Təkrari
+      - Qanunun Təkrarı
       - Qanun.
   - osis: Josh
     texts:
       - Yeşua
   - osis: Judg
     texts:
-      - Haki̇mlər
+      - Hakimlər
       - Hak.
   - osis: Ruth
     texts:
@@ -108,15 +108,14 @@ books:
       - Zəb.
   - osis: Prov
     texts:
-      - Süleymanin Məsəlləri̇
+      - Süleymanın Məsəlləri
       - Sül.
   - osis: Eccl
     texts:
-      - Vai̇z
       - Vaiz
   - osis: Song
     texts:
-      - Nəğmələr Nəğməsi̇
+      - Nəğmələr Nəğməsi
       - Nəğ.
   - osis: Jer
     texts:
@@ -128,7 +127,7 @@ books:
       - Yez.
   - osis: Dan
     texts:
-      - Dani̇el
+      - Daniel
       - Dan.
   - osis: Hos
     texts:
@@ -141,7 +140,7 @@ books:
       - Amos
   - osis: Obad
     texts:
-      - Avdi̇ya
+      - Avdiya
       - Avd.
   - osis: Jonah
     texts:
@@ -149,7 +148,7 @@ books:
       - Yun.
   - osis: Mic
     texts:
-      - Mi̇keya
+      - Mikeya
       - Mik.
   - osis: Nah
     texts:
@@ -169,11 +168,11 @@ books:
       - Haq.
   - osis: Zech
     texts:
-      - Zəkəri̇yyə
+      - Zəkəriyyə
       - Zək.
   - osis: Mal
     texts:
-      - Malaki̇
+      - Malaki
       - Mal.
   - osis: Matt
     texts:
@@ -208,11 +207,11 @@ books:
       - Yəh.
   - osis: Acts
     texts:
-      - Həvari̇ləri̇n İşləri̇
+      - Həvarilərin İşləri
       - Həv.
   - osis: Rom
     texts:
-      - Romalilara
+      - Romalılara
       - Rom.
   - osis:
       - osis: 1Cor
@@ -220,7 +219,7 @@ books:
       - osis: 2Cor
         before: *second
     texts:
-      - Kori̇nfli̇lərə
+      - Korinflilərə
   - osis: 1Cor
     texts:
       - 1Kor.
@@ -229,19 +228,19 @@ books:
       - 2Kor.
   - osis: Col
     texts:
-      - Kolosseli̇lərə
+      - Kolosselilərə
       - Kol.
   - osis: Gal
     texts:
-      - Qalati̇yalilara
+      - Qalatiyalılara
       - Qal.
   - osis: Eph
     texts:
-      - Efesli̇lərə
+      - Efeslilərə
       - Ef.
   - osis: Phil
     texts:
-      - Fi̇li̇pi̇li̇lərə
+      - Filipililərə
       - Flp.
   - osis:
       - osis: 1Thess
@@ -249,7 +248,7 @@ books:
       - osis: 2Thess
         before: *second
     texts:
-      - Saloni̇kli̇lərə
+      - Saloniklilərə
   - osis: 1Thess
     texts:
       - 1Sal.
@@ -262,7 +261,7 @@ books:
       - osis: 2Tim
         before: *second
     texts:
-      - Ti̇moteyə
+      - Timoteyə
   - osis: 1Tim
     texts:
       - 1Tim.
@@ -271,15 +270,14 @@ books:
       - 2Tim.
   - osis: Titus
     texts:
-      - Ti̇tə
       - Titə
   - osis: Phlm
     texts:
-      - Fi̇li̇mona
+      - Filimona
       - Flm.
   - osis: Heb
     texts:
-      - İbrani̇lərə
+      - İbranilərə
       - İbr.
   - osis: Jas
     texts:

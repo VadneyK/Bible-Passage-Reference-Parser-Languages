@@ -268,16 +268,6 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))((?:Ivangeli\s*ka‐Luke|uLuka|Luk[ae]))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["2John"],
-            testament: "n",
-            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(Ka(?:yohane\s*II|Yohane\s*2))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
-          },
-          {
-            osis: ["3John"],
-            testament: "n",
-            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))((?:Eyesitatu\s*incwadi\s*ka‐Johane|Ka(?:yohane\s*III|Yohane\s*3)|III\.\s*Johane|3\s*Kayohane|3\s*Yoh))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
-          },
-          {
             osis: ["1John"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))((?:Eyokuqala(?:\.\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh)|\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh))|I\.\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh)|1(?:\.\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh)|\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh))))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
@@ -288,9 +278,9 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))((?:Eyesibini(?:\.\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh)|\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh))|II\.\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh)|2(?:\.\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh)|\s*(?:incwadi\s*ka‐Johane|(?:Kay|J)ohane|Yoh))))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["1John"],
+            osis: ["3John"],
             testament: "n",
-            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(Ka(?:Yohane\s*1|yohane\s*I))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))((?:Eyesitatu\s*incwadi\s*ka‐Johane|Kayohane\s*III|III\.\s*Johane|3\s*Kayohane|3\s*Yoh))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
             osis: ["John"],
@@ -431,6 +421,37 @@ var bcv_regexps = class {
             osis: ["Jude"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))((?:Incwadi\s*ka‐Jude|Eka[JY]uda|Jud[ae]))(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["Ps"],
+            testament: "oa",
+            testament_books: { Ps: "oa" },
+            regexp: /(?:^|(?<=[^\p{L}]))(INdumiso)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["1John"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(Kayohane\s*I)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["2John"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(Kayohane\s*II)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["1John"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(KaYohane\s*1)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["2John"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(KaYohane\s*2)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["3John"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}\p{N}])(?<!\d:(?=\d)))(KaYohane\s*3)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           }
         ];
   }

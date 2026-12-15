@@ -367,9 +367,18 @@
   texts:
     - Daniel
     - Dan
+- osis: GkEsth
+  texts:
+    - Ester (LXX)
+- osis: PrAzar
+  texts:
+    - Doa Azarya
+- osis: SgThree
+  texts:
+    - Lagu Pujian Ketiga-tiga Orang Pemuda
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Ester
     - Est

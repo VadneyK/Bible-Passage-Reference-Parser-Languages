@@ -226,9 +226,15 @@
 - osis: AddDan
   texts:
     - Îvoya
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esita Ngi
 - osis: Esth
   texts:
     - Esita
+- osis: PrAzar
+  texts:
+    - Îvoya rîa Azaria
+- osis: SgThree
+  texts:
+    - Îvoya (SgThree)

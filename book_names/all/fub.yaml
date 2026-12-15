@@ -502,7 +502,7 @@
     - Daniyel
     - دَنْ
     - Dan
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Asta yunaniŋkeere
     - Asyu
@@ -512,3 +512,9 @@
     - عَسْتْ
     - Asta
     - Ast
+- osis: PrAzar
+  texts:
+    - Daniyel yunaniŋkeere (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniyel yunaniŋkeere (SgThree)

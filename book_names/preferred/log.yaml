@@ -80,3 +80,12 @@ default:
   Titus:
     long: Títò
     short: Tit
+translations:
+  log:
+    Mark:
+      long: Márokò
+    Matt:
+      long: Màtáyò
+  log-1924-1927:
+    Mark:
+      short: Marako

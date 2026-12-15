@@ -390,7 +390,7 @@
     - Daniel
     - Dan.
     - Dn
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Est (gr)
 - osis: Esth
@@ -398,3 +398,6 @@
     - Ester
     - Est.
     - Est
+- osis: Ps
+  texts:
+    - Salmo

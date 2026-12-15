@@ -1,3 +1,6 @@
+- osis: John
+  texts:
+    - Yohana
 - osis: Gen
   texts:
     - Bilowgii
@@ -196,6 +199,7 @@
     - Job
 - osis: Ps
   texts:
+    - Sabuurrada
     - Sabuurradii
     - Sabuur
     - Sab
@@ -588,3 +592,12 @@
     - Joel
   texts:
     - Yoo
+- osis: 1Chr
+  texts:
+    - Taariikhda Kowaad
+- osis: Mark
+  texts:
+    - Marko
+- osis: Acts
+  texts:
+    - Falimaha

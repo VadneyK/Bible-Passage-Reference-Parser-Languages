@@ -307,10 +307,16 @@
 - osis: DanGr
   texts:
     - Daniyɛli, girɛkikan na
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ɛst gir
 - osis: Esth
   texts:
     - Ɛsitɛri
     - Ɛst
+- osis: PrAzar
+  texts:
+    - Daniyɛli, girɛkikan na (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniyɛli, girɛkikan na (SgThree)

@@ -12,6 +12,7 @@
     - Fit
 - osis: Lev
   texts:
+    - Littafin Firistoci
     - ڢِرِسْتُواْثِے
     - Firistoci
     - لِـ ڢِرْ
@@ -19,6 +20,7 @@
     - Fir
 - osis: Num
   texts:
+    - Littafin Kidaya
     - لِـ ڧِدْ
     - ڧِدَايَ
     - Ƙidaya
@@ -29,17 +31,20 @@
     - مَكُواْكِ
     - مَكُواْ
     - Makoki
+    - Makoƙi
     - Mak
 - osis: Rev
   texts:
     - رُعُيَرْ دَ عَكَيِ وَ يَحْيَى
     - Ruʼuya ta Yohanna
+    - Wahayin Yahaya
     - رُعُيَ
     - R Yoh
     - W.Yah
 - osis: Deut
   texts:
     - مَيْمَيْتَاوَرْ شَرِيعَ
+    - Maimaitawar Shari'a
     - Maimaitawar Shariʼa
     - مَيْ شَـ
     - M Sh
@@ -47,12 +52,14 @@
 - osis: Josh
   texts:
     - يُواْشُوَ
+    - Joshuwa
     - Yoshuwa
     - يُواشْ
     - Josh
     - Yosh
 - osis: Judg
   texts:
+    - Littafin Mahukunta
     - أَلْڧَلَيْ
     - Mahukunta
     - أَلْڧَ
@@ -71,17 +78,21 @@
 - osis: 1Sam
   texts:
     - 1 سَمَٰعِيلَ
+    - 1 Sama'ila
     - 1 Samaʼila
     - 1 سَمْ
     - 1. سَمَٰعِيلَ
+    - 1. Sama'ila
     - 1. Samaʼila
     - 1. سَمْ
 - osis: 2Sam
   texts:
     - 2 سَمَٰعِيلَ
+    - 2 Sama'ila
     - 2 Samaʼila
     - 2 سَمْ
     - 2. سَمَٰعِيلَ
+    - 2. Sama'ila
     - 2. Samaʼila
     - 2. سَمْ
 - osis: 1Sam
@@ -203,6 +214,7 @@
     - Dan
 - osis: Hos
   texts:
+    - Yusha'u
     - يُوشَعُ
     - Hosiya
     - يُوشْ
@@ -228,6 +240,7 @@
   texts:
     - يُونُسَ
     - Yunana
+    - Yunusa
     - يُونْ
     - Yun
 - osis: Mic
@@ -245,10 +258,12 @@
   texts:
     - حَبَكُّكْ
     - Habakkuk
+    - Habakuk
     - حَبـ
     - Hab
 - osis: Zeph
   texts:
+    - Zafaniya
     - Zefaniya
     - زَڢَنِيَ
     - زَڢـ
@@ -269,12 +284,14 @@
 - osis: Mal
   texts:
     - مَلَكَيْ
+    - Malakai
     - Malaki
     - مَلْ
     - Mal
 - osis: Matt
   texts:
     - Mattiyu
+    - Matiyu
     - مَتِيُ
     - مَتْ
     - Mat
@@ -302,6 +319,7 @@
   texts:
     - 3 Yohanna
     - 3 يَحْيَى
+    - 3 Yahaya
     - 3 يَحـ
     - 3Yah
     - 3Yoh
@@ -309,22 +327,27 @@
   texts:
     - 1 Yohanna
     - 1 يَحْيَى
+    - 1 Yahaya
     - 1 يَحـ
     - 1. Yohanna
     - 1. يَحْيَى
+    - 1. Yahaya
     - 1. يَحـ
 - osis: 2John
   texts:
     - 2 Yohanna
     - 2 يَحْيَى
+    - 2 Yahaya
     - 2 يَحـ
     - 2. Yohanna
     - 2. يَحْيَى
+    - 2. Yahaya
     - 2. يَحـ
 - osis: John
   texts:
     - Yohanna
     - يَحْيَى
+    - Yahaya
     - يَحـ
     - Yoh
 - osis: Acts
@@ -343,17 +366,21 @@
 - osis: 1Cor
   texts:
     - 1 كُواْرِنْتِيَاوَا
+    - 1 Korantiyawa
     - 1 Korintiyawa
     - 1 كُوارْ
     - 1. كُواْرِنْتِيَاوَا
+    - 1. Korantiyawa
     - 1. Korintiyawa
     - 1. كُوارْ
 - osis: 2Cor
   texts:
     - 2 كُواْرِنْتِيَاوَا
+    - 2 Korantiyawa
     - 2 Korintiyawa
     - 2 كُوارْ
     - 2. كُواْرِنْتِيَاوَا
+    - 2. Korantiyawa
     - 2. Korintiyawa
     - 2. كُوارْ
 - osis: 1Cor
@@ -366,6 +393,7 @@
   texts:
     - كُواْلُواْسِيَاوَا
     - Kolossiyawa
+    - Kolosiyawa
     - كُوالْ
     - Kol
 - osis: Gal
@@ -384,23 +412,28 @@
   texts:
     - ڢِلِبِيَاوَا
     - Filibbiyawa
+    - Filibiyawa
     - ڢِلِبْ
     - Fili
 - osis: 1Thess
   texts:
     - 1 تَسَلُواْنِكَاوَا
     - 1 Tessalonikawa
+    - 1 Tasalonikawa
     - 1 تَسْ
     - 1. تَسَلُواْنِكَاوَا
     - 1. Tessalonikawa
+    - 1. Tasalonikawa
     - 1. تَسْ
 - osis: 2Thess
   texts:
     - 2 تَسَلُواْنِكَاوَا
     - 2 Tessalonikawa
+    - 2 Tasalonikawa
     - 2 تَسْ
     - 2. تَسَلُواْنِكَاوَا
     - 2. Tessalonikawa
+    - 2. Tasalonikawa
     - 2. تَسْ
 - osis: 1Thess
   texts:
@@ -442,17 +475,20 @@
   texts:
     - ڢِلِمُوانْ
     - Filemon
+    - Filiman
     - ڢِلْ
     - Flm
 - osis: Heb
   texts:
     - إِبْرَانِيَاوَا
     - Ibraniyawa
+    - Ibriniyawa
     - إِبْرَ
     - Ibr
 - osis: Jas
   texts:
     - يَعْڧُوبَ
+    - Yakubu
     - يَعْڧـ
     - Yaƙub
     - Yak
@@ -483,6 +519,7 @@
   texts:
     - يَهُودَ
     - Yahuda
+    - Yahuza
     - يَهُو
     - Yahu
 - osis:

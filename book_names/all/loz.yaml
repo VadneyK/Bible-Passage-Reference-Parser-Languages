@@ -326,7 +326,7 @@
 - osis: 2Macc
   texts:
     - Buka ya Bubeli ya Makabaeusi
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Dt. Estere
     - Dt. Est
@@ -334,6 +334,15 @@
   texts:
     - Estere
     - Est
+- osis: EpJer
+  texts:
+    - Liñolo la Jeremia
+- osis: PrAzar
+  texts:
+    - Daniele (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniele (SgThree)
 - osis:
     - Dan
     - DanGr

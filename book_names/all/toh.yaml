@@ -327,9 +327,12 @@
     - 2 Mak
     - 2. Makabhewu
     - 2. Mak
+- osis: GkEsth
+  texts:
+    - Esiteri (LXX)
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Esiteri
     - Est

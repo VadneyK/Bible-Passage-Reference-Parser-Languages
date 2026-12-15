@@ -539,6 +539,8 @@
     - Giovanni
 - osis: John
   texts:
+    - EVANGELO DI S. GIOVANNI
+    - Vangelo secondo Giovanni
     - John
     - Gv
 - osis: Acts
@@ -865,3 +867,124 @@
   texts:
     - Aggiunte a Ester
     - AddEsth
+- osis: 1Chr
+  texts:
+    - I Croniche
+    - Primo libro delle Cronache
+- osis: 2Chr
+  texts:
+    - II Croniche
+    - Secondo libro delle Cronache
+- osis: Matt
+  texts:
+    - Evangelo di S. Matteo
+    - Vangelo secondo Matteo
+- osis: Mark
+  texts:
+    - Evangelo di S. Marco
+    - Vangelo secondo Marco
+- osis: Luke
+  texts:
+    - Evangelo di S. Luca
+    - Vangelo secondo Luca
+- osis: Acts
+  texts:
+    - Fatti degli Apostoli
+- osis: Rom
+  texts:
+    - Epistola di S. Paolo a' Romani
+    - Epistole di S. Paolo ai Romani
+- osis: 1Cor
+  texts:
+    - Epistola di S. Paolo I a' Corinti
+- osis: 2Cor
+  texts:
+    - Epistola di S. Paolo II a' Corinti
+- osis: Gal
+  texts:
+    - Epistola di S. Paolo a' Galati
+    - Epistole di S. Paolo ai Galati
+- osis: Eph
+  texts:
+    - Epistola di S. Paolo agli Efesi
+    - Lettera ai Efesini
+    - Epistole di S. Paolo agli Efesini
+- osis: Phil
+  texts:
+    - Epistola di S. Paolo a' Filippesi
+    - Epistole di S. Paolo ai Filippesi
+- osis: Col
+  texts:
+    - Epistola di S. Paolo a' Colossesi
+    - Epistole di S. Paolo ai Colossesi
+- osis: 1Thess
+  texts:
+    - Epistola di S. Paolo I a' Tessalonicesi
+    - Epistole di S. Paolo I ai Tessalonicesi
+- osis: 2Thess
+  texts:
+    - Epistola di S. Paolo II a' Tessalonicesi
+    - Epistole di S. Paolo II ai Tessalonicesi
+- osis: 1Tim
+  texts:
+    - Epistola di S. Paolo I a Timoteo
+    - Epistole di S. Paolo I a Timoteo
+    - 1 Timòteo
+- osis: 2Tim
+  texts:
+    - Epistola di S. Paolo II a Timoteo
+    - Epistole di S. Paolo II a Timoteo
+    - 2 Timòteo
+- osis: Titus
+  texts:
+    - Epistola di S. Paolo a Tito
+    - Epistole di S. Paolo a Tito
+- osis: Phlm
+  texts:
+    - Epistola di S. Paolo a Filemone
+    - Epistole di S. Paolo a Filemone
+- osis: Heb
+  texts:
+    - Epistola agli Ebrei
+- osis: Jas
+  texts:
+    - Epistola di S. Giacomo
+- osis: 1Pet
+  texts:
+    - Epistola I di S. Pietro
+- osis: 2Pet
+  texts:
+    - Epistola II di S. Pietro
+- osis: 1John
+  texts:
+    - Epistola I di S. Giovanni
+- osis: 2John
+  texts:
+    - Epistola II di S. Giovanni
+- osis: 3John
+  texts:
+    - Epistola III di S. Giovanni
+- osis: Jude
+  texts:
+    - Epistola di S. Giuda
+- osis: 1Sam
+  texts:
+    - Primo libro di Samuele
+- osis: 2Sam
+  texts:
+    - Secondo libro di Samuele
+- osis: 1Kgs
+  texts:
+    - Primo libro dei Re
+- osis: 2Kgs
+  texts:
+    - Secondo libro dei Re
+- osis: Neh
+  texts:
+    - Nehemia
+- osis: Song
+  texts:
+    - Cantico de' Cantici
+- osis: Hab
+  texts:
+    - Habacuc

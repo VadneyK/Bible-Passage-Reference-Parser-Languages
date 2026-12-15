@@ -290,11 +290,6 @@ translations:
       short: Ro.
     Titus:
       short: Tit.
-  cak:
-    1Thess:
-      short: 1 Te
-    2Thess:
-      short: 2 Te
   caky:
     Gal:
       short: Ga
@@ -308,3 +303,185 @@ translations:
       long: Marcos
     Matt:
       long: Mateo
+  cakc:
+    Gal:
+      short: Ga
+    Heb:
+      short: He
+  cakws:
+    1Pet:
+      short: 1 Pe
+    1Thess:
+      short: 1 Te
+    2Pet:
+      short: 2 Pe
+    2Thess:
+      short: 2 Te
+    Jude:
+      long: San Judas apostol
+    Phil:
+      short: Flp
+  cake:
+    1Thess:
+      short: 1 Te
+    2Thess:
+      short: 2 Te
+    Phil:
+      short: Flp
+    Rom:
+      short: Rom
+  cak-south-central:
+    1Cor:
+      long: Ri naꞌey carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Corinto
+      short: 1 Co.
+    1John:
+      long: Ri naꞌey carta ri xutzꞌibaj ri apóstol San Juan
+      short: 1 Jn.
+    1Pet:
+      long: Ri naꞌey carta ri xutzꞌibaj ri apóstol San Pedro
+      short: 1 P.
+    1Thess:
+      long: Ri naꞌey carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Tesalónica
+      short: 1 Ts.
+    1Tim:
+      long: Ri naꞌey carta ri xutzꞌibaj ri apóstol San Pablo che ri Timoteo
+      short: 1 Ti.
+    2Cor:
+      long: Ri rucaꞌn carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Corinto
+      short: 2 Co.
+    2John:
+      long: Ri rucaꞌn carta ri xutzꞌibaj ri apóstol San Juan
+      short: 2 Jn.
+    2Pet:
+      long: Ri rucaꞌn carta ri xutzꞌibaj ri apóstol San Pedro
+      short: 2 P.
+    2Thess:
+      long: Ri rucaꞌn carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Tesalónica
+      short: 2 Ts.
+    2Tim:
+      long: Ri rucaꞌn carta ri xutzꞌibaj ri apóstol San Pablo che ri Timoteo
+      short: 2 Ti.
+    3John:
+      long: Ri rox carta ri xutzꞌibaj ri apóstol San Juan
+      short: 3 Jn.
+    Acts:
+      long: Ri rusamaj ri Dios ri xquiꞌen can ri apóstoles
+      short: Hch.
+    Col:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Colosas
+      short: Col.
+    Eph:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Efeso
+      short: Ef.
+    Gal:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa rochꞌulef Galacia
+      short: Gá.
+    Heb:
+      long: Ri carta ri tzꞌiban chique ri quiniman ri Jesucristo chiquicojol ri vinak
+        hebreos
+      short: He.
+    Jas:
+      long: Ri carta ri xutzꞌibaj ri Santiago
+      short: Stg.
+    John:
+      long: Ri utzulaj chꞌabel ri nuꞌij achique ruchojmil nkucolotaj, ri tzꞌiban can
+        roma ri San Juan
+      short: Jn.
+    Jude:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Judas
+      short: Jud.
+    Luke:
+      long: Ri utzulaj chꞌabel ri nuꞌij achique ruchojmil nkucolotaj, ri tzꞌiban can
+        roma ri San Lucas
+      short: Lc.
+    Mark:
+      long: Ri utzulaj chꞌabel ri nuꞌij achique ruchojmil nkucolotaj, ri tzꞌiban can
+        roma ri San Marcos
+      short: Mr.
+    Matt:
+      long: Ri utzulaj chꞌabel ri nuꞌij achique ruchojmil nkucolotaj, ri tzꞌiban can
+        roma ri San Mateo
+      short: Mt.
+    Phil:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Filipos
+      short: Fil.
+    Phlm:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo che ri Filemón
+      short: Flm.
+    Rev:
+      long: Ri xekꞌalajrises chuvech ri apóstol San Juan
+      short: Ap.
+    Rom:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo chique ri quiniman ri
+        Jesucristo pa tinamit Roma
+      short: Ro.
+    Titus:
+      long: Ri carta ri xutzꞌibaj ri apóstol San Pablo che ri Tito
+      short: Tit.
+  cakx:
+    1Cor:
+      short: 1Co.
+    1John:
+      short: 1Jn.
+    1Pet:
+      short: 1P.
+    1Thess:
+      short: 1Ts.
+    1Tim:
+      short: 1Ti.
+    2Cor:
+      short: 2Co.
+    2John:
+      short: 2Jn.
+    2Pet:
+      short: 2P.
+    2Thess:
+      short: 2Ts.
+    2Tim:
+      short: 2Ti.
+    3John:
+      short: 3Jn.
+    Acts:
+      short: Hch.
+    Col:
+      short: Col.
+    Eph:
+      short: Ef.
+    Gal:
+      short: Gá.
+    Heb:
+      short: He.
+    Jas:
+      short: Stg.
+    John:
+      long: Juan
+      short: Jn.
+    Jude:
+      short: Jud.
+    Luke:
+      long: Lucas
+      short: Lc.
+    Mark:
+      long: Marcos
+      short: Mr.
+    Matt:
+      long: Mateo
+      short: Mt.
+    Phil:
+      short: Fil.
+    Phlm:
+      short: Flm.
+    Rev:
+      short: Ap.
+    Rom:
+      short: Ro.
+    Titus:
+      short: Tit.

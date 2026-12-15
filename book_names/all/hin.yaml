@@ -1,3 +1,6 @@
+- osis: John
+  texts:
+    - यूहन्‍ना
 - osis: Gen
   texts:
     - उत्पत्ति
@@ -220,6 +223,7 @@
     - Job
 - osis: Ps
   texts:
+    - स्तोत्र
     - भजन-सहिन्ता
     - भजन संहिता
     - Bhjan
@@ -679,3 +683,134 @@
 - osis: 1Macc
   texts:
     - 1Macc
+- osis: Lev
+  texts:
+    - लेवी
+    - लेवीय व्‍यवस्‍था
+- osis: Num
+  texts:
+    - गणना
+    - जन-गणना
+- osis: Judg
+  texts:
+    - प्रशासक
+    - शासक ग्रंथ
+- osis: Ruth
+  texts:
+    - रूथ
+- osis: 1Sam
+  texts:
+    - 1 शमुएल
+- osis: 2Sam
+  texts:
+    - 2 शमुएल
+- osis: Ezra
+  texts:
+    - एज़्रा
+- osis: Neh
+  texts:
+    - नेहेमियाह
+    - नहेम्‍याह
+- osis: Job
+  texts:
+    - अय्योब
+    - अय्‍यूब
+- osis: Prov
+  texts:
+    - सूक्ति संग्रह
+- osis: Eccl
+  texts:
+    - उद्बोधक
+    - सभा-उपदेशक
+- osis: Song
+  texts:
+    - सर्वश्रेष्ठ गीत
+    - श्रेष्‍ठ गीत
+- osis: Jer
+  texts:
+    - येरेमियाह
+- osis: Dan
+  texts:
+    - दानिएल
+- osis: Hos
+  texts:
+    - होशेआ
+- osis: Jonah
+  texts:
+    - योनाह
+- osis: Mic
+  texts:
+    - मीकाह
+- osis: Zeph
+  texts:
+    - जेफ़नयाह
+    - सफन्‍याह
+- osis: Hag
+  texts:
+    - हाग्गय
+    - हग्‍गय
+- osis: Zech
+  texts:
+    - ज़करयाह
+- osis: Mark
+  texts:
+    - मार्कास
+    - मारकुस
+- osis: Luke
+  texts:
+    - लूकॉस
+    - लूकस
+- osis: Acts
+  texts:
+    - प्रेरितों
+- osis: 1Cor
+  texts:
+    - 1 कोरिंथ
+    - 1 कुरिंथियों
+- osis: 2Cor
+  texts:
+    - 2 कोरिंथ
+    - 2 कुरिंथियों
+- osis: 2Thess
+  texts:
+    - 2 थेस्सलोनि
+    - 2 थिस्‍सलुनीकियों
+- osis: Gen
+  texts:
+    - उत्‍पत्ति
+- osis: Deut
+  texts:
+    - व्‍यवस्‍था-विवरण
+- osis: Josh
+  texts:
+    - यहोशुअ
+- osis: Esth
+  texts:
+    - एस्‍तर
+- osis: Lam
+  texts:
+    - शोक-गीत
+- osis: Hab
+  texts:
+    - हबक्‍कूक
+- osis: 1Thess
+  texts:
+    - 1 थिस्‍सलुनीकियों
+- osis: 1Tim
+  texts:
+    - 1 तिमोथी
+- osis: 2Tim
+  texts:
+    - 2 तिमोथी
+- osis: 1John
+  texts:
+    - 1 यूहन्‍ना
+- osis: 2John
+  texts:
+    - 2 यूहन्‍ना
+- osis: 3John
+  texts:
+    - 3 यूहन्‍ना
+- osis: Rev
+  texts:
+    - प्रकाशित

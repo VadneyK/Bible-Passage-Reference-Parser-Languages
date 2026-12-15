@@ -2622,3 +2622,76 @@
     - 1 Mach
     - 1 Mch
     - 1Macc
+- osis: Gen
+  texts:
+    - Rodzaju
+    - I Księga Mojżesza
+- osis: Exod
+  texts:
+    - Wyjścia
+    - II Księga Mojżesza
+- osis: Lev
+  texts:
+    - Kapłańska
+    - III Księga Mojżesza
+- osis: Deut
+  texts:
+    - Powtórzonego
+    - V Księga Mojżesza
+    - Powtórzonego Prawa
+- osis: 1Sam
+  texts:
+    - I Samuela
+    - 1 Samuela
+- osis: 2Sam
+  texts:
+    - II Samuela
+    - 2 Samuela
+- osis: Prov
+  texts:
+    - Przysłów
+    - Przypowieści Salomona
+- osis: Eccl
+  texts:
+    - Kaznodziei
+    - Księga Kaznodziei
+    - Księga Kaznodiei Salomona
+- osis: Num
+  texts:
+    - IV Księga Mojżesza
+- osis: Josh
+  texts:
+    - Księga Jezusa syna Nuna
+- osis: Obad
+  texts:
+    - Księga Abdjasza
+- osis: Zeph
+  texts:
+    - Księga Sofonjasza
+- osis: Zech
+  texts:
+    - Księga Zacharjasza
+- osis: Mal
+  texts:
+    - Księga Malachjasza
+- osis: Acts
+  texts:
+    - Dokonania apostołów
+    - Dzieje Apostolkie
+- osis: Phil
+  texts:
+    - List do Filippian
+- osis: Jas
+  texts:
+    - List Jakóba
+    - Jakub
+- osis: Jude
+  texts:
+    - List Judasa
+- osis: Rev
+  texts:
+    - Objawienie spisane przez Jana
+    - Apokalipsa Jana
+- osis: Song
+  texts:
+    - Pieśni nad pieśniami

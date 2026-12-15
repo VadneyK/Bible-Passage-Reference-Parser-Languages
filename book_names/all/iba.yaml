@@ -341,13 +341,15 @@
     - 2 Ma
     - 2. Makabi
     - 2. Ma
-- osis: AddEsth
-  texts:
-    - Penambah Bup Ester
 - osis: Esth
   texts:
     - Ester
     - Est
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - EsG
+- osis:
+    - AddEsth
+    - GkEsth
+  texts:
+    - Penambah Bup Ester

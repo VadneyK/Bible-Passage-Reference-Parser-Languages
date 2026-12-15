@@ -464,7 +464,7 @@
     - Danyele
     - Dan.
     - Dan
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Estere ngreke
     - Estgr
@@ -473,3 +473,9 @@
     - Estere
     - Esetê
     - Est
+- osis: PrAzar
+  texts:
+    - Daniyele gr (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniyele gr (SgThree)

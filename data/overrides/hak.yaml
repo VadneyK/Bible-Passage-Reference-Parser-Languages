@@ -1,0 +1,10 @@
+options:
+  number_prefix: 第
+  extra_chapter_verse_separators: ：
+variables:
+  chapter_suffix: [章]
+  psalm_suffix:
+    - regexp: '[\s*]*篇'
+  and: [、, ，, ；, 和, 及]
+  to: [至, 到, ～, "~", －]
+  verse_suffix: [節, 节]

@@ -75,6 +75,8 @@ ordinals:
     texts:
       - Psaltaren
 books:
+  - osis: John
+    texts: ["Johannes Evangelium"]
   - osis:
       - osis: Gen
         before: *first
@@ -654,6 +656,18 @@ books:
       - 1 Mackabeerboken
       - 1 Mack
       - 1Macc
+  - osis: 1Thess
+    texts: ["1 Thessalonikerbreve"]
+  - osis: 2Thess
+    texts: ["2 Thessalonikerbreve"]
+  - osis: Song
+    texts: ["Sångernas Sång"]
+  - osis: 1Sam
+    texts: ["1 Samuel"]
+  - osis: 2Sam
+    texts: ["2 Samuel"]
+  - osis: Matt
+    texts: ["Matteus Evangelium"]
 translations:
   - B2000
   - SFB

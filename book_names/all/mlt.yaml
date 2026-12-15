@@ -319,7 +319,10 @@
   texts:
     - Danjel Bil-grieg
     - DaG
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester Bil-grieg
     - EsG
+- osis: Ps
+  texts:
+    - Salm

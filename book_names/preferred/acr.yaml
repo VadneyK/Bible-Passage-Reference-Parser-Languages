@@ -253,8 +253,74 @@ translations:
       short: Ro.
     Titus:
       short: Tit.
-  acr:
-    3John:
-      long: 3 Jn
+  acrc:
+    1Pet:
+      long: 1 Pédro
+    1Tim:
+      long: 1 Timotéo
+    2Pet:
+      long: 2 Pédro
+    2Tim:
+      long: 2 Timotéo
+    Jas:
+      long: Santiágo
+    Jude:
+      long: Júdas
     Phlm:
       long: Filemon
+  acrt:
+    1Cor:
+      short: 1 Co.
+    1John:
+      short: 1 Jn.
+    1Pet:
+      short: 1 P.
+    1Thess:
+      short: 1 Ts.
+    1Tim:
+      short: 1 Ti.
+    2Cor:
+      short: 2 Co.
+    2John:
+      short: 2 Jn.
+    2Pet:
+      short: 2 P.
+    2Thess:
+      short: 2 Ts.
+    2Tim:
+      short: 2 Ti.
+    3John:
+      long: 3 Jn
+      short: 3 Jn.
+    Acts:
+      short: Hch.
+    Col:
+      short: Col.
+    Eph:
+      short: Ef.
+    Gal:
+      short: Gl.
+    Heb:
+      short: Heb.
+    Jas:
+      short: Stg.
+    John:
+      short: Jn.
+    Jude:
+      short: Jud.
+    Luke:
+      short: Lc.
+    Mark:
+      short: Mr.
+    Matt:
+      short: Mt.
+    Phil:
+      short: Flp.
+    Phlm:
+      short: Flm.
+    Rev:
+      short: Ap.
+    Rom:
+      short: Ro.
+    Titus:
+      short: Tit.

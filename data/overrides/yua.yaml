@@ -1,0 +1,12 @@
+books:
+  - osis: Ps
+    texts: ["Salmo"]
+  - osis: EpJer
+    texts: ["Carta de Jeremías"]
+  - osis: GkEsth
+    texts: ["Ester (texto griego)"]
+  - osis: PrAzar
+    texts: ["Daniel (Dc) (PrAzar)"]
+  - osis: SgThree
+    texts: ["Daniel (Dc) (SgThree)"]
+remove_books: [EpJer]

@@ -1,4 +1,5 @@
-"use strict";
+import assert from "node:assert/strict";
+import { beforeEach, describe, it } from "node:test";
 import { bcv_parser } from "bible-passage-reference-parser/esm/bcv_parser.js";
 import * as lang from "../lang/sjw.js";
 
@@ -9,14 +10,14 @@ describe("Localized book Matt (sjw)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Matt (sjw)", () => {
-		expect(p.parse("Hini Uwasi-biadrcimowa ya-sfadoci Mafiyo 1:1").osis()).toEqual("Matt.1.1");
+		assert.equal(p.parse("Hini Uwasi-biadrcimowa ya-sfadoci Mafiyo 1:1").osis(), "Matt.1.1");
 	});
 	it("should report the position of the whole reference: Matt (sjw)", () => {
 		const samples = [
 			"Hini Uwasi-biadrcimowa ya-sfadoci Mafiyo 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -27,14 +28,14 @@ describe("Localized book Mark (sjw)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Mark (sjw)", () => {
-		expect(p.parse("Ya-sfadoci Mrkv 1:1").osis()).toEqual("Mark.1.1");
+		assert.equal(p.parse("Ya-sfadoci Mrkv 1:1").osis(), "Mark.1.1");
 	});
 	it("should report the position of the whole reference: Mark (sjw)", () => {
 		const samples = [
 			"Ya-sfadoci Mrkv 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -45,14 +46,14 @@ describe("Localized book Luke (sjw)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Luke (sjw)", () => {
-		expect(p.parse("Yasfadoci Loku 1:1").osis()).toEqual("Luke.1.1");
+		assert.equal(p.parse("Yasfadoci Loku 1:1").osis(), "Luke.1.1");
 	});
 	it("should report the position of the whole reference: Luke (sjw)", () => {
 		const samples = [
 			"Yasfadoci Loku 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -63,14 +64,14 @@ describe("Localized book John (sjw)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: John (sjw)", () => {
-		expect(p.parse("Ya-sfadoci Jrne 1:1").osis()).toEqual("John.1.1");
+		assert.equal(p.parse("Ya-sfadoci Jrne 1:1").osis(), "John.1.1");
 	});
 	it("should report the position of the whole reference: John (sjw)", () => {
 		const samples = [
 			"Ya-sfadoci Jrne 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });

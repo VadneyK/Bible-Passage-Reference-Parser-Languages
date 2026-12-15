@@ -252,6 +252,8 @@ books:
       - Job
   - osis: Ps
     texts:
+      - Псалмул
+      - Псалмий
       - Cartea Psalmilor
       - Psalmii
       - Psalmul
@@ -447,6 +449,7 @@ books:
       - Ioan
   - osis: John
     texts:
+      - Иоан
       - John
       - In
   - osis: Rom
@@ -624,5 +627,137 @@ books:
       - Adăugirile la Cartea Esterei
       - Adăugiri la Estera
       - AddEsth
+  - osis: Lam
+    texts: ["Cartea Plângerilor", "Plângerile", "Lamentările lui Ieremia", "Lamentațiuni", "Плынӂериле"]
+  - osis: Judg
+    texts: ["Judecătorii", "Жудекэторий"]
+  - osis: 1Kgs
+    texts: ["1 Împăraţilor", "1 Împărați", "1 Ымпэрацилор"]
+  - osis: 2Kgs
+    texts: ["2 Împăraţilor", "2 Împărați", "2 Ымпэрацилор"]
+  - osis: Rev
+    texts: ["Revelația", "Apocalipsul", "Апокалипса"]
+  - osis: Eccl
+    texts: ["Oratorul", "Qohelet", "Еклезиастул"]
+  - osis: Song
+    texts: ["Cântecul Cântecelor", "Кынтаря кынтэрилор"]
+  - osis: Josh
+    texts: ["Iosue", "Иосуа"]
+  - osis: Ezra
+    texts: ["Esdra", "Езра"]
+  - osis: Neh
+    texts: ["Nehemia", "Неемия"]
+  - osis: Job
+    texts: ["Iob", "Йов"]
+  - osis: Obad
+    texts: ["Abdia", "Обадия"]
+  - osis: Nah
+    texts: ["Nahum", "Наум"]
+  - osis: Zeph
+    texts: ["Sofonia", "Цефания"]
+  - osis: Hag
+    texts: ["Aggeu", "Хагай"]
+  - osis: Mal
+    texts: ["Malahia", "Малеахи"]
+  - osis: Phlm
+    texts: ["Filemon", "Филимон"]
+  - osis: Tob
+    texts: ["Tobia"]
+  - osis: Sir
+    texts: ["Ben Sirah"]
+  - osis: 1Thess
+    texts: ["1 Tesalonicieni", "1 Тесалоничень"]
+  - osis: Gen
+    texts: ["Ӂенеза"]
+  - osis: Exod
+    texts: ["Екзодул"]
+  - osis: Lev
+    texts: ["Левитикул"]
+  - osis: Num
+    texts: ["Нумерь"]
+  - osis: Deut
+    texts: ["Деутерономул"]
+  - osis: Ruth
+    texts: ["Рут"]
+  - osis: 1Sam
+    texts: ["1 Самуел"]
+  - osis: 2Sam
+    texts: ["2 Самуел"]
+  - osis: 1Chr
+    texts: ["1 Кроничь"]
+  - osis: 2Chr
+    texts: ["2 Кроничь"]
+  - osis: Esth
+    texts: ["Естера"]
+  - osis: Prov
+    texts: ["Провербеле"]
+  - osis: Isa
+    texts: ["Исая"]
+  - osis: Jer
+    texts: ["Иеремия"]
+  - osis: Ezek
+    texts: ["Езекиел"]
+  - osis: Dan
+    texts: ["Даниел"]
+  - osis: Hos
+    texts: ["Осея"]
+  - osis: Joel
+    texts: ["Иоел"]
+  - osis: Amos
+    texts: ["Амос"]
+  - osis: Jonah
+    texts: ["Иона"]
+  - osis: Mic
+    texts: ["Мика"]
+  - osis: Hab
+    texts: ["Хабакук"]
+  - osis: Zech
+    texts: ["Захария"]
+  - osis: Matt
+    texts: ["Матей"]
+  - osis: Mark
+    texts: ["Марку"]
+  - osis: Luke
+    texts: ["Лука"]
+  - osis: Acts
+    texts: ["Фаптеле Апостолилор"]
+  - osis: Rom
+    texts: ["Романь"]
+  - osis: 1Cor
+    texts: ["1 Коринтень"]
+  - osis: 2Cor
+    texts: ["2 Коринтень"]
+  - osis: Gal
+    texts: ["Галатень"]
+  - osis: Eph
+    texts: ["Ефесень"]
+  - osis: Phil
+    texts: ["Филипень"]
+  - osis: Col
+    texts: ["Колосень"]
+  - osis: 2Thess
+    texts: ["2 Тесалоничень"]
+  - osis: 1Tim
+    texts: ["1 Тимотей"]
+  - osis: 2Tim
+    texts: ["2 Тимотей"]
+  - osis: Titus
+    texts: ["Тит"]
+  - osis: Heb
+    texts: ["Еврей"]
+  - osis: Jas
+    texts: ["Иаков"]
+  - osis: 1Pet
+    texts: ["1 Петру"]
+  - osis: 2Pet
+    texts: ["2 Петру"]
+  - osis: 1John
+    texts: ["1 Иоан"]
+  - osis: 2John
+    texts: ["2 Иоан"]
+  - osis: 3John
+    texts: ["3 Иоан"]
+  - osis: Jude
+    texts: ["Иуда"]
 translations:
   - NTLR

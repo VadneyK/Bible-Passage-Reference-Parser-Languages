@@ -197,3 +197,203 @@ default:
   Zeph:
     long: อาเจพานี
     short: จพน
+translations:
+  pce-mymr:
+    1Chr:
+      long: ၁ ဘိူန်
+      short: 1 ဘိူန်
+    1Cor:
+      long: ၁ ခရ
+      short: ၁ ခရ
+    1John:
+      long: ၁ ယဟ
+      short: ၁ ယဟ
+    1Kgs:
+      long: ၁ ခုန်ဒီခမ်
+      short: 1 ခုန်
+    1Pet:
+      long: ၁ ပတ
+      short: ၁ ပတ
+    1Sam:
+      long: ၁ အာဆာမူအေန်
+      short: 1 ဆာ
+    1Thess:
+      long: ၁ ထလ
+      short: ၁ ထလ
+    1Tim:
+      long: ၁ ထမ
+      short: ၁ ထမ
+    2Chr:
+      long: ၂ ဘိူန်
+      short: 2 ဘိူန်
+    2Cor:
+      long: ၂ ခရ
+      short: ၂ ခရ
+    2John:
+      long: ၂ ယဟ
+      short: ၂ ယဟ
+    2Kgs:
+      long: ၂ ခုန်ဒီခမ်
+      short: 2 ခုန်
+    2Pet:
+      long: ၂ ပတ
+      short: ၂ ပတ
+    2Sam:
+      long: ၂ အာဆာမူအေန်
+      short: 2 ဆာ
+    2Thess:
+      long: ၂ ထလ
+      short: ၂ ထလ
+    2Tim:
+      long: ၂ ထမ
+      short: ၂ ထမ
+    3John:
+      long: ၃ ယဟ
+      short: ၃ ယဟ
+    Acts:
+      long: ပရ
+      short: ပရ
+    Amos:
+      long: အာမုဝ်ဆာ
+      short: အမဆ
+    Col:
+      long: ကဆ
+      short: ကဆ
+    Dan:
+      long: အာဒါနေလ
+      short: ဒနလ
+    Deut:
+      long: ဒါရာ
+      short: ဒရ
+    Eccl:
+      long: ဟုဝ် ဒါရာ
+      short: ဟ ဒ
+    Eph:
+      long: အဖ
+      short: အဖ
+    Esth:
+      long: နာင် အေဆာထာ
+      short: အဆထ
+    Exod:
+      long: လေး
+      short: လေး
+    Ezek:
+      long: အာအေဆေခေန်
+      short: အဆခ
+    Ezra:
+      long: အာအေဆာရာ
+      short: အဆရ
+    Gal:
+      long: ဂထ
+      short: ဂလထ
+    Gen:
+      long: ဒေါ ဂုဝ်
+      short: တဂ
+    Hab:
+      long: အာဟာဘာဂုက်
+      short: ဟဘဂ
+    Hag:
+      long: အာဟာကာယ်
+      short: ဟက
+    Heb:
+      long: ဟပ်
+      short: ဟဘ
+    Hos:
+      long: အာဟုဝ်ဆီယာ
+      short: ဟဆယ
+    Isa:
+      long: အာအီဆာယ
+      short: အဆယ
+    Jas:
+      long: ယက
+      short: ယက
+    Jer:
+      long: အာယေရေမီ
+      short: ယရမ
+    Job:
+      long: အာယုဝ်ဘာ
+      short: ယဘ
+    Joel:
+      long: အာယုဝ်အေလ
+      short: ယအလ
+    John:
+      long: ယဟ
+      short: ယဟ
+    Jonah:
+      long: အာယုဝ်နာ
+      short: ယန
+    Josh:
+      long: အာယုဝ်ဆူအာ
+      short: ယဆအ
+    Jude:
+      long: ယဒ
+      short: ယဒ
+    Judg:
+      long: အီ ဆုင်ဖျာတ်
+      short: ဆဖ
+    Lam:
+      long: က့လိုဝ်
+      short: ကလ
+    Lev:
+      long: အီ လှူ
+      short: အလ
+    Luke:
+      long: လက်
+      short: လက
+    Mal:
+      long: အာမာလာခီ
+      short: မလခ
+    Mark:
+      long: မက
+      short: မက
+    Matt:
+      long: မထ
+      short: မထ
+    Mic:
+      long: အာမီခါ
+      short: မခ
+    Nah:
+      long: အာနာဟူမ်
+      short: နဟ
+    Neh:
+      long: အာနေဟာမီ
+      short: နဟမ
+    Num:
+      long: ပြဲ ကာဟဝ်း
+      short: ကဟ
+    Obad:
+      long: အာအောဘာဒီ
+      short: အဘဒ
+    Phil:
+      long: ဖဖ
+      short: ဖဖ
+    Phlm:
+      long: ဖမ်
+      short: ဖမ
+    Prov:
+      long: အင်
+      short: အင
+    Ps:
+      long: မှုဝ်
+      short: မဝ
+    Rev:
+      long: ပပ်
+      short: ပပ
+    Rom:
+      long: ရမ်
+      short: ရမ
+    Ruth:
+      long: နာင် ရူထာ
+      short: ရထ
+    Song:
+      long: ရွက့်
+      short: လရ
+    Titus:
+      long: အထ
+      short: အထ
+    Zech:
+      long: အာဆာခါရာ
+      short: ဆခရ
+    Zeph:
+      long: အာစေဖာနီ
+      short: စဖန

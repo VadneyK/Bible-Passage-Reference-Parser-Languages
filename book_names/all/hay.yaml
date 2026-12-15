@@ -357,11 +357,14 @@
 - osis: 2Macc
   texts:
     - 2Mak
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esit
+- osis: GkEsth
+  texts:
+    - Ekitabo Kya Esita
 - osis:
     - Esth
-    - EsthGr
+    - GkEsth
   texts:
     - Esita

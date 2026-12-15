@@ -1,0 +1,160 @@
+books:
+  - osis: PrAzar
+    texts: ["Oración de Azarías"]
+  - osis: EpJer
+    texts: ["Carta de Jeremías"]
+  - osis: 1Thess
+    texts: ["1 Tesalonicenses"]
+  - osis: 2Thess
+    texts: ["2 Tesalonicenses"]
+  - osis: Bel
+    texts: ["Bel y el dragón"]
+  - osis: Lam
+    texts: ["Lamentaciones"]
+  - osis: AddEsth
+    texts: ["Ester griego"]
+  - osis: Deut
+    texts: ["Deuteronomio"]
+  - osis: GkEsth
+    texts: ["Ester griego"]
+  - osis: Sir
+    texts: ["Eclesiástico"]
+  - osis: 1Cor
+    texts: ["1 Corintios"]
+  - osis: 2Cor
+    texts: ["2 Corintios"]
+  - osis: Eccl
+    texts: ["Eclesiastés"]
+  - osis: Rev
+    texts: ["Apocalipsis"]
+  - osis: 1Chr
+    texts: ["1 Crónicas"]
+  - osis: 1Macc
+    texts: ["1 Macabeos"]
+  - osis: 2Chr
+    texts: ["2 Crónicas"]
+  - osis: 2Macc
+    texts: ["2 Macabeos"]
+  - osis: Col
+    texts: ["Colosenses"]
+  - osis: Phil
+    texts: ["Filipenses"]
+  - osis: Prov
+    texts: ["Proverbios"]
+  - osis: 1Tim
+    texts: ["1 Timoteo"]
+  - osis: 2Tim
+    texts: ["2 Timoteo"]
+  - osis: Mal
+    texts: ["Malaquías"]
+  - osis: Wis
+    texts: ["Sabiduría"]
+  - osis: 1Sam
+    texts: ["1 Samuel"]
+  - osis: 2Sam
+    texts: ["2 Samuel"]
+  - osis: Ezek
+    texts: ["Ezequiel"]
+  - osis: Jas
+    texts: ["Santiago"]
+  - osis: Jer
+    texts: ["Jeremías"]
+  - osis: Lev
+    texts: ["Levítico"]
+  - osis: Neh
+    texts: ["Nehemías"]
+  - osis: Song
+    texts: ["Cantares"]
+  - osis: Zech
+    texts: ["Zacarías"]
+  - osis: Zeph
+    texts: ["Sofonías"]
+  - osis: 1Kgs
+    texts: ["1 Reyes"]
+  - osis: 1Pet
+    texts: ["1 Pedro"]
+  - osis: 2Kgs
+    texts: ["2 Reyes"]
+  - osis: 2Pet
+    texts: ["2 Pedro"]
+  - osis: Eph
+    texts: ["Efesios"]
+  - osis: Gal
+    texts: ["Gálatas"]
+  - osis: Gen
+    texts: ["Génesis"]
+  - osis: Hab
+    texts: ["Habacuc"]
+  - osis: Heb
+    texts: ["Hebreos"]
+  - osis: Mic
+    texts: ["Miqueas"]
+  - osis: Num
+    texts: ["Números"]
+  - osis: Phlm
+    texts: ["Filemón"]
+  - osis: Rom
+    texts: ["Romanos"]
+  - osis: 1John
+    texts: ["1 Juan"]
+  - osis: 2John
+    texts: ["2 Juan"]
+  - osis: 3John
+    texts: ["3 Juan"]
+  - osis: Acts
+    texts: ["Hechos"]
+  - osis: Dan
+    texts: ["Daniel"]
+  - osis: Ezra
+    texts: ["Esdras"]
+  - osis: Isa
+    texts: ["Isaías"]
+  - osis: Judg
+    texts: ["Jueces"]
+  - osis: Mark
+    texts: ["Marcos"]
+  - osis: Obad
+    texts: ["Abdías"]
+  - osis: Ps
+    texts: ["Salmo", "Salmos"]
+  - osis: Sus
+    texts: ["Susana"]
+  - osis: Bar
+    texts: ["Baruc"]
+  - osis: Esth
+    texts: ["Ester"]
+  - osis: Exod
+    texts: ["Éxodo"]
+  - osis: Hag
+    texts: ["Hageo"]
+  - osis: Hos
+    texts: ["Oseas"]
+  - osis: Jdt
+    texts: ["Judit"]
+  - osis: Jonah
+    texts: ["Jonás"]
+  - osis: Josh
+    texts: ["Josué"]
+  - osis: Jude
+    texts: ["Judas"]
+  - osis: Luke
+    texts: ["Lucas"]
+  - osis: Matt
+    texts: ["Mateo"]
+  - osis: Nah
+    texts: ["Nahúm"]
+  - osis: Tob
+    texts: ["Tobit"]
+  - osis: Amos
+    texts: ["Amós"]
+  - osis: Joel
+    texts: ["Joel"]
+  - osis: John
+    texts: ["Juan"]
+  - osis: Titus
+    texts: ["Tito"]
+  - osis: Job
+    texts: ["Job"]
+  - osis: Ruth
+    texts: ["Rut"]
+translations: ["MTDS"]

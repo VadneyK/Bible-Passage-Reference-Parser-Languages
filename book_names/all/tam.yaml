@@ -1,3 +1,9 @@
+- osis: Rev
+  texts:
+    - வெளிப்படுத்தல்
+- osis: Mark
+  texts:
+    - mārku eɹudhina suvisēsham
 - osis: Gen
   texts:
     - தொடக்க நூல்
@@ -755,3 +761,48 @@
     - Song
   texts:
     - பாடல்
+- osis: Heb
+  texts:
+    - எபிரெயர்
+- osis: Rev
+  texts:
+    - வெளிப்படுத்தின விசேஷம்
+- osis: Esth
+  texts:
+    - எஸ்த
+- osis: Song
+  texts:
+    - உன்
+- osis: Ezek
+  texts:
+    - எசேக்
+- osis: Zeph
+  texts:
+    - செப்ப
+- osis: 1Tim
+  texts:
+    - 1 தீமோ
+- osis: 2Tim
+  texts:
+    - 2 தீமோ
+- osis: 1Sam
+  texts:
+    - 1 சாமுயேல்
+- osis: 2Sam
+  texts:
+    - 2 சாமுயேல்
+- osis: Prov
+  texts:
+    - நீதிமொழி
+- osis: Joel
+  texts:
+    - யோயேல்
+- osis: Col
+  texts:
+    - கொலோசேயர்
+- osis: 1Kgs
+  texts:
+    - ராஜாக்களின் முதலாம் புத்தகம்
+- osis: 2Kgs
+  texts:
+    - ராஜாக்களின் இரண்டாம் புத்தகம்

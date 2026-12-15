@@ -395,7 +395,7 @@
 - osis: 2Macc
   texts:
     - 2Ma
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester (Griego)
     - EsG
@@ -403,3 +403,9 @@
   texts:
     - Ester
     - Est.
+- osis: Ps
+  texts:
+    - Salmo
+- osis: PrAzar
+  texts:
+    - PrAzar

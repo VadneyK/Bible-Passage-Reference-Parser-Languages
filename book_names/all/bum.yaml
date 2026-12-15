@@ -355,6 +355,12 @@
 - osis: DanGr
   texts:
     - Dagr
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - EstG
+- osis: PrAzar
+  texts:
+    - Dagr (PrAzar)
+- osis: SgThree
+  texts:
+    - Dagr (SgThree)

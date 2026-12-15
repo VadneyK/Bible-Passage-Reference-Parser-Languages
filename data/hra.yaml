@@ -221,56 +221,44 @@ books:
       - Filipi
       - Fil
   - osis:
-      - osis: 2Thess
-        before: *second
-    texts:
-      - Thesalonika toc2 2 Thesalonika
-      - Thes
-  - osis:
       - osis: 1Thess
         before: *first
+      - osis: 2Thess
+        before: *second
     texts:
       - Thesalonika
       - Thes
   - osis:
       - osis: 1Tim
         before: *first
-    texts:
-      - Timothea toc2 1 Timothea
-      - Tim
-  - osis:
       - osis: 2Tim
         before: *second
     texts:
-      - Timothea toc2 2 Timothea
+      - Timothea
       - Tim
   - osis: Titus
     texts:
-      - Tita toc2 Tita
+      - Tita
       - Tit
   - osis: Phlm
     texts:
-      - Filemona toc2 Filemona
+      - Filemona
       - Film
   - osis: Heb
     texts:
-      - Hebrai toc2 Hebrai
+      - Hebrai
       - Heb
   - osis: Jas
     texts:
-      - Jakoba toc2 Jakoba
+      - Jakoba
       - Jak
   - osis:
       - osis: 1Pet
         before: *first
-    texts:
-      - Petera toc2 1 Petera
-      - Pet
-  - osis:
       - osis: 2Pet
         before: *second
     texts:
-      - Petera toc2 2 Petera
+      - Petera
       - Pet
   - osis: Jude
     texts:

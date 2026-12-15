@@ -183,11 +183,6 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Obad(?:iya)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["Jonah"],
-            testament: "o",
-            regexp: /(?:^|(?<=[^\p{L}]))(Jona)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
-          },
-          {
             osis: ["Mic"],
             testament: "o",
             regexp: /(?:^|(?<=[^\p{L}]))(Mai(?:ka)?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
@@ -353,10 +348,15 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Jud)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
-            osis: ["Jonah", "John"],
+            osis: ["Jonah"],
+            testament: "o",
+            regexp: /(?:^|(?<=[^\p{L}]))(Jona)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
+            osis: ["John", "Jonah"],
             testament: "no",
             regexp: /(?:^|(?<=[^\p{L}]))(Jon)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu,
-            testament_books: { Jonah: "o", John: "n" }
+            testament_books: { John: "n", Jonah: "o" }
           }
         ];
   }

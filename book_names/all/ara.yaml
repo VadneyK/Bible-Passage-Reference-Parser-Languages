@@ -1,3 +1,30 @@
+- osis: 2Kgs
+  texts:
+    - الملوك الثاني
+- osis: Song
+  texts:
+    - نشيد الأنشاد
+- osis: Rom
+  texts:
+    - رومية
+- osis: Gal
+  texts:
+    - غلاطية
+- osis: Eph
+  texts:
+    - أفسس
+- osis: Phil
+  texts:
+    - فيلبي
+- osis: Col
+  texts:
+    - كولوسي
+- osis: 1Thess
+  texts:
+    - تسالونيكي الأولى
+- osis: 2Thess
+  texts:
+    - تسالونيكي الثانية
 - osis: Gen
   texts:
     - سفر التكوين

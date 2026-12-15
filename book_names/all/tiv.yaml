@@ -238,16 +238,16 @@
     - 1 Tes
     - 1. Mbatesalonika
     - 1. Tes
-- osis: 2Thess
-  texts:
-    - 2 Tim
-    - 2. Tim
 - osis: 1Tim
   texts:
     - 1 Timoteu
     - 1 Tim
     - 1. Timoteu
     - 1. Tim
+- osis: 2Tim
+  texts:
+    - 2 Timoteu
+    - 2. Timoteu
 - osis: Titus
   texts:
     - Titu
@@ -280,9 +280,10 @@
   texts:
     - Yuda
     - Yud
-- osis:
-    - 2Thess
-    - 2Tim
+- osis: 2Tim
   texts:
-    - 2 Timoteu
-    - 2. Timoteu
+    - 2 Tim
+- osis: 2Thess
+  texts:
+    - 2 Mbatesalonika
+    - 2 Tes

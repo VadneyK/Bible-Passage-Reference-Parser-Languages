@@ -80,3 +80,16 @@ default:
   Titus:
     long: Titus
     short: Tit.
+translations:
+  mqj:
+    1Cor:
+      long: 1 Korintus
+    Acts:
+      long: Uleleanna Rasul
+  mqj-buku-masero:
+    1Thess:
+      long: 1Tesalonika
+    2Thess:
+      long: 2Tesalonika
+    Rev:
+      long: Wahyu

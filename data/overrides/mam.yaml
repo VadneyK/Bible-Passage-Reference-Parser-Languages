@@ -5,3 +5,6 @@ tests:
   - it: should keep a numbered name with its own book
     text: 1 Crónicas 1:1
     osis: 1Chr.1.1
+books:
+  - osis: Ps
+    texts: ["Salmo"]

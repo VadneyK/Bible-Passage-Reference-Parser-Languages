@@ -327,7 +327,10 @@
     - 2 Mgb
     - 2. Magabi
     - 2. Mgb
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Eseda Girigi
     - EsG
+- osis: Esth
+  texts:
+    - Eseda

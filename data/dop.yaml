@@ -1,0 +1,170 @@
+books:
+  - osis: Deut
+    texts: ["Kʋsǝsɩɩtʋ Lɛlʋɣʋ"]
+  - osis: Song
+    texts: ["Yontu Tɑɑ Yontu"]
+  - osis: 2Thess
+    texts: ["Tɛsɑlonikɩ II"]
+  - osis: 2Sam
+    texts: ["Sɑmiyɛɛlɩ II"]
+  - osis: 2Chr
+    texts: ["Kʋtɔɔsʋtʋ II"]
+  - osis: Eccl
+    texts: ["Ləmɑɣɑsɛɛ tʋ"]
+  - osis: Acts
+    texts: ["Tillɑɑ Tǝmlɛ"]
+  - osis: 1Thess
+    texts: ["Tɛsɑlonikɩ I"]
+  - osis: 1Sam
+    texts: ["Sɑmiyɛɛlɩ I"]
+  - osis: 1Chr
+    texts: ["Kʋtɔɔsʋtʋ I"]
+  - osis: 3John
+    texts: ["Yohɑɑnɩ III"]
+  - osis: Gen
+    texts: ["Kɑncɑɑlɑɣɑ"]
+  - osis: Ezek
+    texts: ["Ɩsekiyɛɛlɩ"]
+  - osis: Obad
+    texts: ["Apitiyɑɑsɩ"]
+  - osis: 2Cor
+    texts: ["Kɔlɛntɩ II"]
+  - osis: 2Tim
+    texts: ["Timotee II"]
+  - osis: 2John
+    texts: ["Yohɑɑnɩ II"]
+  - osis: Judg
+    texts: ["Pɑɑsǝnlɑɑ"]
+  - osis: 2Kgs
+    texts: ["Awulɑɑ II"]
+  - osis: Ezra
+    texts: ["Ɩsǝtǝlɑsɩ"]
+  - osis: Dan
+    texts: ["Tɑniyɛɛlɩ"]
+  - osis: 1Cor
+    texts: ["Kɔlɛntɩ I"]
+  - osis: 1Tim
+    texts: ["Timotee I"]
+  - osis: 1John
+    texts: ["Yohɑɑnɩ I"]
+  - osis: Num
+    texts: ["Kʋkɑlʋɣʋ"]
+  - osis: 1Kgs
+    texts: ["Awulɑɑ I"]
+  - osis: Hab
+    texts: ["Hɑpɑkuku"]
+  - osis: 2Pet
+    texts: ["Piyɛɛ II"]
+  - osis: Rev
+    texts: ["Kukulutu"]
+  - osis: Josh
+    texts: ["Yosuwee"]
+  - osis: Neh
+    texts: ["Nehemii"]
+  - osis: Jer
+    texts: ["Selemii"]
+  - osis: Joel
+    texts: ["Sowɛɛlɩ"]
+  - osis: Jonah
+    texts: ["Yonɑɑsɩ"]
+  - osis: Matt
+    texts: ["Mɑtiyee"]
+  - osis: John
+    texts: ["Yohɑɑnɩ"]
+  - osis: Phlm
+    texts: ["Filemɔŋ"]
+  - osis: 1Pet
+    texts: ["Piyɛɛ I"]
+  - osis: SgThree
+    texts: ["SgThree"]
+  - osis: Esth
+    texts: ["Ɩsǝtɛɛ"]
+  - osis: Isa
+    texts: ["Ɩsɑyii"]
+  - osis: Amos
+    texts: ["Amɔɔsɩ"]
+  - osis: Zeph
+    texts: ["Sofoni"]
+  - osis: Zech
+    texts: ["Sɑkɑlɩ"]
+  - osis: Mal
+    texts: ["Mɑlɑsi"]
+  - osis: Mark
+    texts: ["Mɑlǝkɩ"]
+  - osis: Gal
+    texts: ["Kɑlɑtɩ"]
+  - osis: Eph
+    texts: ["Ɩfeesu"]
+  - osis: Phil
+    texts: ["Filipʋ"]
+  - osis: Col
+    texts: ["Kolosi"]
+  - osis: Heb
+    texts: ["Hepǝlɑ"]
+  - osis: GkEsth
+    texts: ["GkEsth"]
+  - osis: PrAzar
+    texts: ["PrAzar"]
+  - osis: Lev
+    texts: ["Lefii"]
+  - osis: Ruth
+    texts: ["Luuti"]
+  - osis: Job
+    texts: ["Soopu"]
+  - osis: Ps
+    texts: ["Yontu"]
+  - osis: Prov
+    texts: ["Atuwɑ"]
+  - osis: Mic
+    texts: ["Misee"]
+  - osis: Nah
+    texts: ["Nɑhum"]
+  - osis: Jas
+    texts: ["Sɑɑkɩ"]
+  - osis: EpJer
+    texts: ["EpJer"]
+  - osis: 1Macc
+    texts: ["1Macc"]
+  - osis: 2Macc
+    texts: ["2Macc"]
+  - osis: 3Macc
+    texts: ["3Macc"]
+  - osis: 4Macc
+    texts: ["4Macc"]
+  - osis: PrMan
+    texts: ["PrMan"]
+  - osis: Exod
+    texts: ["Lɩɩʋ"]
+  - osis: Lam
+    texts: ["Wulɑ"]
+  - osis: Hos
+    texts: ["Osee"]
+  - osis: Hag
+    texts: ["Asee"]
+  - osis: Luke
+    texts: ["Luku"]
+  - osis: Titus
+    texts: ["Titʋ"]
+  - osis: Jude
+    texts: ["Yuti"]
+  - osis: 1Esd
+    texts: ["1Esd"]
+  - osis: 2Esd
+    texts: ["2Esd"]
+  - osis: Rom
+    texts: ["Lom"]
+  - osis: Tob
+    texts: ["Tob"]
+  - osis: Jdt
+    texts: ["Jdt"]
+  - osis: Wis
+    texts: ["Wis"]
+  - osis: Sir
+    texts: ["Sir"]
+  - osis: Bar
+    texts: ["Bar"]
+  - osis: Sus
+    texts: ["Sus"]
+  - osis: Bel
+    texts: ["Bel"]
+translations: ["LOK"]

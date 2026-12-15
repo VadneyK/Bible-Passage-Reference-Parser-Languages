@@ -311,7 +311,13 @@
   texts:
     - Danyele
     - Dany
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - EsitaG
     - EsitG
+- osis: PrAzar
+  texts:
+    - Danyele (PrAzar)
+- osis: SgThree
+  texts:
+    - Danyele (SgThree)

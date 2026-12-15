@@ -1,0 +1,20 @@
+# Match leading book numbers before a trailing number can consume the verse.
+remove_books: [1John, 2John, 3John]
+books:
+  - osis: 3John
+    texts: ["III Johanne", "3 Johanne", "3 Joh."]
+  - osis: 1John
+    texts: ["Johanne 1"]
+  - osis: 2John
+    texts: ["Johanne 2"]
+  - osis: 3John
+    texts: ["Johanne 3"]
+tests:
+  - text: "2 Johanne 2"
+    osis: 2John.1.2
+  - text: "3 Johanne 2"
+    osis: 3John.1.2
+  - text: "II Johanne 2"
+    osis: 2John.1.2
+  - text: "III Johanne 2"
+    osis: 3John.1.2

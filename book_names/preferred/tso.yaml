@@ -248,51 +248,6 @@ translations:
       short: Timh.
     Deut:
       long: Deuteronoma
-  tso89:
-    1Chr:
-      short: I Tikr.
-    1Cor:
-      long: I Vakorinto
-    1John:
-      long: I Yohane
-    1Kgs:
-      short: I Tih.
-    1Pet:
-      long: I Petro
-    1Sam:
-      long: I Samiele
-      short: I Sam.
-    1Thess:
-      long: I Vatesalonika
-    1Tim:
-      long: I Timotiya
-    2Cor:
-      long: II Vakorinto
-    2John:
-      long: II Yohane
-    2Pet:
-      long: II Petro
-    2Sam:
-      long: II Samiele
-      short: II Sam.
-    2Thess:
-      long: II Vatesalonika
-    2Tim:
-      long: II Timotiya
-    3John:
-      long: III Yohane
-    Deut:
-      long: Duteronoma
-    Eccl:
-      long: Mudyondzisi
-    Heb:
-      short: Hev.
-    Lev:
-      short: Levh.
-    Mark:
-      short: Mk.
-    Ps:
-      long: Pisalema
   ntc2014:
     1Cor:
       long: I Va le Korinto
@@ -359,3 +314,48 @@ translations:
       long: Nahumu
     Zeph:
       long: Sofaniya
+  tso89:
+    1Chr:
+      short: I Tikr.
+    1Cor:
+      long: I Vakorinto
+    1John:
+      long: I Yohane
+    1Kgs:
+      short: I Tih.
+    1Pet:
+      long: I Petro
+    1Sam:
+      long: I Samiele
+      short: I Sam.
+    1Thess:
+      long: I Vatesalonika
+    1Tim:
+      long: I Timotiya
+    2Cor:
+      long: II Vakorinto
+    2John:
+      long: II Yohane
+    2Pet:
+      long: II Petro
+    2Sam:
+      long: II Samiele
+      short: II Sam.
+    2Thess:
+      long: II Vatesalonika
+    2Tim:
+      long: II Timotiya
+    3John:
+      long: III Yohane
+    Deut:
+      long: Duteronoma
+    Eccl:
+      long: Mudyondzisi
+    Heb:
+      short: Hev.
+    Lev:
+      short: Levh.
+    Mark:
+      short: Mk.
+    Ps:
+      long: Pisalema

@@ -233,3 +233,130 @@ default:
   Zeph:
     long: Sepanya
     short: Sef
+translations:
+  bts:
+    Amos:
+      short: Ams
+  bts-dc:
+    1Chr:
+      short: 1 Kron.
+    1Cor:
+      short: 1 Kor.
+    1John:
+      short: 1 Joh.
+    1Kgs:
+      short: 1 Raj.
+    1Pet:
+      short: 1 Ptr.
+    1Sam:
+      short: 1 Sam.
+    1Thess:
+      short: 1 Tes.
+    1Tim:
+      short: 1 Tim.
+    2Chr:
+      short: 2 Kron.
+    2Cor:
+      short: 2 Kor.
+    2John:
+      short: 2 Joh.
+    2Kgs:
+      short: 2 Raj.
+    2Pet:
+      short: 2 Ptr.
+    2Sam:
+      short: 2 Sam.
+    2Thess:
+      short: 2 Tes.
+    2Tim:
+      short: 2 Tim.
+    3John:
+      short: 3 Joh.
+    Acts:
+      short: Lah.
+    Col:
+      short: Kol.
+    Dan:
+      short: Dan.
+    Deut:
+      short: 5 Mus.
+    Eccl:
+      short: Par.
+    Eph:
+      short: Ep.
+    Esth:
+      short: Est.
+    Exod:
+      short: 2 Mus.
+    Ezek:
+      short: Hes.
+    Ezra:
+      short: Esr.
+    Gal:
+      short: Gal.
+    Gen:
+      short: 1 Mus.
+    Hab:
+      short: Hab.
+    Hag:
+      short: Hag.
+    Heb:
+      short: Heb.
+    Hos:
+      short: Hos.
+    Isa:
+      short: Jes.
+    Jas:
+      short: Jak.
+    Jer:
+      short: Jer.
+    Job:
+      short: Job.
+    John:
+      short: Joh.
+    Jonah:
+      short: Jon.
+    Josh:
+      short: Jos.
+    Jude:
+      short: Jud.
+    Judg:
+      short: Panguh.
+    Lam:
+      short: Tangis.
+    Lev:
+      short: 3 Mus.
+    Luke:
+      short: Luk.
+    Mal:
+      short: Mal.
+    Mark:
+      short: Mrk.
+    Matt:
+      short: Mat.
+    Mic:
+      short: Mi.
+    Nah:
+      short: Nah.
+    Neh:
+      short: Neh.
+    Num:
+      short: 4 Mus.
+    Obad:
+      short: Obj.
+    Phil:
+      short: Pil.
+    Phlm:
+      short: Pilem.
+    Prov:
+      short: Pod.
+    Ps:
+      short: Ps.
+    Rev:
+      short: Pangk.
+    Titus:
+      short: Tit.
+    Zech:
+      short: Sak.
+    Zeph:
+      short: Sef.

@@ -404,7 +404,7 @@
 - osis: 2Macc
   texts:
     - 2Mak
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester kə ta Gərek
 - osis: Esth
@@ -412,6 +412,9 @@
     - Makətūbə̄ yā Ester
     - Ester
     - Est
+- osis: SgThree
+  texts:
+    - Pā yā balsáá kə́ mətá gə̄
 - osis:
     - EpJer
     - Jer

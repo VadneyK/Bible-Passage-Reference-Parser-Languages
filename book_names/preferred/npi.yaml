@@ -198,62 +198,6 @@ default:
     long: सपन्‍याह
     short: सप
 translations:
-  ncv:
-    1Chr:
-      long: 1 इतिहास
-      short: 1 इति
-    1Sam:
-      long: 1 शमूएल
-      short: 1 शमू
-    2Chr:
-      long: 2 इतिहास
-      short: 2 इति
-    2Sam:
-      long: 2 शमूएल
-      short: 2 शमू
-    Amos:
-      short: आमोस
-    Dan:
-      short: दानि
-    Deut:
-      short: व्यव
-    Esth:
-      long: एस्तर
-      short: एस्तर
-    Exod:
-      long: प्रस्थान
-    Gen:
-      long: उत्पत्ति
-      short: उत्प
-    Hag:
-      long: हाग्गै
-      short: हाग्गै
-    Heb:
-      long: हिब्रूहरू
-    Jas:
-      long: याकोब
-      short: याको
-    Jer:
-      short: यर्मिया
-    Job:
-      long: इयोब
-      short: इयोब
-    Joel:
-      short: योएल
-    Judg:
-      short: न्याय
-    Lam:
-      short: विलाप
-    Mark:
-      short: मर्कू
-    Nah:
-      short: नहूम
-    Neh:
-      long: नहेम्याह
-    Ps:
-      short: भजन
-    Zeph:
-      long: सपन्याह
   nerv:
     1Chr:
       long: इतिहासको पहिलो पुस्तक
@@ -540,3 +484,67 @@ translations:
       long: गन्‍ती
     Rom:
       short: रोम
+  ncv:
+    1Chr:
+      long: 1 इतिहास
+      short: 1 इति
+    1Sam:
+      long: 1 शमूएल
+      short: 1 शमू
+    2Chr:
+      long: 2 इतिहास
+      short: 2 इति
+    2Sam:
+      long: 2 शमूएल
+      short: 2 शमू
+    Amos:
+      short: आमोस
+    Dan:
+      short: दानि
+    Deut:
+      short: व्यव
+    Esth:
+      long: एस्तर
+      short: एस्तर
+    Exod:
+      long: प्रस्थान
+    Gen:
+      long: उत्पत्ति
+      short: उत्प
+    Hag:
+      long: हाग्गै
+      short: हाग्गै
+    Heb:
+      long: हिब्रूहरू
+    Jas:
+      long: याकोब
+      short: याको
+    Jer:
+      short: यर्मिया
+    Job:
+      long: इयोब
+      short: इयोब
+    Joel:
+      short: योएल
+    Judg:
+      short: न्याय
+    Lam:
+      short: विलाप
+    Mark:
+      short: मर्कू
+    Nah:
+      short: नहूम
+    Neh:
+      long: नहेम्याह
+    Ps:
+      short: भजन
+    Zeph:
+      long: सपन्याह
+  ncv-nt:
+    Heb:
+      long: हिब्रूहरू
+    Jas:
+      long: याकोब
+      short: याको
+    Mark:
+      short: मर्कू

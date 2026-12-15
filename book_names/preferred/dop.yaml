@@ -1,0 +1,85 @@
+default:
+  Gen: {"long": "Kɑncɑɑlɑɣɑ", "short": "Kɑncɑɑlɑɣɑ"}
+  Exod: {"long": "Lɩɩʋ", "short": "Lɩɩʋ"}
+  Lev: {"long": "Lefii", "short": "Lefii"}
+  Num: {"long": "Kʋkɑlʋɣʋ", "short": "Kʋkɑlʋɣʋ"}
+  Deut: {"long": "Kʋsǝsɩɩtʋ Lɛlʋɣʋ", "short": "Kʋsǝsɩɩtʋ Lɛlʋɣʋ"}
+  Josh: {"long": "Yosuwee", "short": "Yosuwee"}
+  Judg: {"long": "Pɑɑsǝnlɑɑ", "short": "Pɑɑsǝnlɑɑ"}
+  Ruth: {"long": "Luuti", "short": "Luuti"}
+  1Sam: {"long": "Sɑmiyɛɛlɩ I", "short": "Sɑmiyɛɛlɩ I"}
+  2Sam: {"long": "Sɑmiyɛɛlɩ II", "short": "Sɑmiyɛɛlɩ II"}
+  1Kgs: {"long": "Awulɑɑ I", "short": "Awulɑɑ I"}
+  2Kgs: {"long": "Awulɑɑ II", "short": "Awulɑɑ II"}
+  1Chr: {"long": "Kʋtɔɔsʋtʋ I", "short": "Kʋtɔɔsʋtʋ I"}
+  2Chr: {"long": "Kʋtɔɔsʋtʋ II", "short": "Kʋtɔɔsʋtʋ II"}
+  Ezra: {"long": "Ɩsǝtǝlɑsɩ", "short": "Ɩsǝtǝlɑsɩ"}
+  Neh: {"long": "Nehemii", "short": "Nehemii"}
+  Esth: {"long": "Ɩsǝtɛɛ", "short": "Ɩsǝtɛɛ"}
+  Job: {"long": "Soopu", "short": "Soopu"}
+  Ps: {"long": "Yontu", "short": "Yontu"}
+  Prov: {"long": "Atuwɑ", "short": "Atuwɑ"}
+  Eccl: {"long": "Ləmɑɣɑsɛɛ tʋ", "short": "Ləmɑɣɑsɛɛ tʋ"}
+  Song: {"long": "Yontu Tɑɑ Yontu", "short": "Yontu Tɑɑ Yontu"}
+  Isa: {"long": "Ɩsɑyii", "short": "Ɩsɑyii"}
+  Jer: {"long": "Selemii", "short": "Selemii"}
+  Lam: {"long": "Wulɑ", "short": "Wulɑ"}
+  Ezek: {"long": "Ɩsekiyɛɛlɩ", "short": "Ɩsekiyɛɛlɩ"}
+  Dan: {"long": "Tɑniyɛɛlɩ", "short": "Tɑniyɛɛlɩ"}
+  Hos: {"long": "Osee", "short": "Osee"}
+  Joel: {"long": "Sowɛɛlɩ", "short": "Sowɛɛlɩ"}
+  Amos: {"long": "Amɔɔsɩ", "short": "Amɔɔsɩ"}
+  Obad: {"long": "Apitiyɑɑsɩ", "short": "Apitiyɑɑsɩ"}
+  Jonah: {"long": "Yonɑɑsɩ", "short": "Yonɑɑsɩ"}
+  Mic: {"long": "Misee", "short": "Misee"}
+  Nah: {"long": "Nɑhum", "short": "Nɑhum"}
+  Hab: {"long": "Hɑpɑkuku", "short": "Hɑpɑkuku"}
+  Zeph: {"long": "Sofoni", "short": "Sofoni"}
+  Hag: {"long": "Asee", "short": "Asee"}
+  Zech: {"long": "Sɑkɑlɩ", "short": "Sɑkɑlɩ"}
+  Mal: {"long": "Mɑlɑsi", "short": "Mɑlɑsi"}
+  Matt: {"long": "Mɑtiyee", "short": "Mɑtiyee"}
+  Mark: {"long": "Mɑlǝkɩ", "short": "Mɑlǝkɩ"}
+  Luke: {"long": "Luku", "short": "Luku"}
+  John: {"long": "Yohɑɑnɩ", "short": "Yohɑɑnɩ"}
+  Acts: {"long": "Tillɑɑ Tǝmlɛ", "short": "Tillɑɑ Tǝmlɛ"}
+  Rom: {"long": "Lom", "short": "Lom"}
+  1Cor: {"long": "Kɔlɛntɩ I", "short": "Kɔlɛntɩ I"}
+  2Cor: {"long": "Kɔlɛntɩ II", "short": "Kɔlɛntɩ II"}
+  Gal: {"long": "Kɑlɑtɩ", "short": "Kɑlɑtɩ"}
+  Eph: {"long": "Ɩfeesu", "short": "Ɩfeesu"}
+  Phil: {"long": "Filipʋ", "short": "Filipʋ"}
+  Col: {"long": "Kolosi", "short": "Kolosi"}
+  1Thess: {"long": "Tɛsɑlonikɩ I", "short": "Tɛsɑlonikɩ I"}
+  2Thess: {"long": "Tɛsɑlonikɩ II", "short": "Tɛsɑlonikɩ II"}
+  1Tim: {"long": "Timotee I", "short": "Timotee I"}
+  2Tim: {"long": "Timotee II", "short": "Timotee II"}
+  Titus: {"long": "Titʋ", "short": "Titʋ"}
+  Phlm: {"long": "Filemɔŋ", "short": "Filemɔŋ"}
+  Heb: {"long": "Hepǝlɑ", "short": "Hepǝlɑ"}
+  Jas: {"long": "Sɑɑkɩ", "short": "Sɑɑkɩ"}
+  1Pet: {"long": "Piyɛɛ I", "short": "Piyɛɛ I"}
+  2Pet: {"long": "Piyɛɛ II", "short": "Piyɛɛ II"}
+  1John: {"long": "Yohɑɑnɩ I", "short": "Yohɑɑnɩ I"}
+  2John: {"long": "Yohɑɑnɩ II", "short": "Yohɑɑnɩ II"}
+  3John: {"long": "Yohɑɑnɩ III", "short": "Yohɑɑnɩ III"}
+  Jude: {"long": "Yuti", "short": "Yuti"}
+  Rev: {"long": "Kukulutu", "short": "Kukulutu"}
+  Tob: {"long": "Tob", "short": "Tob"}
+  Jdt: {"long": "Jdt", "short": "Jdt"}
+  GkEsth: {"long": "GkEsth", "short": "GkEsth"}
+  Wis: {"long": "Wis", "short": "Wis"}
+  Sir: {"long": "Sir", "short": "Sir"}
+  Bar: {"long": "Bar", "short": "Bar"}
+  PrAzar: {"long": "PrAzar", "short": "PrAzar"}
+  Sus: {"long": "Sus", "short": "Sus"}
+  Bel: {"long": "Bel", "short": "Bel"}
+  SgThree: {"long": "SgThree", "short": "SgThree"}
+  EpJer: {"long": "EpJer", "short": "EpJer"}
+  1Macc: {"long": "1Macc", "short": "1Macc"}
+  2Macc: {"long": "2Macc", "short": "2Macc"}
+  3Macc: {"long": "3Macc", "short": "3Macc"}
+  4Macc: {"long": "4Macc", "short": "4Macc"}
+  1Esd: {"long": "1Esd", "short": "1Esd"}
+  2Esd: {"long": "2Esd", "short": "2Esd"}
+  PrMan: {"long": "PrMan", "short": "PrMan"}

@@ -3,3 +3,6 @@
 remove_books:
   # The parser has no separate Psalm 151 book (it reads Psalm 151 as a chapter of Psalms), so this entry can't work. Its names were: 151-ე ფსალმუნი, Psalm 151
   - Ps151
+books:
+  - osis: Ps
+    texts: ["ფსალმუნი", "ფსალმუნები"]

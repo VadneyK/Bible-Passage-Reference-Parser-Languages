@@ -324,6 +324,7 @@
     - Jób
 - osis: Ps
   texts:
+    - Zsoltár
     - Zsoltárok
     - Zsolt
     - Ps
@@ -516,6 +517,8 @@
     - Jn
 - osis: John
   texts:
+    - János evangéliuma
+    - AZ ÖRÖMHÍR JÁNOS SZERINT
     - John
 - osis: Acts
   texts:
@@ -952,3 +955,208 @@
     - 1 Makkabeusok
     - 1Macc
     - 1 Mak
+- osis: Neh
+  texts:
+    - Nehémiás
+    - Nehémiás könyve
+- osis: Song
+  texts:
+    - Énekek
+- osis: Zeph
+  texts:
+    - Sofóniás
+    - Zofóniás próféta könyve
+- osis: Gal
+  texts:
+    - Galátzia
+    - Pál levele a galatákhoz
+- osis: Eph
+  texts:
+    - Efézus
+    - Pál levele az efezusiakhoz
+    - Pál Leve levele az Efézusiakhoz
+- osis: 1Thess
+  texts:
+    - 1 Thessalonika
+    - Pál első levele a thesszalonikaiakhoz
+    - Pál első levele a Tesszalonikaiakhoz
+- osis: 2Thess
+  texts:
+    - 2 Thessalonika
+    - Pál második levele a thesszalonikaiakhoz
+    - Pál második levele a Tesszalonikaiakhoz
+- osis: 1Tim
+  texts:
+    - 1 Timótheus
+    - Pál első levele Timóteushoz
+- osis: 2Tim
+  texts:
+    - 2 Timótheus
+    - Pál második levele Timóteushoz
+- osis: Gen
+  texts:
+    - Mózes első könyve
+- osis: Exod
+  texts:
+    - Mózes második könyve
+- osis: Lev
+  texts:
+    - Mózes harmadik könyve
+- osis: Num
+  texts:
+    - Mózes negyedik könyve
+- osis: Josh
+  texts:
+    - Józsué könyve
+- osis: Judg
+  texts:
+    - A bírák könyve
+- osis: Ruth
+  texts:
+    - Ruth könyve
+- osis: 1Sam
+  texts:
+    - Sámuel első könyve
+- osis: 2Sam
+  texts:
+    - Sámuel második könyve
+- osis: 1Kgs
+  texts:
+    - A királyok első könyve
+- osis: 2Kgs
+  texts:
+    - A királyok második könyve
+- osis: 1Chr
+  texts:
+    - A krónikák első könyve
+    - 1Krónikák
+- osis: 2Chr
+  texts:
+    - A krónikák második könyve
+    - 2Krónikák
+- osis: Ezra
+  texts:
+    - Ezsdrás könyve
+- osis: Esth
+  texts:
+    - Eszter könyve
+- osis: Job
+  texts:
+    - Jób könyve
+- osis: Prov
+  texts:
+    - A példabeszédek könyve
+- osis: Eccl
+  texts:
+    - A prédikátor könyve
+- osis: Isa
+  texts:
+    - Ézsaiás próféta könyve
+- osis: Jer
+  texts:
+    - Jeremiás próféta könyve
+- osis: Ezek
+  texts:
+    - Ezékiel próféta könyve
+- osis: Dan
+  texts:
+    - Dániel próféta könyve
+- osis: Hos
+  texts:
+    - Hóseás próféta könyve
+- osis: Joel
+  texts:
+    - Jóel próféta könyve
+- osis: Amos
+  texts:
+    - Ámósz próféta könyve
+    - Ámósz
+- osis: Obad
+  texts:
+    - Abdiás próféta könyve
+- osis: Jonah
+  texts:
+    - Jónás próféta könyve
+- osis: Mic
+  texts:
+    - Mikeás próféta könyve
+- osis: Nah
+  texts:
+    - Náhum próféta könyve
+- osis: Hab
+  texts:
+    - Habakuk próféta könyve
+- osis: Hag
+  texts:
+    - Haggeus próféta könyve
+- osis: Zech
+  texts:
+    - Zakariás próféta könyve
+- osis: Mal
+  texts:
+    - Malakiás próféta könyve
+- osis: Matt
+  texts:
+    - Máté evangéliuma
+    - Az Öröhír Máté szerint
+- osis: Mark
+  texts:
+    - Márk evangéliuma
+    - Az Öröhír Márk szerint
+- osis: Luke
+  texts:
+    - Lukács evangéliuma
+    - Az örömhír Lukács szerint
+- osis: Rom
+  texts:
+    - Pál levele a rómaiakhoz
+- osis: 1Cor
+  texts:
+    - Pál első levele a korinthusiakhoz
+    - Pál első levele a Korintusiakhoz
+- osis: 2Cor
+  texts:
+    - Pál második levele a korinthusiakhoz
+    - Pál második levele a Korintusiakhoz
+- osis: Phil
+  texts:
+    - Pál levele a filippiekhez
+- osis: Col
+  texts:
+    - Pál levele a kolosséiakhoz
+    - Pál levele a Kolosszéiakhoz
+- osis: Titus
+  texts:
+    - Pál levele Tituszhoz
+- osis: Phlm
+  texts:
+    - Pál levele Filemonhoz
+- osis: Heb
+  texts:
+    - A zsidókhoz írt levél
+    - Levél a Héberekhez
+- osis: Jas
+  texts:
+    - Jakab levele
+- osis: 1Pet
+  texts:
+    - Péter első levele
+- osis: 2Pet
+  texts:
+    - Péter második levele
+- osis: 1John
+  texts:
+    - János első levele
+- osis: 2John
+  texts:
+    - János második levele
+- osis: 3John
+  texts:
+    - János harmadik levele
+- osis: Jude
+  texts:
+    - Júdás levele
+- osis: Rev
+  texts:
+    - A jelenések könyve
+    - Jelenések könyve

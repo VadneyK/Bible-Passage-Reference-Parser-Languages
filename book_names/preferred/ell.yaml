@@ -3,10 +3,10 @@ default:
     long: Α΄ Χρονικων
     short: Α΄ Χρ
   1Cor:
-    long: Προσ Κορινθιουσ Α΄
+    long: Προς Κορινθιους Α΄
     short: Α΄ Κορ
   1Esd:
-    long: Α΄ Εσδρασ
+    long: Α΄ Εσδρας
     short: Α΄ Εσδ
   1John:
     long: Α΄ Ιωαννου
@@ -24,16 +24,16 @@ default:
     long: Α΄ Σαμουηλ
     short: Α΄ Σαμ
   1Thess:
-    long: Προσ Θεσσαλονικεισ Α΄
+    long: Προς Θεσσαλονικεις Α΄
     short: Α΄ Θεσ
   1Tim:
-    long: Α΄ Προσ Τιμοθεον
+    long: Α΄ Προς Τιμοθεον
     short: Α΄ Τιμ
   2Chr:
     long: Β΄ Χρονικων
     short: Β΄ Χρ
   2Cor:
-    long: Προσ Κορινθιουσ Β΄
+    long: Προς Κορινθιους Β΄
     short: Β΄ Κορ
   2John:
     long: Β΄ Ιωαννου
@@ -51,10 +51,10 @@ default:
     long: Β΄ Σαμουηλ
     short: Β΄ Σαμ
   2Thess:
-    long: Προσ Θεσσαλονικεισ Β΄
+    long: Προς Θεσσαλονικεις Β΄
     short: Β΄ Θεσ
   2Tim:
-    long: Β΄ Προσ Τιμοθεον
+    long: Β΄ Προς Τιμοθεον
     short: Β΄ Τιμ
   3John:
     long: Γ΄ Ιωαννου
@@ -63,16 +63,16 @@ default:
     long: Γ΄ Μακκαβαιων
     short: Γ΄ Μακ
   Acts:
-    long: Πραξεισ Αποστολων
+    long: Πραξεις Αποστολων
     short: Πραξ
   Amos:
-    long: Αμωσ
+    long: Αμως
     short: Αμ
   Bar:
     long: Βαρουχ
     short: Βαρ
   Col:
-    long: Προσ Κολοσσαεισ
+    long: Προς Κολοσσαεις
     short: Κολ
   Dan:
     long: Δανιηλ
@@ -84,13 +84,13 @@ default:
     long: Δευτερονομιον
     short: Δτ
   Eccl:
-    long: Εκκλησιαστησ
+    long: Εκκλησιαστης
     short: Εκ
   EpJer:
     long: Επιστολη Ιερεμιου
     short: ΕπΙ
   Eph:
-    long: Προσ Εφεσιουσ
+    long: Προς Εφεσιους
     short: Εφ
   Esth:
     long: Εσθηρ
@@ -99,34 +99,34 @@ default:
     long: Εσθηρ G
     short: Εσθρ
   Exod:
-    long: Εξοδοσ
+    long: Εξοδος
     short: Εξ
   Ezek:
     long: Ιεζεκιηλ
     short: Ιεζ
   Ezra:
-    long: Εσδρασ
+    long: Εσδρας
     short: Εσδ
   Gal:
-    long: Προσ Γαλατασ
+    long: Προς Γαλατας
     short: Γαλ
   Gen:
-    long: Γενεσισ
+    long: Γενεσις
     short: Γεν
   Hab:
     long: Αββακουμ
     short: Αβ
   Hag:
-    long: Αγγαιοσ
+    long: Αγγαιος
     short: Αγγ
   Heb:
-    long: Προσ Εβραιουσ
+    long: Προς Εβραιους
     short: Εβρ
   Hos:
     long: Ωσηε
     short: Ωσ
   Isa:
-    long: Ησαϊασ
+    long: Ησαϊας
     short: Ησ
   Jas:
     long: Ιακωβου
@@ -135,7 +135,7 @@ default:
     long: Ιουδιθ
     short: Ιδθ
   Jer:
-    long: Ιερεμιασ
+    long: Ιερεμιας
     short: Ιερ
   Job:
     long: Ιωβ
@@ -147,10 +147,10 @@ default:
     long: Κατα Ιωαννην
     short: Ιω
   Jonah:
-    long: Ιωνασ
+    long: Ιωνας
     short: Ιων
   Josh:
-    long: Ιησουσ Του Ναυη
+    long: Ιησους Του Ναυη
     short: Ιησ
   Jude:
     long: Ιουδα
@@ -168,7 +168,7 @@ default:
     long: Κατα Λουκαν
     short: Λκ
   Mal:
-    long: Μαλαχιασ
+    long: Μαλαχιας
     short: Μαλ
   Mark:
     long: Κατα Μαρκον
@@ -177,13 +177,13 @@ default:
     long: Κατα Ματθαιον
     short: Μτ
   Mic:
-    long: Μιχαιασ
+    long: Μιχαιας
     short: Μιχ
   Nah:
     long: Ναουμ
     short: Νμ
   Neh:
-    long: Νεεμιασ
+    long: Νεεμιας
     short: Νε
   Num:
     long: Αριθμοι
@@ -192,10 +192,10 @@ default:
     long: Οβδιου
     short: Οβδ
   Phil:
-    long: Προσ Φιλιππησιουσ
+    long: Προς Φιλιππησιους
     short: Φιλ
   Phlm:
-    long: Προσ Φιλημονα
+    long: Προς Φιλημονα
     short: Φλμ
   Prov:
     long: Παροιμιαι
@@ -207,7 +207,7 @@ default:
     long: Αποκαλυψη Ιωαννου
     short: Απ
   Rom:
-    long: Προσ Ρωμαιουσ
+    long: Προς Ρωμαιους
     short: Ρωμ
   Ruth:
     long: Ρουθ
@@ -219,26 +219,26 @@ default:
     long: Ασμα Ασματων
     short: Ασμ
   Titus:
-    long: Προσ Τιτον
+    long: Προς Τιτον
     short: Τιτ
   Tob:
     long: Τωβιτ
     short: Τωβ
   Wis:
-    long: Σοφια Σολομωντοσ
+    long: Σοφια Σολομωντος
     short: Σολ
   Zech:
-    long: Ζαχαριασ
+    long: Ζαχαριας
     short: Ζαχ
   Zeph:
-    long: Σοφονιασ
+    long: Σοφονιας
     short: Σφν
 translations:
   fpb:
     1Chr:
       short: Α΄ Χρονικων
     1Cor:
-      short: Προσ Κορινθιουσ Α΄
+      short: Προς Κορινθιους Α΄
     1John:
       short: Α΄ Ιωαννου
     1Kgs:
@@ -248,13 +248,13 @@ translations:
     1Sam:
       short: Α΄ Σαμουηλ
     1Thess:
-      short: Προσ Θεσσαλονικεισ Α΄
+      short: Προς Θεσσαλονικεις Α΄
     1Tim:
-      short: Α΄ Προσ Τιμοθεον
+      short: Α΄ Προς Τιμοθεον
     2Chr:
       short: Β΄ Χρονικων
     2Cor:
-      short: Προσ Κορινθιουσ Β΄
+      short: Προς Κορινθιους Β΄
     2John:
       short: Β΄ Ιωαννου
     2Kgs:
@@ -264,59 +264,59 @@ translations:
     2Sam:
       short: Β΄ Σαμουηλ
     2Thess:
-      short: Προσ Θεσσαλονικεισ Β΄
+      short: Προς Θεσσαλονικεις Β΄
     2Tim:
-      short: Β΄ Προσ Τιμοθεον
+      short: Β΄ Προς Τιμοθεον
     3John:
       short: Γ΄ Ιωαννου
     Acts:
-      short: Πραξεισ Αποστολων
+      short: Πραξεις Αποστολων
     Amos:
-      short: Αμωσ
+      short: Αμως
     Col:
-      short: Προσ Κολοσσαεισ
+      short: Προς Κολοσσαεις
     Dan:
       short: Δανιηλ
     Deut:
       short: Δευτερονομιον
     Eccl:
-      short: Εκκλησιαστησ
+      short: Εκκλησιαστης
     Eph:
-      short: Προσ Εφεσιουσ
+      short: Προς Εφεσιους
     Esth:
       short: Εσθηρ
     Exod:
-      short: Εξοδοσ
+      short: Εξοδος
     Ezek:
       short: Ιεζεκιηλ
     Ezra:
-      short: Εσδρασ
+      short: Εσδρας
     Gal:
-      short: Προσ Γαλατασ
+      short: Προς Γαλατας
     Gen:
-      short: Γενεσισ
+      short: Γενεσις
     Hab:
       short: Αββακουμ
     Hag:
-      short: Αγγαιοσ
+      short: Αγγαιος
     Heb:
-      short: Προσ Εβραιουσ
+      short: Προς Εβραιους
     Hos:
       short: Ωσηε
     Isa:
-      short: Ησαϊασ
+      short: Ησαϊας
     Jas:
       short: Ιακωβου
     Jer:
-      short: Ιερεμιασ
+      short: Ιερεμιας
     Joel:
       short: Ιωηλ
     John:
       short: Κατα Ιωαννην
     Jonah:
-      short: Ιωνασ
+      short: Ιωνας
     Josh:
-      short: Ιησουσ Του Ναυη
+      short: Ιησους Του Ναυη
     Judg:
       short: Κριται
     Lam:
@@ -326,25 +326,25 @@ translations:
     Luke:
       short: Κατα Λουκαν
     Mal:
-      short: Μαλαχιασ
+      short: Μαλαχιας
     Mark:
       short: Κατα Μαρκον
     Matt:
       short: Κατα Ματθαιον
     Mic:
-      short: Μιχαιασ
+      short: Μιχαιας
     Nah:
       short: Ναουμ
     Neh:
-      short: Νεεμιασ
+      short: Νεεμιας
     Num:
       short: Αριθμοι
     Obad:
       short: Οβδιου
     Phil:
-      short: Προσ Φιλιππησιουσ
+      short: Προς Φιλιππησιους
     Phlm:
-      short: Προσ Φιλημονα
+      short: Προς Φιλημονα
     Prov:
       short: Παροιμιαι
     Ps:
@@ -352,19 +352,19 @@ translations:
     Rev:
       short: Αποκαλυψη Ιωαννου
     Rom:
-      short: Προσ Ρωμαιουσ
+      short: Προς Ρωμαιους
     Song:
       short: Ασμα Ασματων
     Titus:
-      short: Προσ Τιτον
+      short: Προς Τιτον
     Zech:
-      short: Ζαχαριασ
+      short: Ζαχαριας
     Zeph:
-      short: Σοφονιασ
+      short: Σοφονιας
   lmgnt:
     1Cor:
-      long: Πρωτη Επιστολη Προσ Κορινθιουσ
-      short: Πρωτη Επιστολη Προσ Κορινθιουσ
+      long: Πρωτη Επιστολη Προς Κορινθιους
+      short: Πρωτη Επιστολη Προς Κορινθιους
     1John:
       long: Πρωτη Επιστολη Ιωαννου
       short: Πρωτη Επιστολη Ιωαννου
@@ -372,14 +372,14 @@ translations:
       long: Πρωτη Επιστολη Πετρου
       short: Πρωτη Επιστολη Πετρου
     1Thess:
-      long: Πρωτη Επιστολη Προσ Θεσσαλονικεισ
-      short: Πρωτη Επιστολη Προσ Θεσσαλονικεισ
+      long: Πρωτη Επιστολη Προς Θεσσαλονικεις
+      short: Πρωτη Επιστολη Προς Θεσσαλονικεις
     1Tim:
-      long: Πρωτη Επιστολη Προσ Τιμοθεον
-      short: Πρωτη Επιστολη Προσ Τιμοθεον
+      long: Πρωτη Επιστολη Προς Τιμοθεον
+      short: Πρωτη Επιστολη Προς Τιμοθεον
     2Cor:
-      long: Δευτερη Επιστολη Προσ Κορινθιουσ
-      short: Δευτερη Επιστολη Προσ Κορινθιουσ
+      long: Δευτερη Επιστολη Προς Κορινθιους
+      short: Δευτερη Επιστολη Προς Κορινθιους
     2John:
       long: Δευτερη Επιστολη Ιωαννου
       short: Δευτερη Επιστολη Ιωαννου
@@ -387,29 +387,29 @@ translations:
       long: Δευτερη Επιστολη Πετρου
       short: Δευτερη Επιστολη Πετρου
     2Thess:
-      long: Δευτερη Επιστολη Προσ Θεσσαλονικεισ
-      short: Δευτερη Επιστολη Προσ Θεσσαλονικεισ
+      long: Δευτερη Επιστολη Προς Θεσσαλονικεις
+      short: Δευτερη Επιστολη Προς Θεσσαλονικεις
     2Tim:
-      long: Δευτερη Επιστολη Προσ Τιμοθεον
-      short: Δευτερη Επιστολη Προσ Τιμοθεον
+      long: Δευτερη Επιστολη Προς Τιμοθεον
+      short: Δευτερη Επιστολη Προς Τιμοθεον
     3John:
       long: Τριτη Επιστολη Ιωαννου
       short: Τριτη Επιστολη Ιωαννου
     Acts:
-      long: Πραξεισ Των Αποστολων
-      short: Πραξεισ Των Αποστολων
+      long: Πραξεις Των Αποστολων
+      short: Πραξεις Των Αποστολων
     Col:
-      long: Επιστολη Προσ Κολοσσαεισ
-      short: Επιστολη Προσ Κολοσσαεισ
+      long: Επιστολη Προς Κολοσσαεις
+      short: Επιστολη Προς Κολοσσαεις
     Eph:
-      long: Επιστολη Προσ Εφεσιουσ
-      short: Επιστολη Προσ Εφεσιουσ
+      long: Επιστολη Προς Εφεσιους
+      short: Επιστολη Προς Εφεσιους
     Gal:
-      long: Επιστολη Προσ Γαλατασ
-      short: Επιστολη Προσ Γαλατασ
+      long: Επιστολη Προς Γαλατας
+      short: Επιστολη Προς Γαλατας
     Heb:
-      long: Επιστολη Προσ Εβραιουσ
-      short: Επιστολη Προσ Εβραιουσ
+      long: Επιστολη Προς Εβραιους
+      short: Επιστολη Προς Εβραιους
     Jas:
       long: Επιστολη Ιακωβου
       short: Επιστολη Ιακωβου
@@ -429,20 +429,20 @@ translations:
       long: Το Κατα Ματθαιον Ευαγγελιο
       short: Το Κατα Ματθαιον Ευαγγελιο
     Phil:
-      long: Επιστολη Προσ Φιλιππησιουσ
-      short: Επιστολη Προσ Φιλιππησιουσ
+      long: Επιστολη Προς Φιλιππησιους
+      short: Επιστολη Προς Φιλιππησιους
     Phlm:
-      long: Επιστολη Προσ Φιλημονα
-      short: Επιστολη Προσ Φιλημονα
+      long: Επιστολη Προς Φιλημονα
+      short: Επιστολη Προς Φιλημονα
     Rev:
       long: Αποκαλυψη Του Ιωαννου
       short: Αποκαλυψη Του Ιωαννου
     Rom:
-      long: Επιστολη Προσ Ρωμαιουσ
-      short: Επιστολη Προσ Ρωμαιουσ
+      long: Επιστολη Προς Ρωμαιους
+      short: Επιστολη Προς Ρωμαιους
     Titus:
-      long: Επιστολη Προσ Τιτον
-      short: Επιστολη Προσ Τιτον
+      long: Επιστολη Προς Τιτον
+      short: Επιστολη Προς Τιτον
   smy1859:
     Acts:
       long: Praxis
@@ -452,4 +452,4 @@ translations:
       short: Lucan
   ntv:
     Rev:
-      long: Αποκαλυψισ Ιωαννου
+      long: Αποκαλυψις Ιωαννου

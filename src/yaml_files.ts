@@ -1,169 +1,73 @@
-import { readFile } from "fs/promises";
+import type { TranslationRow } from "./translations";
+import { readFile } from "node:fs/promises";
 import YAML from "yaml";
 import { langCodeToFileBase } from "./lang_code_utils";
 import { applyLanguageOverridesFile } from "./overrides";
 
 type UnknownRecord = Record<string, unknown>;
-
 type LanguageData = {
-	variables?: UnknownRecord;
-	ordinals?: unknown;
-	options?: UnknownRecord;
-	books?: unknown[];
-	translations?: unknown[];
-};
-
-type MergedLanguageData = {
 	variables: UnknownRecord;
-	ordinals?: unknown;
 	options: UnknownRecord;
+	ordinals: unknown[];
 	books: unknown[];
-	translations?: unknown[];
+	translations: TranslationRow[];
 };
 
-type GetYamlDataOptions = {
-	cross?: boolean;
-};
-
-function dedupeArrayItems<T>(items: T[]): T[] {
-	const seen = new Set<string>();
-	const out: T[] = [];
-	for (const item of items) {
-		const key = JSON.stringify(item);
-		if (seen.has(key)) continue;
-		seen.add(key);
-		out.push(item);
-	}
-	return out;
-}
-
-function mergeVariables(base: UnknownRecord, incoming: UnknownRecord): void {
-	for (const [key, incomingValue] of Object.entries(incoming)) {
-		if (!(key in base)) {
-			base[key] = incomingValue;
-			continue;
+function mergeLists(base: UnknownRecord, incoming: UnknownRecord, keys = Object.keys(incoming)): void {
+	for (const key of keys) {
+		const values = incoming[key];
+		if (!Array.isArray(values)) continue;
+		const current = Array.isArray(base[key]) ? base[key] : [];
+		const seen = new Set(current.map(value => JSON.stringify(value)));
+		for (const value of values) {
+			const id = JSON.stringify(value);
+			if (!seen.has(id)) current.push(value);
+			seen.add(id);
 		}
-		const baseValue = base[key];
-		if (Array.isArray(baseValue) && Array.isArray(incomingValue)) {
-			base[key] = dedupeArrayItems([...baseValue, ...incomingValue]);
-			continue;
-		}
-		base[key] = incomingValue;
+		base[key] = current;
 	}
 }
 
-function mergeCrossOptions(base: UnknownRecord, incoming?: UnknownRecord): void {
-	if (!incoming) return;
-	const additiveKeys = new Set([
-		"expand_characters",
-		"alternate_straight_apostrophe_characters"
-	]);
-	for (const [key, incomingValue] of Object.entries(incoming)) {
-		if (!additiveKeys.has(key)) {
-			continue;
+// Resolve defaults, overrides and translation rows independently. In particular,
+// a later language's defaults must not depend on which language came first.
+async function readLanguage(lang: string, dir: string, defaults: LanguageData, published: boolean): Promise<LanguageData> {
+	const file = langCodeToFileBase(lang);
+	const data = YAML.parse(await readFile(`${dir}/${file}.yaml`, "utf8")) ?? {};
+	await applyLanguageOverridesFile(data, dir, file);
+	const translations = [...(data.translations ?? [])];
+	if (!published) {
+		try {
+			const generated = YAML.parse(await readFile(`${dir}/gen/${file}-translations.yaml`, "utf8"));
+			translations.push(...(generated?.translations ?? []));
+		} catch (error) {
+			if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
 		}
-		if (!Array.isArray(incomingValue)) {
-			continue;
-		}
-		const current = Array.isArray(base[key]) ? (base[key] as unknown[]) : [];
-		base[key] = dedupeArrayItems([...current, ...incomingValue]);
 	}
-}
-
-export async function getYamlData(langs: string[], langDir: string, config: GetYamlDataOptions = {}): Promise<MergedLanguageData> {
-	// Start with empty defaults
-	let result: MergedLanguageData = {
-		variables: {},
-		options: {},
-		books: [],
-		translations: []
+	return {
+		variables: { ...defaults.variables, ...data.variables },
+		options: { ...structuredClone(defaults.options), ...data.options },
+		books: data.books ?? [],
+		ordinals: data.ordinals ?? [],
+		translations
 	};
-	const isCross = Boolean(config.cross);
-
-	// Load _defaults.yaml
-	try {
-		const defaultContent = await getFileContent(`${langDir}/_defaults.yaml`);
-		const defaultData: LanguageData = YAML.parse(defaultContent);
-		if (defaultData.variables) {
-			result.variables = { ...defaultData.variables };
-		}
-		if (defaultData.options) {
-			result.options = { ...defaultData.options };
-		}
-	} catch {
-		throw new Error(`Error loading _defaults.yaml from ${langDir}/_defaults.yaml. This file is required.`);
-	}
-
-	// Process each language in order
-	for (let i = 0; i < langs.length; i++) {
-		const lang = langs[i];
-		const fileContent = await getFileContent(`${langDir}/${langCodeToFileBase(lang)}.yaml`);
-		const parsed = YAML.parse(fileContent) as unknown;
-		const data: LanguageData = (parsed && typeof parsed === "object") ? (parsed as LanguageData) : {};
-		// Hand-maintained changes live beside the (often generated) language file so that regenerating it can't lose them.
-		await applyLanguageOverridesFile(data as Record<string, unknown>, langDir, langCodeToFileBase(lang));
-		
-		if (i === 0) {
-			// First language sets all variables and options
-			if (data.variables) {
-				result.variables = { ...result.variables, ...data.variables };
-			}
-			if (data.options) {
-				result.options = { ...result.options, ...data.options };
-			}
-			if (data.ordinals) {
-				result.ordinals = data.ordinals;
-			}
-			if (data.translations) {
-				result.translations = data.translations;
-			}
-			// Append generated translation rows, if any, after the hand-edited rows; duplicates resolve hand-first in parseTranslationRows.
-			try {
-				const genContent = await getFileContent(`${langDir}/gen/${langCodeToFileBase(lang)}-translations.yaml`);
-				const genData = YAML.parse(genContent) as LanguageData | null;
-				if (genData?.translations) {
-					result.translations = [...(result.translations ?? []), ...genData.translations];
-				}
-			} catch {
-				// Generated translations are optional.
-			}
-		} else if (isCross) {
-			if (data.variables) {
-				mergeVariables(result.variables, data.variables);
-			}
-			if (data.options) {
-				mergeCrossOptions(result.options, data.options);
-			}
-			if (data.ordinals) {
-				const current = Array.isArray(result.ordinals) ? result.ordinals : [];
-				const incoming = Array.isArray(data.ordinals) ? data.ordinals : [];
-				result.ordinals = dedupeArrayItems([...current, ...incoming]);
-			}
-			if (data.translations) {
-				const current = Array.isArray(result.translations) ? result.translations : [];
-				result.translations = dedupeArrayItems([...current, ...data.translations]);
-			}
-		}
-		
-		// Merge books from all languages
-		if (data.books) {
-			// Record current language's options for context
-			const currentOptions = i === 0 ? 
-				{ ...result.options, ...(data.options || {}) } : 
-				result.options;
-			
-			result.books = [...result.books, { start_language: lang, options: currentOptions }, ...data.books];
-		}
-	}
-
-	return result;
 }
 
-async function getFileContent(path: string): Promise<string> {
-	try { 
-		const content = await readFile(path, "utf8");
-		return content;
-	} catch {
-		throw new Error(`Error reading ${path}`);
+export async function getYamlData(langs: string[], dir: string, published = false) {
+	const defaults = YAML.parse(await readFile(`${dir}/_defaults.yaml`, "utf8"));
+	const sources: LanguageData[] = [];
+	for (const lang of langs) sources.push(await readLanguage(lang, dir, defaults, published));
+	const { variables, options } = structuredClone(sources[0]);
+	for (const source of sources.slice(1)) {
+		// Ordinals belong to numbered-book patterns, not the passage vocabulary.
+		mergeLists(variables, source.variables, ["first", "second", "third"]);
+		mergeLists(options, source.options, ["expand_characters", "alternate_straight_apostrophe_characters"]);
+		for (const key of ["number_prefix", "extra_chapter_verse_separators"]) {
+			options[key] = [...new Set(String(options[key] ?? "") + String(source.options[key] ?? ""))].join("");
+		}
 	}
+	if (sources.length > 1) {
+		const before = sources.map(source => (source.options.before_passage_allowed_characters as { regexp: string }).regexp);
+		options.before_passage_allowed_characters = { regexp: `(?:${[...new Set(before)].join("|")})` };
+	}
+	return { sources, variables, options, translations: sources.flatMap(source => source.translations) };
 }

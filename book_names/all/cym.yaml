@@ -1,3 +1,12 @@
+- osis: John
+  texts:
+    - S. Ioan
+- osis: 1Tim
+  texts:
+    - 1 Tymothiws
+- osis: Lam
+  texts:
+    - Galarnad Ieremia
 - osis: Gen
   texts:
     - Genesis
@@ -196,6 +205,8 @@
     - Job
 - osis: Ps
   texts:
+    - Psalm
+    - Psalmae
     - Psalmau
     - Salmau
     - Salm
@@ -579,6 +590,190 @@
   texts:
     - Yr Ychwanegiadau at Lyfr Esther
     - AddEsth
+- osis: Eccl
+  texts:
+    - Y Pregethwr
+    - Pregeth-wr
+- osis: GkEsth
+  texts:
+    - Yr ychwanegiadau at Esther
+    - Esther (Y Rhan Arall)
+    - Darn o lyfr Esther
+- osis: Acts
+  texts:
+    - Yr Actæ
+    - Yr Actau
+    - Gweithredoedd
+    - Gweithredoedd yr Apostolion
+- osis: Rom
+  texts:
+    - Ruueinieit
+- osis: 1Cor
+  texts:
+    - 1. Corinthieit
+- osis: 2Cor
+  texts:
+    - 2. Corinthieit
+- osis: Gal
+  texts:
+    - Galatieit
+    - Galathiaid
+- osis: Eph
+  texts:
+    - Ephesieit
+- osis: Phil
+  texts:
+    - Philippieit
+    - Philippiaid
+- osis: Col
+  texts:
+    - Colossieit
+- osis: 1Thess
+  texts:
+    - 1. Thessalonieit
+- osis: 2Thess
+  texts:
+    - 2. Thessalonieit
+- osis: Heb
+  texts:
+    - Ebraieit
+    - Hebræaid
+- osis: Jas
+  texts:
+    - Iaco
+- osis: 2Pet
+  texts:
+    - 2.Petr
+    - II. Petr
+- osis: Jude
+  texts:
+    - Iudas
+    - Iwdas
+    - Iuwdas
+- osis: Rev
+  texts:
+    - Gweledigeth
+    - Dadguddiad
+    - Gweledigaeth Ioan
+    - Dadguddiad Ioan
+- osis: EpJer
+  texts:
+    - Epistol Jeremi
+    - Epistola Dedicatoria
+- osis: Sus
+  texts:
+    - Susanna
+- osis: PrMan
+  texts:
+    - Gweddi Manasses
+- osis: 1Macc
+  texts:
+    - I Macabeiad
+    - 1.Machabæaid
+- osis: 2Macc
+  texts:
+    - II Macabeiad
+    - 2.Machabæaid
+- osis: Job
+  texts:
+    - Iöb
+    - Iob
+- osis: Isa
+  texts:
+    - Eshaiah
+    - Esay
+- osis: Matt
+  texts:
+    - S. Matthew
+    - Matthaw
+    - Matthew Lefi
+- osis: Mark
+  texts:
+    - S. Marc
+    - Ioan Marc
+- osis: Luke
+  texts:
+    - S. Luc
+    - Luk
+    - Luwc
+- osis: 2Tim
+  texts:
+    - 2 Tymothiws
+- osis: Titus
+  texts:
+    - Tytws
+- osis: Phlm
+  texts:
+    - Phylomenes
+- osis: Obad
+  texts:
+    - Obadia
+    - Abdias
+- osis: Jonah
+  texts:
+    - Iona
+    - Ionas
+- osis: Zeph
+  texts:
+    - Tsephanïah
+    - Sophonia
+- osis: Mal
+  texts:
+    - Malaci
+- osis: Josh
+  texts:
+    - Iosuah
+- osis: Judg
+  texts:
+    - Barn-wŷr
+- osis: Neh
+  texts:
+    - 2.Esdras neu Nehemias
+- osis: Prov
+  texts:
+    - Diharebion
+- osis: Song
+  texts:
+    - Caniadau Salomon
+- osis: Jer
+  texts:
+    - Ieremi
+- osis: Lam
+  texts:
+    - Galarnad Ieremi
+- osis: Hos
+  texts:
+    - Osea
+- osis: Joel
+  texts:
+    - Ioel
+- osis: Mic
+  texts:
+    - Michaes
+- osis: Hag
+  texts:
+    - Aggeus
+- osis: Zech
+  texts:
+    - Zacharias
+- osis: 1Esd
+  texts:
+    - 3.Esdras
+- osis: 2Esd
+  texts:
+    - 4.Esdras
+- osis: Tob
+  texts:
+    - Tobias
+- osis: Jdt
+  texts:
+    - Iudith
+- osis: Wis
+  texts:
+    - Doethineb
+- osis: SgThree
+  texts:
+    - Cân y tri llangc
 - osis:
     - Isa
     - Ezra

@@ -130,9 +130,6 @@
   texts:
     - Obadiya
     - Obad
-- osis: Jonah
-  texts:
-    - Jona
 - osis: Mic
   texts:
     - Maika
@@ -285,8 +282,11 @@
 - osis: Jude
   texts:
     - Jud
+- osis: Jonah
+  texts:
+    - Jona
 - osis:
-    - Jonah
     - John
+    - Jonah
   texts:
     - Jon

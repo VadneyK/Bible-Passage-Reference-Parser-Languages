@@ -12,7 +12,7 @@ default:
     long: 1 Rênghai
     short: 1 Rng
   1Pet:
-    long: 1 Petera toc2 1 Petera
+    long: 1 Petera
     short: 1 Pet
   1Sam:
     long: 1 Samuela
@@ -21,7 +21,7 @@ default:
     long: 1 Thesalonika
     short: 1 Thes
   1Tim:
-    long: 1 Timothea toc2 1 Timothea
+    long: 1 Timothea
     short: 1 Tim
   2Chr:
     long: 2 Thurchi Suina
@@ -36,16 +36,16 @@ default:
     long: 2 Rênghai
     short: 2 Rng
   2Pet:
-    long: 2 Petera toc2 2 Petera
+    long: 2 Petera
     short: 2 Pet
   2Sam:
     long: 2 Samuela
     short: 2 Sam
   2Thess:
-    long: 2 Thesalonika toc2 2 Thesalonika
+    long: 2 Thesalonika
     short: 2 Thes
   2Tim:
-    long: 2 Timothea toc2 2 Timothea
+    long: 2 Timothea
     short: 2 Tim
   3John:
     long: 3 Johana
@@ -96,7 +96,7 @@ default:
     long: Hagaia
     short: Hag
   Heb:
-    long: Hebrai toc2 Hebrai
+    long: Hebrai
     short: Heb
   Hos:
     long: Hosea
@@ -105,7 +105,7 @@ default:
     long: Isaia
     short: Isa
   Jas:
-    long: Jakoba toc2 Jakoba
+    long: Jakoba
     short: Jak
   Jer:
     long: Jeremia
@@ -168,7 +168,7 @@ default:
     long: Filipi
     short: Fil
   Phlm:
-    long: Filemona toc2 Filemona
+    long: Filemona
     short: Film
   Prov:
     long: Thuvârhai
@@ -189,7 +189,7 @@ default:
     long: Hlahai Hla
     short: Hla
   Titus:
-    long: Tita toc2 Tita
+    long: Tita
     short: Tit
   Zech:
     long: Zakaria

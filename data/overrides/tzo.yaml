@@ -1,0 +1,7 @@
+books:
+  - osis: Ps
+    texts: ["Salmo"]
+  - osis: PrAzar
+    texts: ["Daniel (dc) (PrAzar)"]
+  - osis: SgThree
+    texts: ["Daniel (dc) (SgThree)"]

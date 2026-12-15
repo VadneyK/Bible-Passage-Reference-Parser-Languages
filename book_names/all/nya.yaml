@@ -467,9 +467,15 @@
 - osis: DanGr
   texts:
     - Daniel Greek
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esr.
+- osis: Ps
+  texts:
+    - Masalmo
+- osis: Jdt
+  texts:
+    - Yuditi
 - osis:
     - Dan
     - DanGr

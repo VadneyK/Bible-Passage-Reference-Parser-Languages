@@ -748,21 +748,21 @@
     - ዳንኤል
     - ዳን.
     - ዳን
-- osis: EsthGr
-  texts:
-    - መጽ​ሐፈ አስ​ቴር
 - osis: Esth
   texts:
     - አስቴር
     - አስ
+- osis: GkEsth
+  texts:
+    - መጽ​ሐፈ አስ​ቴር
 - osis:
     - DanGr
     - Dan
   texts:
     - ትንቢተ ዳንኤል
 - osis:
-    - EsthGr
     - Esth
+    - GkEsth
   texts:
     - መጽሐፈ አስቴር
     - አስ.

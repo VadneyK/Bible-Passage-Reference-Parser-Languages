@@ -162,6 +162,11 @@ var bcv_regexps = class {
             regexp: /(?:^|(?<=[^\p{L}]))(Gyud?)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
           },
           {
+            osis: ["Phlm"],
+            testament: "n",
+            regexp: /(?:^|(?<=[^\p{L}]))(Filimɔn)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu
+          },
+          {
             osis: ["Phil", "Phlm"],
             testament: "n",
             regexp: /(?:^|(?<=[^\p{L}]))(Fil)(?:(?=[\d\s\.?:,;\x1e\x1f&\(\)（）\[\]\/"’'\*=~\-–—])|$)/giu

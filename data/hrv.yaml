@@ -545,5 +545,49 @@ books:
       - Prva knjiga o Makabejcima
       - 1 Mak
       - 1Macc
+  - osis: Lev
+    texts: ["Levitski zakon"]
+  - osis: Prov
+    texts: ["Izreke"]
+  - osis: Ezek
+    texts: ["Ezekijel"]
+  - osis: Dan
+    texts: ["Danijel"]
+  - osis: 1Sam
+    texts: ["Samuel 1"]
+  - osis: 2Sam
+    texts: ["Samuel 2"]
+  - osis: 1Kgs
+    texts: ["Kraljevi 1"]
+  - osis: 2Kgs
+    texts: ["Kraljevi 2"]
+  - osis: 1Chr
+    texts: ["Ljetopisi 1"]
+  - osis: 2Chr
+    texts: ["Ljetopisi 2"]
+  - osis: Acts
+    texts: ["Djela"]
+  - osis: 1Cor
+    texts: ["Korinćanima 1"]
+  - osis: 2Cor
+    texts: ["Korinćanima 2"]
+  - osis: 1Thess
+    texts: ["Solunjanima 1"]
+  - osis: 2Thess
+    texts: ["Solunjanima 2"]
+  - osis: 1Tim
+    texts: ["Timoteju 1"]
+  - osis: 2Tim
+    texts: ["Timoteju 2"]
+  - osis: 1Pet
+    texts: ["Petrova 1"]
+  - osis: 2Pet
+    texts: ["Petrova 2"]
+  - osis: 1John
+    texts: ["Ivanova 1"]
+  - osis: 2John
+    texts: ["Ivanova 2"]
+  - osis: 3John
+    texts: ["Ivanova 3"]
 translations:
   - CKK

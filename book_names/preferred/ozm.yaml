@@ -80,3 +80,58 @@ default:
   Titus:
     long: Tit
     short: Tit
+translations:
+  ozm:
+    1Cor:
+      long: 1 Kórɨnt
+    1John:
+      long: 1 Yʉánɛs
+    1Pet:
+      long: 1 Pétrus
+    1Thess:
+      long: 1 Tesaloníka
+    1Tim:
+      long: 1 Timotɛ̂
+    2Cor:
+      long: 2 Kórɨnt
+    2John:
+      long: 2 Yʉánɛs
+    2Pet:
+      long: 2 Pétrus
+    2Thess:
+      long: 2 Tesaloníka
+    2Tim:
+      long: 2 Timotɛ̂
+    3John:
+      long: 3 Yʉánɛs
+    Col:
+      long: Kolósia
+    Eph:
+      long: Éfɛsɔs
+    Gal:
+      long: Galásia
+    Heb:
+      long: Ebrœ̂
+    John:
+      long: Yʉánɛs
+    Jude:
+      long: Yʉ̂d
+    Matt:
+      long: Matthieu
+    Phil:
+      long: Fílipi
+    Phlm:
+      long: Filémɔn
+    Rev:
+      long: Twóm
+    Rom:
+      long: Rôm
+    Titus:
+      long: Títos
+  ozmbad:
+    Acts:
+      long: Mɨlʉmlʉ
+    Luke:
+      long: Lʉkas
+    Mark:
+      long: Markus

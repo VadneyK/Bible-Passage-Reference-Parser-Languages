@@ -249,9 +249,15 @@
   texts:
     - 2 Ŋimak.
     - 2. Ŋimak.
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esta Gr
 - osis: Esth
   texts:
     - Esta
+- osis: Ps
+  texts:
+    - Ŋikirukisyo
+- osis: PrAzar
+  texts:
+    - PrAzar

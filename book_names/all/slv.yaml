@@ -757,7 +757,6 @@
     - Add. Dan.
 - osis: AddEsth
   texts:
-    - Shtvki K'esteri.
     - Add. Eſter.
 - osis: DanGr
   texts:
@@ -771,7 +770,7 @@
     - Daniel
     - Dan.
     - Dan
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Estera (2. del)
     - Estera (grška)
@@ -783,3 +782,11 @@
     - Eſter.
     - Estera
     - Est
+- osis: Ps
+  texts:
+    - Psalm
+- osis:
+    - AddEsth
+    - GkEsth
+  texts:
+    - Shtvki K'esteri.

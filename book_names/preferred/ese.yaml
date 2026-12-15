@@ -80,3 +80,55 @@ default:
   Titus:
     long: Tito
     short: Tit
+translations:
+  ese:
+    1Pet:
+      long: 1 Peno
+    1Thess:
+      long: 1 Tesanonisese
+    2Pet:
+      long: 2 Peno
+    2Thess:
+      long: 2 Tesanonisese
+    Col:
+      long: Conosenese
+    Eph:
+      long: Epesio
+    Gal:
+      long: Janata
+    Luke:
+      long: Noca
+    Mark:
+      short: Mr
+    Phil:
+      long: Pinipese
+    Phlm:
+      long: Pinemo
+    Rev:
+      long: Apocanisi
+    Rom:
+      long: Shomano
+  ese-2006:
+    1Cor:
+      long: 1 Corintios
+      short: 1Co
+    1John:
+      long: 1 Juan
+    2Cor:
+      long: 2 Corintios
+    2John:
+      long: 2 Juan
+    3John:
+      long: 3 Juan
+    Acts:
+      long: Hechos
+    Heb:
+      long: Hebreos
+    Jas:
+      long: Santiago
+    John:
+      long: Juan
+    Jude:
+      long: Judas
+    Mark:
+      long: Marcos

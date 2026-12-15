@@ -6,7 +6,7 @@ default:
     long: Mısır'dan Çıkış
     short: Çık
   Lev:
-    long: Levılıler
+    long: Levililer
     short: Lev
   Num:
     long: Çölde Sayım
@@ -72,7 +72,7 @@ default:
     long: Yeremya
     short: Yer
   Lam:
-    long: Ağitlar
+    long: Ağıtlar
     short: Ağı
   Ezek:
     long: Hezekiel
@@ -81,7 +81,7 @@ default:
     long: Daniel
     short: Dan
   Hos:
-    long: Hosea
+    long: Hoşea
     short: Hoş
   Joel:
     long: Yoel

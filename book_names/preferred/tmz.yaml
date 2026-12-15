@@ -1,0 +1,85 @@
+default:
+  Gen: {"long": "Tenketɛ́", "short": "Tenketɛ́"}
+  Exod: {"long": "Mudennimù", "short": "Mudennimù"}
+  Lev: {"long": "Ikuɔ́ nìùbɛ̀", "short": "Ikuɔ́ nìùbɛ̀"}
+  Num: {"long": "Mukétímù", "short": "Mukétímù"}
+  Deut: {"long": "Ikuɔ́ kóntímù", "short": "Ikuɔ́ kóntímù"}
+  Josh: {"long": "Sosuwee", "short": "Sosuwee"}
+  Judg: {"long": "Bɛbɑɑtíbɛ̀", "short": "Bɛbɑɑtíbɛ̀"}
+  Ruth: {"long": "Oduti", "short": "Oduti"}
+  1Sam: {"long": "1 Sɑmmuyɛɛri", "short": "1 Sɑmmuyɛɛri"}
+  2Sam: {"long": "2 Sɑmmuyɛɛri", "short": "2 Sɑmmuyɛɛri"}
+  1Kgs: {"long": "1 Bɛkpɑ̀ɑ̀tìbɛ̀", "short": "1 Bɛkpɑ̀ɑ̀tìbɛ̀"}
+  2Kgs: {"long": "2 Bɛkpɑ̀ɑ̀tìbɛ̀", "short": "2 Bɛkpɑ̀ɑ̀tìbɛ̀"}
+  1Chr: {"long": "1 Bɛkpɑ̀ɑ̀tìbɛ̀ tɔ̃mmú", "short": "1 Bɛkpɑ̀ɑ̀tìbɛ̀ tɔ̃mmú"}
+  2Chr: {"long": "2 Bɛkpɑ̀ɑ̀tìbɛ̀ tɔ̃mmú", "short": "2 Bɛkpɑ̀ɑ̀tìbɛ̀ tɔ̃mmú"}
+  Ezra: {"long": "Ɛsitɑdɑsi", "short": "Ɛsitɑdɑsi"}
+  Neh: {"long": "Nɛemii", "short": "Nɛemii"}
+  Esth: {"long": "Ɛsitɛɛ", "short": "Ɛsitɛɛ"}
+  Job: {"long": "Isɔbu", "short": "Isɔbu"}
+  Ps: {"long": "Yɛsɑ̃ɑ̃", "short": "Yɛsɑ̃ɑ̃"}
+  Prov: {"long": "Yɛkotinɔ̀", "short": "Yɛkotinɔ̀"}
+  Eccl: {"long": "Mɛborimɛ wéìtì", "short": "Mɛborimɛ wéìtì"}
+  Song: {"long": "Fɛcɑnyɛ̀nfɛ̀", "short": "Fɛcɑnyɛ̀nfɛ̀"}
+  Isa: {"long": "Esɑii", "short": "Esɑii"}
+  Jer: {"long": "Sedemii", "short": "Sedemii"}
+  Lam: {"long": "Isɑ́útìi", "short": "Isɑ́útìi"}
+  Ezek: {"long": "Esekiɛri", "short": "Esekiɛri"}
+  Dan: {"long": "Dɑnniyɛɛri", "short": "Dɑnniyɛɛri"}
+  Hos: {"long": "Osee", "short": "Osee"}
+  Joel: {"long": "Sowɛɛri", "short": "Sowɛɛri"}
+  Amos: {"long": "Amɔɔsi", "short": "Amɔɔsi"}
+  Obad: {"long": "Abudiɑsi", "short": "Abudiɑsi"}
+  Jonah: {"long": "Sonɑɑsi", "short": "Sonɑɑsi"}
+  Mic: {"long": "Misee", "short": "Misee"}
+  Nah: {"long": "Nɑummu", "short": "Nɑummu"}
+  Hab: {"long": "Abɑkuku", "short": "Abɑkuku"}
+  Zeph: {"long": "Sofonii", "short": "Sofonii"}
+  Hag: {"long": "Asee", "short": "Asee"}
+  Zech: {"long": "Sɑkɑrii", "short": "Sɑkɑrii"}
+  Mal: {"long": "Mɑdɑsii", "short": "Mɑdɑsii"}
+  Matt: {"long": "Mɑtie", "short": "Mɑtie"}
+  Mark: {"long": "Mɑriki", "short": "Mɑriki"}
+  Luke: {"long": "Duku", "short": "Duku"}
+  John: {"long": "Isɑ̃ɑ̃", "short": "Isɑ̃ɑ̃"}
+  Acts: {"long": "Yesu Tɔ̃rɛ̀", "short": "Yesu Tɔ̃rɛ̀"}
+  Rom: {"long": "Odommu", "short": "Odommu"}
+  1Cor: {"long": "1 Kɔdɛnti", "short": "1 Kɔdɛnti"}
+  2Cor: {"long": "2 Kɔdɛnti", "short": "2 Kɔdɛnti"}
+  Gal: {"long": "Kɑdɑsii", "short": "Kɑdɑsii"}
+  Eph: {"long": "Efɛɛsi", "short": "Efɛɛsi"}
+  Phil: {"long": "Fidipu", "short": "Fidipu"}
+  Col: {"long": "Kɔdɔɔsi", "short": "Kɔdɔɔsi"}
+  1Thess: {"long": "1 Tɛsɑdoniki", "short": "1 Tɛsɑdoniki"}
+  2Thess: {"long": "2 Tɛsɑdoniki", "short": "2 Tɛsɑdoniki"}
+  1Tim: {"long": "1 Timɔntee", "short": "1 Timɔntee"}
+  2Tim: {"long": "2 Timɔntee", "short": "2 Timɔntee"}
+  Titus: {"long": "Titi", "short": "Titi"}
+  Phlm: {"long": "Fidemɔɔ", "short": "Fidemɔɔ"}
+  Heb: {"long": "Ebedeebɛ", "short": "Ebedeebɛ"}
+  Jas: {"long": "Isɑku", "short": "Isɑku"}
+  1Pet: {"long": "1 Piɛri", "short": "1 Piɛri"}
+  2Pet: {"long": "2 Piɛri", "short": "2 Piɛri"}
+  1John: {"long": "1 Isɑ̃ɑ̃", "short": "1 Isɑ̃ɑ̃"}
+  2John: {"long": "2 Isɑ̃ɑ̃", "short": "2 Isɑ̃ɑ̃"}
+  3John: {"long": "3 Isɑ̃ɑ̃", "short": "3 Isɑ̃ɑ̃"}
+  Jude: {"long": "Sudi", "short": "Sudi"}
+  Rev: {"long": "Mudɑ́ɑmmu", "short": "Mudɑ́ɑmmu"}
+  Tob: {"long": "Tob", "short": "Tob"}
+  Jdt: {"long": "Jdt", "short": "Jdt"}
+  GkEsth: {"long": "GkEsth", "short": "GkEsth"}
+  Wis: {"long": "Wis", "short": "Wis"}
+  Sir: {"long": "Sir", "short": "Sir"}
+  Bar: {"long": "Bar", "short": "Bar"}
+  PrAzar: {"long": "PrAzar", "short": "PrAzar"}
+  Sus: {"long": "Sus", "short": "Sus"}
+  Bel: {"long": "Bel", "short": "Bel"}
+  SgThree: {"long": "SgThree", "short": "SgThree"}
+  EpJer: {"long": "EpJer", "short": "EpJer"}
+  1Macc: {"long": "1Macc", "short": "1Macc"}
+  2Macc: {"long": "2Macc", "short": "2Macc"}
+  3Macc: {"long": "3Macc", "short": "3Macc"}
+  4Macc: {"long": "4Macc", "short": "4Macc"}
+  1Esd: {"long": "1Esd", "short": "1Esd"}
+  2Esd: {"long": "2Esd", "short": "2Esd"}
+  PrMan: {"long": "PrMan", "short": "PrMan"}

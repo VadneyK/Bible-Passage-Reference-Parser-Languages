@@ -1,0 +1,170 @@
+books:
+  - osis: Deut
+    texts: ["Lansin Thaapadhoono Yiggino", "Yiggi"]
+  - osis: Acts
+    texts: ["Yittsadhaanasa Waadimano", "Yi Waa"]
+  - osis: Song
+    texts: ["Nashimmakkon Saadimeno", "Nashi Saad"]
+  - osis: 2Chr
+    texts: ["Lansoa Haydhon Giyea", "2 Haydhon"]
+  - osis: Eccl
+    texts: ["Ecclesiastes Makibib", "Mak"]
+  - osis: Lev
+    texts: ["Lewi Eenasa Yiggino", "Lewi"]
+  - osis: Rev
+    texts: ["Wannissa Shedintono", "Wa Shedi"]
+  - osis: Num
+    texts: ["Eenaam Paydadhoono", "Payda"]
+  - osis: 1Chr
+    texts: ["Bira Haydhon Giyea", "1 Haydhon"]
+  - osis: 2Tim
+    texts: ["Lansoa Thimaatoos", "2 Thima"]
+  - osis: 2Pet
+    texts: ["Lansoa Bhethiroos", "2 Bhethi"]
+  - osis: Lam
+    texts: ["Ermeassa Qaytino", "Erme Qay"]
+  - osis: 2Cor
+    texts: ["Lansoa Qorontoos", "2 Qoro"]
+  - osis: 2Thess
+    texts: ["Lansoa Teselonqe", "2 Tese"]
+  - osis: 3John
+    texts: ["Makkansoa Wannis", "3 Wannis"]
+  - osis: 1Tim
+    texts: ["Bira Thimaatoos", "1 Thima"]
+  - osis: 1Pet
+    texts: ["Bira Bhethiroos", "1 Bhethi"]
+  - osis: 2Sam
+    texts: ["Lansoa Saameel", "2 Saam"]
+  - osis: 1Cor
+    texts: ["Bira Qorontoos", "1 Qoro"]
+  - osis: 1Thess
+    texts: ["Bira Teselonqe", "1 Tese"]
+  - osis: Judg
+    texts: ["Pirdayna Eena", "Pirda"]
+  - osis: 2John
+    texts: ["Lansoa Wannis", "2 Wannis"]
+  - osis: 1Sam
+    texts: ["Bira Saameel", "1 Saam"]
+  - osis: 2Kgs
+    texts: ["Lansoa Binna", "2 Binna"]
+  - osis: 1John
+    texts: ["Bira Wannis", "1 Wannis"]
+  - osis: 1Kgs
+    texts: ["Bira Binna", "1 Binna"]
+  - osis: Phil
+    texts: ["Pilbhisoos", "Pilbhi"]
+  - osis: Zech
+    texts: ["Zakkarias", "Zakka"]
+  - osis: Zeph
+    texts: ["Sopanias", "Sopa"]
+  - osis: Col
+    texts: ["Qolasias", "Qola"]
+  - osis: Gen
+    texts: ["Pijadhi", "Pija"]
+  - osis: Ezek
+    texts: ["Yizqeel", "Yiz"]
+  - osis: Dan
+    texts: ["Daaneel", "Daan"]
+  - osis: Jonah
+    texts: ["Yoonaas", "Yoon"]
+  - osis: Hab
+    texts: ["Imbaqom"]
+  - osis: Mal
+    texts: ["Milkias", "Milki"]
+  - osis: Matt
+    texts: ["Maatoos", "Maat"]
+  - osis: Mark
+    texts: ["Marqoos", "Marq"]
+  - osis: Gal
+    texts: ["Galatia", "Gala"]
+  - osis: Phlm
+    texts: ["Pilmona", "Pilmo"]
+  - osis: Jas
+    texts: ["Yayqoob"]
+  - osis: SgThree
+    texts: ["SgThree"]
+  - osis: Exod
+    texts: ["Utinta", "Uti"]
+  - osis: Josh
+    texts: ["Iyaaso", "Iya"]
+  - osis: Neh
+    texts: ["Neemia", "Neem"]
+  - osis: Esth
+    texts: ["Astire", "Asti"]
+  - osis: Ps
+    texts: ["Mazmur", "Maz"]
+  - osis: Jer
+    texts: ["Ermeas", "Erme"]
+  - osis: Joel
+    texts: ["Yuveel"]
+  - osis: Obad
+    texts: ["Abdiyo", "Abdi"]
+  - osis: Mic
+    texts: ["Mikias", "Miki"]
+  - osis: Nah
+    texts: ["Nahoom"]
+  - osis: Luke
+    texts: ["Luqaas", "Luq"]
+  - osis: John
+    texts: ["Wannis"]
+  - osis: Eph
+    texts: ["Epsoon", "Epso"]
+  - osis: GkEsth
+    texts: ["GkEsth"]
+  - osis: PrAzar
+    texts: ["PrAzar"]
+  - osis: Ruth
+    texts: ["Urute", "Uru"]
+  - osis: Job
+    texts: ["Iyoob"]
+  - osis: Prov
+    texts: ["Kamsi", "Kam"]
+  - osis: Isa
+    texts: ["Isias", "Isi"]
+  - osis: Hos
+    texts: ["Hosev"]
+  - osis: Amos
+    texts: ["Amoth", "Amo"]
+  - osis: Hag
+    texts: ["Hagge"]
+  - osis: Rom
+    texts: ["Roome"]
+  - osis: Titus
+    texts: ["Tiito"]
+  - osis: Jude
+    texts: ["Yiwda"]
+  - osis: EpJer
+    texts: ["EpJer"]
+  - osis: 1Macc
+    texts: ["1Macc"]
+  - osis: 2Macc
+    texts: ["2Macc"]
+  - osis: 3Macc
+    texts: ["3Macc"]
+  - osis: 4Macc
+    texts: ["4Macc"]
+  - osis: PrMan
+    texts: ["PrMan"]
+  - osis: Ezra
+    texts: ["Izra"]
+  - osis: Heb
+    texts: ["Ibra"]
+  - osis: 1Esd
+    texts: ["1Esd"]
+  - osis: 2Esd
+    texts: ["2Esd"]
+  - osis: Tob
+    texts: ["Tob"]
+  - osis: Jdt
+    texts: ["Jdt"]
+  - osis: Wis
+    texts: ["Wis"]
+  - osis: Sir
+    texts: ["Sir"]
+  - osis: Bar
+    texts: ["Bar"]
+  - osis: Sus
+    texts: ["Sus"]
+  - osis: Bel
+    texts: ["Bel"]
+translations: ["BAN"]

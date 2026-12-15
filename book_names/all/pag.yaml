@@ -378,14 +378,14 @@
     - 2 Mac.
     - 2. Saray Macabeo
     - 2. Mac.
-- osis: EsthGr
+- osis: Esth
+  texts:
+    - Est.
+- osis: GkEsth
   texts:
     - Ester (Grigo)
     - Est. (Gr.)
     - Es.
-- osis: Esth
-  texts:
-    - Est.
 - osis:
     - Phil
     - Phlm
@@ -397,7 +397,7 @@
   texts:
     - Jud.
 - osis:
-    - EsthGr
     - Esth
+    - GkEsth
   texts:
     - Ester

@@ -1,4 +1,5 @@
-"use strict";
+import assert from "node:assert/strict";
+import { beforeEach, describe, it } from "node:test";
 import { bcv_parser } from "bible-passage-reference-parser/esm/bcv_parser.js";
 import * as lang from "../lang/gsl.js";
 
@@ -9,8 +10,8 @@ describe("Localized book Gen (gsl)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Gen (gsl)", () => {
-		expect(p.parse("Fúcihum 1:1").osis()).toEqual("Gen.1.1");
-		expect(p.parse("Fúci 1:1").osis()).toEqual("Gen.1.1");
+		assert.equal(p.parse("Fúcihum 1:1").osis(), "Gen.1.1");
+		assert.equal(p.parse("Fúci 1:1").osis(), "Gen.1.1");
 	});
 	it("should report the position of the whole reference: Gen (gsl)", () => {
 		const samples = [
@@ -18,7 +19,7 @@ describe("Localized book Gen (gsl)", () => {
 			"Fúci 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -29,14 +30,14 @@ describe("Localized book Ruth (gsl)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Ruth (gsl)", () => {
-		expect(p.parse("Rúut 1:1").osis()).toEqual("Ruth.1.1");
+		assert.equal(p.parse("Rúut 1:1").osis(), "Ruth.1.1");
 	});
 	it("should report the position of the whole reference: Ruth (gsl)", () => {
 		const samples = [
 			"Rúut 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });
@@ -47,14 +48,14 @@ describe("Localized book Mark (gsl)", () => {
 		p.set_options({"book_alone_strategy":"ignore","book_sequence_strategy":"ignore","osis_compaction_strategy":"bc","captive_end_digits_strategy":"delete","testaments":"ona"});
 	});
 	it("should handle book: Mark (gsl)", () => {
-		expect(p.parse("Maruk 1:1").osis()).toEqual("Mark.1.1");
+		assert.equal(p.parse("Maruk 1:1").osis(), "Mark.1.1");
 	});
 	it("should report the position of the whole reference: Mark (gsl)", () => {
 		const samples = [
 			"Maruk 1:1",
 		];
 		for (const text of samples) {
-			expect(p.parse(text).osis_and_indices().map((found) => found.indices)).withContext(text).toEqual([[0, text.length]]);
+			assert.deepEqual(p.parse(text).osis_and_indices().map((found) => found.indices), [[0, text.length]], text);
 		}
 	});
 });

@@ -1,0 +1,9 @@
+variables:
+  chapter: [Bindu]
+tests:
+  - text: "Psalmen Bindu 23"
+    osis: Ps.23
+    indices: [[0, 16]]
+  - text: "Psalmen Bindu 22–23"
+    osis: Ps.22-Ps.23
+    indices: [[0, 19]]

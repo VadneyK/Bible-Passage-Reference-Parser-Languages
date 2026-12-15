@@ -404,7 +404,7 @@
   texts:
     - Daniel
     - Dn
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester (dc)
     - Est (dc)
@@ -412,6 +412,15 @@
   texts:
     - Ester
     - Est
+- osis: Ps
+  texts:
+    - Salmo
+- osis: PrAzar
+  texts:
+    - Daniel (dc) (PrAzar)
+- osis: SgThree
+  texts:
+    - Daniel (dc) (SgThree)
 - osis:
     - Phil
     - Phlm

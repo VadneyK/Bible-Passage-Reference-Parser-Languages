@@ -37,6 +37,62 @@ variables:
     - jakeet
     - jakeissa
 books:
+  - osis: John
+    texts: ["Johannes"]
+  - osis: Josh
+    texts: ["Joosua"]
+  - osis: 1Kgs
+    texts: ["1. Kuningasten kirja"]
+  - osis: 2Kgs
+    texts: ["2. Kuningasten kirja"]
+  - osis: Neh
+    texts: ["Nehemia"]
+  - osis: Esth
+    texts: ["Ester"]
+  - osis: Isa
+    texts: ["Jesaja"]
+  - osis: Jer
+    texts: ["Jeremia"]
+  - osis: Ezek
+    texts: ["Hesekiel"]
+  - osis: Dan
+    texts: ["Daniel"]
+  - osis: Hos
+    texts: ["Hoosea"]
+  - osis: Joel
+    texts: ["Jooel"]
+  - osis: Amos
+    texts: ["Aamos"]
+  - osis: Obad
+    texts: ["Obadja"]
+  - osis: Nah
+    texts: ["Naahum"]
+  - osis: Hab
+    texts: ["Habakuk"]
+  - osis: Zeph
+    texts: ["Sefanja"]
+  - osis: Hag
+    texts: ["Haggai"]
+  - osis: Zech
+    texts: ["Sakarja"]
+  - osis: Mal
+    texts: ["Malakia"]
+  - osis: Matt
+    texts: ["Matteus"]
+  - osis: Mark
+    texts: ["Markus"]
+  - osis: Luke
+    texts: ["Luukas"]
+  - osis: 1Cor
+    texts: ["1. Korinttilaiskirje"]
+  - osis: 2Cor
+    texts: ["2. Korinttilaiskirje"]
+  - osis: Gal
+    texts: ["Galatalaiskirje"]
+  - osis: Titus
+    texts: ["Tituskirje"]
+  - osis: Phlm
+    texts: ["Filemonkirje"]
   - osis:
       - osis: Gen
         before: *first
@@ -645,6 +701,12 @@ books:
       - 1 makkabilaiskirja
       - 1 makk
       - 1Macc
+  - osis: PrMan
+    texts: ["Manassen rukous"]
+  - osis: 1Esd
+    texts: ["Kreikkalainen Esran kirja"]
+  - osis: Nah
+    texts: ["Nahum"]
 translations:
   - R1933
   - R1992

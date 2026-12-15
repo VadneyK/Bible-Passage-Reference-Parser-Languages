@@ -1,0 +1,5 @@
+books:
+  - osis: Ps
+    texts: ["Masalmo"]
+  - osis: Jdt
+    texts: ["Yuditi"]

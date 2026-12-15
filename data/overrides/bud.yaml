@@ -1,0 +1,5 @@
+books:
+  - osis: Ps
+    texts: ["Psaume"]
+  - osis: PrAzar
+    texts: ["PrAzar"]

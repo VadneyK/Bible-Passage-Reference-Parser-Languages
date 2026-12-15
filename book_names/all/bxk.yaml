@@ -236,6 +236,9 @@
   texts:
     - 2 Bam.
     - 2. Bam.
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esl.
+- osis: Ps
+  texts:
+    - Chinyimbo

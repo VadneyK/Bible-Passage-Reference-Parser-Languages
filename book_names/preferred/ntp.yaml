@@ -134,3 +134,87 @@ default:
   Titus:
     long: Tito
     short: Tit
+translations:
+  ntp:
+    1John:
+      long: 1 Vuaana
+    1Pet:
+      long: 1 Piiduru
+    2John:
+      long: 2 Vuaana
+    2Pet:
+      long: 2 Piiduru
+    3John:
+      long: 3 Vuaana
+    Acts:
+      short: Hch.
+    Eph:
+      short: Ef.
+    Gal:
+      long: Gálatas
+      short: Gá.
+    Jas:
+      short: Stg.
+    John:
+      long: Vuaana
+      short: Jn.
+    Jude:
+      long: Uudasi
+    Luke:
+      long: Ruucasi
+    Matt:
+      long: Mataivo
+      short: Mt.
+    Phil:
+      short: Fil.
+    Phlm:
+      long: Filemón
+      short: Flm.
+    Rev:
+      short: Ap.
+    Titus:
+      short: Tit.
+  ntp-ntm:
+    1Cor:
+      long: 1 Korintios
+      short: 1Ko
+    1John:
+      short: 1Jn
+    1Pet:
+      short: 1Pe
+    1Thess:
+      long: 1Tesalonicenses
+      short: 1Ts
+    1Tim:
+      long: 1 Tomoteo
+      short: 1Ti
+    2Cor:
+      long: 2 Korintios
+      short: 2Ko
+    2John:
+      short: 2Jn
+    2Pet:
+      short: 2Pe
+    2Thess:
+      short: 2Ts
+    2Tim:
+      short: 2Ti
+    3John:
+      short: 3Jn
+    Col:
+      long: Kolosenses
+      short: Kol
+    Heb:
+      long: Hebreos
+      short: Heb
+    Jude:
+      short: Udx
+    Luke:
+      short: Luk
+    Mark:
+      long: Markos
+      short: Mrk
+    Rev:
+      long: Apokalipsis
+    Rom:
+      short: Rom

@@ -1,3 +1,6 @@
+- osis: John
+  texts:
+    - ਯੋਹਨ
 - osis: Gen
   texts:
     - utpat
@@ -469,3 +472,169 @@
 - osis: 1Macc
   texts:
     - 1Macc
+- osis: 1Sam
+  texts:
+    - ੧ ਸਮੂਏਲ
+    - 1 ਸਮੂ
+- osis: 2Sam
+  texts:
+    - ੨ ਸਮੂਏਲ
+    - 2 ਸਮੂ
+- osis: 1Kgs
+  texts:
+    - ੧ ਰਾਜਿਆਂ
+    - 1 ਰਾਜਾ
+- osis: 2Kgs
+  texts:
+    - ੨ ਰਾਜਿਆਂ
+    - 2 ਰਾਜਾ
+- osis: 1Chr
+  texts:
+    - ੧ ਇਤਿਹਾਸ
+    - 1 ਇਤ
+- osis: 2Chr
+  texts:
+    - ੨ ਇਤਿਹਾਸ
+    - 2 ਇਤ
+- osis: Eccl
+  texts:
+    - ਉਪਦੇਸ਼ਕ ਦੀ ਪੋਥੀ
+- osis: Song
+  texts:
+    - ਸਰੇਸ਼ਟ ਗੀਤ
+    - ਸੁਲੇਮਾਨ ਦਾ ਗੀਤ
+- osis: Lam
+  texts:
+    - ਯਿਰਮਿਯਾਹ ਦਾ ਵਿਰਲਾਪ
+- osis: 1Cor
+  texts:
+    - ੧ ਕੁਰਿੰਥੀਆਂ ਨੂੰ
+    - 1 ਕੁਰਿੰਥੀ
+    - 1 ਕੁਰਿੰਥੁਸ
+- osis: 2Cor
+  texts:
+    - ੨ ਕੁਰਿੰਥੀਆਂ ਨੂੰ
+    - 2 ਕੁਰਿੰਥੀ
+    - 2 ਕੁਰਿੰਥੁਸ
+- osis: 1Thess
+  texts:
+    - ੧ ਥੱਸਲੁਨੀਕੀਆਂ ਨੂੰ
+    - 1 ਥੱਸਲੁ
+    - 1 ਥੱਸਲੁਨੀਕਾ
+    - 1 ਥੱਸਲੁਨੀਕੀਆਂ
+- osis: 2Thess
+  texts:
+    - ੨ ਥੱਸਲੁਨੀਕੀਆਂ ਨੂੰ
+    - 2 ਥੱਸਲੁ
+    - 2 ਥੱਸਲੁਨੀਕਾ
+    - 2 ਥੱਸਲੁਨੀਕੀਆਂ
+- osis: 1Tim
+  texts:
+    - ੧ ਤਿਮੋਥਿਉਸ ਨੂੰ
+    - 1 ਤਿਮੋਥਿ
+    - 1 ਤਿਮੋਥਿਉਸ
+- osis: 2Tim
+  texts:
+    - ੨ ਤਿਮੋਥਿਉਸ ਨੂੰ
+    - 2 ਤਿਮੋਥਿ
+    - 2 ਤਿਮੋਥਿਉਸ
+- osis: Phlm
+  texts:
+    - ਫਿਲੇਮੋਨ ਨੂੰ
+    - ਫਿਲੇਮੋਨ
+    - ਫ਼ਿਲੇਮੋਨ
+- osis: 1Pet
+  texts:
+    - ੧ ਪਤਰਸ
+    - 1 ਪਤ
+- osis: 2Pet
+  texts:
+    - ੨ ਪਤਰਸ
+    - 2 ਪਤ
+- osis: 1John
+  texts:
+    - ੧ ਯੂਹੰਨਾ
+    - 1 ਯੋਹਨ
+- osis: 2John
+  texts:
+    - ੨ ਯੂਹੰਨਾ
+    - 2 ਯੋਹਨ
+- osis: 3John
+  texts:
+    - ੩ ਯੂਹੰਨਾ
+    - 3 ਯੋਹਨ
+- osis: Gen
+  texts:
+    - ਉਤ
+- osis: Josh
+  texts:
+    - ਯਹੋਸ਼ੁ
+- osis: Judg
+  texts:
+    - ਨਿਆਂਈ
+    - ਨਿਆਂਈਆਂ
+- osis: Hos
+  texts:
+    - ਹੋਸ਼ੇ
+- osis: Jonah
+  texts:
+    - ਯੂਨਾ
+    - ਯੋਨਾਹ
+- osis: Mic
+  texts:
+    - ਮੀਕਾ
+- osis: Zech
+  texts:
+    - ਜ਼ਕਰ
+- osis: Gal
+  texts:
+    - ਗਲਾਤਿਯਾ
+    - ਗਲਾਤੀਯਾ
+    - ਗਲਾਤੀਆਂ
+- osis: Eph
+  texts:
+    - ਅਫ਼ਸੀਆਂ
+    - ਅਫ਼ਸੁਸ
+- osis: Phil
+  texts:
+    - ਫਿਲਿੱਪੀਆਂ
+    - ਫ਼ਿਲਿੱਪੈ
+    - ਫਿਲਿਪੀਆਂ
+    - ਫ਼ਿਲਿੱਪੀਆਂ
+- osis: Col
+  texts:
+    - ਕੁਲੁੱਸੀਆਂ
+    - ਕੁਲੁੱਸੈ
+- osis: Heb
+  texts:
+    - ਇਬਰਾਨੀ
+    - ਇਬਰਾਨੀਆਂ
+- osis: Jude
+  texts:
+    - ਯਹੂਦਾ
+- osis: Acts
+  texts:
+    - ਰਸੂਲਾਂ ਦੇ ਕੰਮ
+    - ਰਸੂਲਾਂ
+    - ਰਸੂਲ
+- osis: Rom
+  texts:
+    - ਰੋਮ
+    - ਰੋਮਿਆਂ
+- osis: Rev
+  texts:
+    - ਪ੍ਰਕਾਸ਼ਨ ਦੀ ਪੁਸਤਕ
+    - ਪ੍ਰਕਾਸ਼ ਪੱਤਰ
+    - ਪਰਕਾਸ਼
+- osis: Matt
+  texts:
+    - ਮੱਤੀਯਾਹ
+- osis: Mark
+  texts:
+    - ਮਾਰਕਸ
+- osis: Luke
+  texts:
+    - ਲੂਕਸ
+- osis: Jas
+  texts:
+    - ਯਾਕੋਬ

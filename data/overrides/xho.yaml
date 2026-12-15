@@ -1,0 +1,22 @@
+# Match leading book numbers before a trailing number can consume the verse.
+remove_books: [1John, 2John, 3John]
+books:
+  - osis: Ps
+    texts: ["INdumiso"]
+  - osis: 1John
+    texts: ["Kayohane I"]
+  - osis: 2John
+    texts: ["Kayohane II"]
+  - osis: 3John
+    texts: ["Eyesitatu incwadi ka‐Johane", "Kayohane III", "III. Johane", "3 Kayohane", "3 Yoh"]
+  - osis: 1John
+    texts: ["KaYohane 1"]
+  - osis: 2John
+    texts: ["KaYohane 2"]
+  - osis: 3John
+    texts: ["KaYohane 3"]
+tests:
+  - text: "2 Kayohane 2"
+    osis: 2John.1.2
+  - text: "3 Kayohane 2"
+    osis: 3John.1.2

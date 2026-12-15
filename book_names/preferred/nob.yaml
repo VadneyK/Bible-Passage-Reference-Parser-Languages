@@ -519,7 +519,139 @@ translations:
       short: Sakarja
     Zeph:
       short: Sefanja
+  nlb:
+    Rev:
+      long: Johannesʼ åpenbaring
   bgo:
+    1Chr:
+      long: Første Krønikebok
+    1Cor:
+      long: Første Korinterbrev
+    1John:
+      long: Første Johannesbrev
+    1Kgs:
+      long: Første Kongebok
+    1Pet:
+      long: Første Petersbrev
+    1Sam:
+      long: Første Samuelsbok
+    1Thess:
+      long: Første Tessalonikerbrev
+    1Tim:
+      long: Første Timoteusbrev
+    2Chr:
+      long: Andre Krønikebok
+    2Cor:
+      long: Andre Korinterbrev
+    2John:
+      long: Andre Johannesbrev
+    2Kgs:
+      long: Andre Kongebok
+    2Pet:
+      long: Andre Petersbrev
+    2Sam:
+      long: Andre Samuelsbok
+    2Thess:
+      long: Andre Tessalonikerbrev
+    2Tim:
+      long: Andre Timoteusbrev
+    3John:
+      long: Tredje Johannesbrev
+    Amos:
+      long: Profeten Amos
+    Col:
+      long: Kolosserbrevet
+    Dan:
+      long: Profeten Daniel
+    Deut:
+      long: Femte Mosebok
+    Eph:
+      long: Efeserbrevet
+    Esth:
+      long: Esters bok
+    Exod:
+      long: Andre Mosebok
+    Ezek:
+      long: Profeten Esekiel
+    Ezra:
+      long: Esras bok
+    Gal:
+      long: Galaterbrevet
+    Gen:
+      long: Første Mosebok
+    Hab:
+      long: Profeten Habakkuk
+    Hag:
+      long: Profeten Haggai
+    Heb:
+      long: Hebreerbrevet
+      short: Heb
+    Hos:
+      long: Profeten Hosea
+    Isa:
+      long: Profeten Jesaja
+    Jas:
+      long: Jakobs Brev
+    Jer:
+      long: Profeten Jeremia
+    Job:
+      long: Jobs bok
+    Joel:
+      long: Profeten Joel
+    John:
+      long: Johannes’ evangelium
+    Jonah:
+      long: Profeten Jona
+    Josh:
+      long: Josvas bok
+    Jude:
+      long: Judas’ brev
+    Judg:
+      long: Dommerne bok
+    Lev:
+      long: Tredje Mosebok
+    Luke:
+      long: Lukas’ evangelium
+    Mal:
+      long: Profeten Malaki
+    Mark:
+      long: Markus’ evangelium
+    Matt:
+      long: Matteus’ evangelium
+    Mic:
+      long: Profeten Mika
+    Nah:
+      long: Profeten Nahum
+    Neh:
+      long: Nehemjas bok
+    Num:
+      long: Fjerde Mosebok
+    Obad:
+      long: Profeten Obadja
+    Phil:
+      long: Filipperbrevet
+    Phlm:
+      long: Filemonbrevet
+      short: File
+    Prov:
+      long: Salomos Ordspråk
+    Ps:
+      long: Salmenes bok
+    Rev:
+      long: Johannes’ åpenbaring
+    Rom:
+      long: Romerbrevet
+    Ruth:
+      long: Ruts bok
+    Song:
+      long: Salomos Høysangen
+    Titus:
+      long: Titusbrevet
+    Zech:
+      long: Profeten Sakarja
+    Zeph:
+      long: Profeten Sefanja
+  bgo_hver:
     1Chr:
       long: Første Krønikebok
     1Cor:
@@ -584,7 +716,7 @@ translations:
     Jude:
       long: Judas’ brev
     Judg:
-      long: Dommerne bok
+      long: Dommernes bok
     Lev:
       long: Tredje Mosebok
     Luke:
@@ -616,10 +748,3 @@ translations:
       long: Salomos Høysangen
     Titus:
       long: Titusbrevet
-    Zech:
-      long: Profeten Sakarja
-    Zeph:
-      long: Profeten Sefanja
-  nlb:
-    Rev:
-      long: Johannesʼ åpenbaring

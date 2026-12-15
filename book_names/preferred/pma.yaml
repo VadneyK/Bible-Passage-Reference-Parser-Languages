@@ -161,3 +161,96 @@ default:
   Zech:
     long: Sak
     short: Sak
+translations:
+  pma:
+    1Cor:
+      long: 1Kor
+    1John:
+      long: 1Sion
+    1Kgs:
+      long: 1King
+      short: 1King
+    1Pet:
+      long: 1Pit
+    1Sam:
+      long: 1Saml
+    1Thess:
+      long: 1Tes
+    1Tim:
+      long: 1Tim
+    2Chr:
+      long: 2Kron
+    2Cor:
+      long: 2Kor
+    2John:
+      long: 2Sion
+    2Kgs:
+      long: 2King
+      short: 2King
+    2Pet:
+      long: 2Pit
+    2Sam:
+      long: 2Saml
+    2Thess:
+      long: 2Tes
+    2Tim:
+      long: 2Tim
+    3John:
+      long: 3Sion
+    Phil:
+      long: Plp
+    Phlm:
+      long: Flm
+  pma-voum:
+    Col:
+      long: Kolose
+    Dan:
+      long: Daniel
+    Deut:
+      long: Duteronomi
+    Eccl:
+      long: Eklisiastes
+    Eph:
+      long: Efeses
+    Exod:
+      long: Eksodas
+    Ezek:
+      long: Esekiel
+    Gal:
+      long: Kalesia
+    Gen:
+      long: Senesis
+    Heb:
+      long: Hibru
+    Isa:
+      long: Aesea
+    Jas:
+      long: Tiemes
+    Jer:
+      long: Seremaea
+    Josh:
+      long: Sosua
+    Judg:
+      long: Satses
+    Lam:
+      long: Rangisien
+    Lev:
+      long: Levitikas
+    Matt:
+      long: Matiu
+    Mic:
+      long: Maeka
+    Neh:
+      long: Nehemaea
+    Num:
+      long: Namba
+    Prov:
+      long: Proveb
+    Ps:
+      long: Sam keil
+    Rev:
+      long: Revelesen
+    Titus:
+      long: Taetas
+    Zech:
+      long: Sakaraea

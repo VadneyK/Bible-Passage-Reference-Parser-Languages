@@ -331,7 +331,10 @@
     - 2 Mac
     - 2. Macabeo
     - 2. Mac
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esther Greek
     - EsG
+- osis: PrAzar
+  texts:
+    - PrAzar

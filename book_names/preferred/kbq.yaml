@@ -197,3 +197,34 @@ default:
   Zeph:
     long: Zefanaia
     short: Zef
+translations:
+  kbq:
+    Gen:
+      long: Jenesis-Agafa
+    Phlm:
+      short: Fal
+    Prov:
+      long: Proveps-Knare Nomaniza
+    Rev:
+      long: Revalesen-Hufo Hu'ne
+    Rom:
+      long: Romu
+    Ruth:
+      long: Ruti
+    Titus:
+      long: Taitusi
+  kbq-bible:
+    1Thess:
+      long: 1 Tesaronaika
+    2Thess:
+      long: 2 Tesaronaika
+    Acts:
+      long: Aposolo
+    Heb:
+      long: Hivru
+    Jude:
+      long: Zute
+    Luke:
+      long: Ruku
+    Prov:
+      short: Pro-Knr

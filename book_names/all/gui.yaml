@@ -331,7 +331,7 @@
   texts:
     - Daniel
     - Dn
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Ester (gr)
     - Est (dc)
@@ -339,3 +339,6 @@
   texts:
     - Ester
     - Est
+- osis: Ps
+  texts:
+    - Salmo

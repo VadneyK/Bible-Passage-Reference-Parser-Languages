@@ -1,0 +1,170 @@
+books:
+  - osis: 1Chr
+    texts: ["1 Bɛkpɑ̀ɑ̀tìbɛ̀ tɔ̃mmú"]
+  - osis: 2Chr
+    texts: ["2 Bɛkpɑ̀ɑ̀tìbɛ̀ tɔ̃mmú"]
+  - osis: 1Kgs
+    texts: ["1 Bɛkpɑ̀ɑ̀tìbɛ̀"]
+  - osis: 2Kgs
+    texts: ["2 Bɛkpɑ̀ɑ̀tìbɛ̀"]
+  - osis: Eccl
+    texts: ["Mɛborimɛ wéìtì"]
+  - osis: Deut
+    texts: ["Ikuɔ́ kóntímù"]
+  - osis: Lev
+    texts: ["Ikuɔ́ nìùbɛ̀"]
+  - osis: 1Sam
+    texts: ["1 Sɑmmuyɛɛri"]
+  - osis: 2Sam
+    texts: ["2 Sɑmmuyɛɛri"]
+  - osis: Song
+    texts: ["Fɛcɑnyɛ̀nfɛ̀"]
+  - osis: 1Thess
+    texts: ["1 Tɛsɑdoniki"]
+  - osis: 2Thess
+    texts: ["2 Tɛsɑdoniki"]
+  - osis: Acts
+    texts: ["Yesu Tɔ̃rɛ̀"]
+  - osis: Judg
+    texts: ["Bɛbɑɑtíbɛ̀"]
+  - osis: Dan
+    texts: ["Dɑnniyɛɛri"]
+  - osis: 1Tim
+    texts: ["1 Timɔntee"]
+  - osis: 2Tim
+    texts: ["2 Timɔntee"]
+  - osis: Exod
+    texts: ["Mudennimù"]
+  - osis: Ezra
+    texts: ["Ɛsitɑdɑsi"]
+  - osis: Prov
+    texts: ["Yɛkotinɔ̀"]
+  - osis: 1Cor
+    texts: ["1 Kɔdɛnti"]
+  - osis: 2Cor
+    texts: ["2 Kɔdɛnti"]
+  - osis: Rev
+    texts: ["Mudɑ́ɑmmu"]
+  - osis: Gen
+    texts: ["Tenketɛ́"]
+  - osis: Num
+    texts: ["Mukétímù"]
+  - osis: Lam
+    texts: ["Isɑ́útìi"]
+  - osis: Ezek
+    texts: ["Esekiɛri"]
+  - osis: Obad
+    texts: ["Abudiɑsi"]
+  - osis: Heb
+    texts: ["Ebedeebɛ"]
+  - osis: 1John
+    texts: ["1 Isɑ̃ɑ̃"]
+  - osis: 2John
+    texts: ["2 Isɑ̃ɑ̃"]
+  - osis: 3John
+    texts: ["3 Isɑ̃ɑ̃"]
+  - osis: Josh
+    texts: ["Sosuwee"]
+  - osis: Ps
+    texts: ["Yɛsɑ̃ɑ̃"]
+  - osis: Jer
+    texts: ["Sedemii"]
+  - osis: Joel
+    texts: ["Sowɛɛri"]
+  - osis: Jonah
+    texts: ["Sonɑɑsi"]
+  - osis: Hab
+    texts: ["Abɑkuku"]
+  - osis: Zeph
+    texts: ["Sofonii"]
+  - osis: Zech
+    texts: ["Sɑkɑrii"]
+  - osis: Mal
+    texts: ["Mɑdɑsii"]
+  - osis: Gal
+    texts: ["Kɑdɑsii"]
+  - osis: Col
+    texts: ["Kɔdɔɔsi"]
+  - osis: Phlm
+    texts: ["Fidemɔɔ"]
+  - osis: 1Pet
+    texts: ["1 Piɛri"]
+  - osis: 2Pet
+    texts: ["2 Piɛri"]
+  - osis: SgThree
+    texts: ["SgThree"]
+  - osis: Neh
+    texts: ["Nɛemii"]
+  - osis: Esth
+    texts: ["Ɛsitɛɛ"]
+  - osis: Amos
+    texts: ["Amɔɔsi"]
+  - osis: Nah
+    texts: ["Nɑummu"]
+  - osis: Mark
+    texts: ["Mɑriki"]
+  - osis: John
+    texts: ["Isɑ̃ɑ̃"]
+  - osis: Rom
+    texts: ["Odommu"]
+  - osis: Eph
+    texts: ["Efɛɛsi"]
+  - osis: Phil
+    texts: ["Fidipu"]
+  - osis: GkEsth
+    texts: ["GkEsth"]
+  - osis: PrAzar
+    texts: ["PrAzar"]
+  - osis: Ruth
+    texts: ["Oduti"]
+  - osis: Job
+    texts: ["Isɔbu"]
+  - osis: Isa
+    texts: ["Esɑii"]
+  - osis: Mic
+    texts: ["Misee"]
+  - osis: Matt
+    texts: ["Mɑtie"]
+  - osis: Jas
+    texts: ["Isɑku"]
+  - osis: EpJer
+    texts: ["EpJer"]
+  - osis: 1Macc
+    texts: ["1Macc"]
+  - osis: 2Macc
+    texts: ["2Macc"]
+  - osis: 3Macc
+    texts: ["3Macc"]
+  - osis: 4Macc
+    texts: ["4Macc"]
+  - osis: PrMan
+    texts: ["PrMan"]
+  - osis: Hos
+    texts: ["Osee"]
+  - osis: Hag
+    texts: ["Asee"]
+  - osis: Luke
+    texts: ["Duku"]
+  - osis: Titus
+    texts: ["Titi"]
+  - osis: Jude
+    texts: ["Sudi"]
+  - osis: 1Esd
+    texts: ["1Esd"]
+  - osis: 2Esd
+    texts: ["2Esd"]
+  - osis: Tob
+    texts: ["Tob"]
+  - osis: Jdt
+    texts: ["Jdt"]
+  - osis: Wis
+    texts: ["Wis"]
+  - osis: Sir
+    texts: ["Sir"]
+  - osis: Bar
+    texts: ["Bar"]
+  - osis: Sus
+    texts: ["Sus"]
+  - osis: Bel
+    texts: ["Bel"]
+translations: ["DIT"]

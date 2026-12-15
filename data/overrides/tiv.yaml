@@ -1,0 +1,6 @@
+remove_books: [[{osis: 2Thess, before: ["2"]}]]
+books:
+  - osis: 2Tim
+    texts: ["2 Tim"]
+  - osis: 2Thess
+    texts: ["2 Mbatesalonika", "2 Tes"]

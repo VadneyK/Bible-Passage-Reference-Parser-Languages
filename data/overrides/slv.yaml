@@ -5,3 +5,8 @@ tests:
   - it: should not read a title as a book number
     text: S. Janez 1:1
     osis: John.1.1
+books:
+  - osis: Ps
+    texts: ["Psalm"]
+  - osis: GkEsth
+    texts: ["Shtvki K'esteri."]

@@ -1,0 +1,11 @@
+ordinals:
+  - after: [""]
+    range: true
+    texts: [psalmė, psalmės]
+books:
+  - osis: Ps
+    texts: ["Psalmė", "Psalmės"]
+tests:
+  - text: "23 psalmė"
+    osis: Ps.23
+    indices: [[0, 9]]

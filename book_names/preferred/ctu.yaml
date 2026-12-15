@@ -231,7 +231,90 @@ default:
     long: Sofonias
     short: Sof.
 translations:
+  ctu77:
+    1Kgs:
+      long: 1 Reyob
+    2Kgs:
+      long: 2 Reyob
+    Exod:
+      short: Ex.
+    Gal:
+      long: Galatas
+    Heb:
+      long: Hebreojob
+    Judg:
+      long: Juezob
+    Rev:
+      short: Apo.
+    Ruth:
+      long: xRut
+  ctubi:
+    Exod:
+      short: Éx.
+    Gal:
+      long: Galatas
+    Rev:
+      short: Ap.
+  ctu:
+    Phlm:
+      long: Filemón
+    Rev:
+      short: Ap.
   ntch:
+    1Cor:
+      short: 1 Cor
+    1John:
+      short: 1 Jn
+    1Pet:
+      short: 1 P
+    1Thess:
+      short: 1 Ts
+    1Tim:
+      short: 1 Tm
+    2Cor:
+      short: 2 Cor
+    2John:
+      short: 2 Jn
+    2Pet:
+      short: 2 P
+    2Thess:
+      short: 2 Ts
+    2Tim:
+      short: 2 Tm
+    3John:
+      short: 3 Jn
+    Acts:
+      short: Hch
+    Col:
+      short: Col
+    Eph:
+      short: Ef
+    Gal:
+      short: Gl
+    Heb:
+      short: Heb
+    Jas:
+      short: Stg
+    John:
+      short: Jn
+    Jude:
+      short: Jd
+    Luke:
+      short: Lc
+    Mark:
+      short: Mc
+    Matt:
+      short: Mt
+    Phil:
+      short: Fil
+    Phlm:
+      long: Filemón
+      short: Flm
+    Rom:
+      short: Rm
+    Titus:
+      short: Tit
+  ntch-plus:
     1Cor:
       short: 1 Cor
     1John:
@@ -291,39 +374,7 @@ translations:
       short: Nm
     Phil:
       short: Fil
-    Phlm:
-      long: Filemón
-      short: Flm
     Rom:
       short: Rm
     Titus:
       short: Tit
-  ctu77:
-    1Kgs:
-      long: 1 Reyob
-    2Kgs:
-      long: 2 Reyob
-    Exod:
-      short: Ex.
-    Gal:
-      long: Galatas
-    Heb:
-      long: Hebreojob
-    Judg:
-      long: Juezob
-    Rev:
-      short: Apo.
-    Ruth:
-      long: xRut
-  ctubi:
-    Exod:
-      short: Éx.
-    Gal:
-      long: Galatas
-    Rev:
-      short: Ap.
-  ctu:
-    Phlm:
-      long: Filemón
-    Rev:
-      short: Ap.

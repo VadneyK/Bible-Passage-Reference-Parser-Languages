@@ -534,7 +534,11 @@
   texts:
     - 3 Maccabees
     - 3. Maccabees
-- osis: EsthGr
+- osis: GkEsth
   texts:
     - Esther Greek
     - EstS
+- osis: Ps
+  texts:
+    - Psalms
+    - Dāvida dziesma
